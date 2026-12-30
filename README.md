@@ -6,7 +6,9 @@
 
 ## 翻滚时的左门旧伤
 
-对每个门点检查写入范围是否覆盖运动中的目标格。[001b 的单变量对照](research/001b/README.md)把漏写从 46/235 降到 5/235。最远的两个目标格相距 4.12 格，超出单个固定圆的覆盖能力。仅验证控制数据，尚未生成新片。
+对每个门点检查控制范围能否跟上车门。[固定中心对照](research/001b/README.md)把漏写从 46/235 降到 5/235。[沿轨迹分配](research/001c/README.md)在各窗写格不超过存档上限的条件下，降到 0/235。下图展示最困难的一个点。结果只覆盖已知轨迹的控制位置，画面可见性和模型响应尚待验证。
+
+![门点原位置、均值和沿轨迹分配](research/001c/coverage.png)
 
 ## 首轮结果 · 近镜的车尾为何变成车头
 
@@ -18,12 +20,15 @@
 
 ## 复核
 
-Python 3.11 及以上，以下三条命令只需标准库，可核对公开表、封存记录、相容性与离线差分。默认检查复现既有冲突时成功退出。给车端检查附加 `--require-compatible` 时，当前输入应被拦截并返回 1。
+Python 3.11 及以上，以下命令只需标准库，可核对公开表、封存记录、相容性与离线差分。默认检查复现既有冲突时成功退出。给车端检查附加 `--require-compatible` 时，当前输入应被拦截并返回 1。
 
 ```sh
 python3 -B tools/kinematics.py
 python3 -B tools/check_ends.py
 python3 -B tools/ablation.py
+python3 -B tools/door_tracking.py
+python3 -B tools/swept.py --require-all
+python3 -B -m unittest discover -s tools -p 'test_*.py'
 ```
 
 原片含受分发条款限制的生成内容。这里提供可直接查看的派生图表、数据和代码。获授权的快照可在本地生成四屏对照，左上 Union、右上 C2、左下 D2、右下 E2，时间码为原速时间。输出包括 4 秒原速、20 秒同帧慢放、首尾参考对照和连续帧表。该对照用于诊断，原始单镜头按各自版本独立审查。[来源及公开范围](docs/evidence.md)

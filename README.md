@@ -1,0 +1,41 @@
+# Cineverse
+
+从自然语言和可选参考出发，目标是自动完成导演、资产、仿真、生成、剪辑、声音、审片与返工，交付可直接播放的原创电影。现阶段只验证一个四秒连续镜头，蓝车受撞、绊轮、翻覆、落顶并倒扣滑行，银车保持直立分离。
+
+## 首轮结果 · 近镜的车尾为何变成车头
+
+**预演和终态参考图要求相反的车端朝向镜头。** 重新匿名审查 15 条候选和一条摄影基准，独立审片识别出 D/E 全部六例。最早的 E2 在 F56 仍有红尾灯，F57 已出现白灯与格栅。相机和车辆姿态的独立复算表明，此时车尾更近。冲突已经定位，去除终图的效果待验证。
+
+![四秒碰撞片中近端变化与相机几何的对照](research/001/timeline.png)
+
+本次新增生成请求 **0**。历史候选联合复审 **0/15**，正式阶段通过 **0/12**，P1 返工。顶框扫描采样有 140 帧负净空，最深约 29.624 mm。静帧模型盲审有否决证据，尚无真人或实时动态验收。[逐条判帧与七项反证](research/001/README.md) · [相机与物理复算](research/001/motion.md) · [匿名原判](research/001/sealed.md) · [补充逐帧复核](research/001/supplement.md)
+
+## 复核
+
+Python 3.11 及以上，以下三条命令只需标准库，可核对公开表、封存记录、相容性与离线差分。默认检查复现既有冲突时成功退出。给车端检查附加 `--require-compatible` 时，当前输入应被拦截并返回 1。
+
+```sh
+python3 -B tools/kinematics.py
+python3 -B tools/check_ends.py
+python3 -B tools/ablation.py
+```
+
+原片含受分发条款限制的生成内容。这里提供可直接查看的派生图表、数据和代码。获授权的快照可在本地生成四屏对照，左上 Union、右上 C2、左下 D2、右下 E2，时间码为原速时间。输出包括 4 秒原速、20 秒同帧慢放、首尾参考对照和连续帧表。该对照用于诊断，原始单镜头按各自版本独立审查。[来源及公开范围](docs/evidence.md)
+
+```sh
+# SNAPSHOT 指向含 research 子目录的固定快照根。以下操作只读取本地原件。
+python3 -B tools/audit.py --root "$SNAPSHOT" --output audit.json
+python3 -B tools/kinematics.py --source "$SNAPSHOT/research"
+python3 -B tools/guide.py --root "$SNAPSHOT" --output guide.csv
+python3 -B tools/ablation.py --root "$SNAPSHOT"
+python3 -B tools/review.py --root "$SNAPSHOT" --output .local/review
+```
+
+实测 Python 3.15.2、NumPy 2.5.5、OpenCV 5.1.0、FFmpeg / FFprobe 9.1，需支持 libx264 与 setts。媒体核验以固定快照的 17 对视频、两个引导、候选回执和输入清单为准，输出见 [media.json](research/001/media.json)。原始 107 帧候选缺件，严格复现未获确认。运行 `tools/plot.py` 可重绘公开图，实测 Python 3.13、Matplotlib 3.11.2 和中文字体。
+
+## 项目入口
+
+- [研究台账与预算实耗](research/ledger.md) · [研究原则、预算及资产管理](docs/research.md) · [长期工作规则](AGENTS.md)
+- [架构决策与世界状态](docs/architecture.md) · [阶段依赖与验收](docs/gates.md) · [历史资产索引](docs/evidence.md)
+- [技术地图](docs/technology.md) · [生成与世界模型路线](docs/routes.md) · [重建、物理及可学习模拟](docs/methods.md)
+- [下一轮单变量提案](research/001/ablation.json) · [提示词](research/001/prompt.txt) · [480 个物理样本](research/001/motion.csv) · [96 帧引导对齐](research/001/guide.csv)

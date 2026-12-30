@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "status": "proposal_only",
+  "title": "D2、D3 仅移除终态关键帧",
+  "historical": {
+    "archives_sha256": {
+      "batch.sh": "b751db912ba3656f448e4e77871001c007782adf7100433272ecdab2a961a43c",
+      "client.py": "471b8bc2f89a70cb53f07c802801c1f53deb62b931372ffeb882eadbbd961bd9",
+      "d2.json": "368d9ef699a8814e0b112e34d19eb233de735f7563b5c306fae3c2aa67ebd7c9",
+      "d3.json": "6862fc384cd3f6cd2a724e5e22482265b9ef08c63a8185915cb9347f0d6b1e3b",
+      "inputs.sha256": "cc3d7a297ad49e96db8bbe7b0921ead08796530d276823e982dd9cd9c8b1074c"
+    },
+    "inputs_sha256": {
+      "prompt.txt": "73966da88fa287ee27517bec608c1ce0fbfad659629341bc38ec8d54e56cc2ee",
+      "hero.png": "c0b0056e522472deb36c02ac97c20bc515ed56dc6c052947dadc6504839bf16b",
+      "landing.png": "071ad2025d68b7143c9fd7a22a67357527fbde90ddb8645d9dcd9b8e3cde43a3",
+      "union.mp4": "8d114ac4895209350b351770a6de0ba3ebabeaacd5fd75a13152e45e36b2cd4f",
+      "memory.json": "507d1692c6b0c33f53a8d0be31324461f1e03116f6c89c019c4d56c16348d85f"
+    },
+    "request": {
+      "model": "MiniMaxAI/MiniMax-H3",
+      "prompt_argument_sha256": "29796d9e3e3a1b82af004acf19667b305f60f644f4a5bfbbbfebe2ecdfc3b5b9",
+      "seconds": 4,
+      "task": "ref2va",
+      "conditions": [
+        {"type": "image", "role": "reference", "input": "hero.png"},
+        {"type": "image", "role": "keyframe", "frame_index": 0, "input": "hero.png"},
+        {"type": "image", "role": "keyframe", "frame_index": -1, "input": "landing.png"},
+        {"type": "video", "role": "reference", "input": "union.mp4"}
+      ],
+      "target": {"short_edge": 768, "aspect_ratio": "16:9", "duration_seconds": 4.0},
+      "num_outputs_per_prompt": 1,
+      "quality": "exact",
+      "num_inference_steps": 14,
+      "flow_shift": 3.8,
+      "audio_flow_shift": 3.0
+    },
+    "instance_memory": {
+      "input": "memory.json",
+      "template_name": "memory",
+      "active_denoise_steps": [6, 7, 8, 9, 10, 11, 12]
+    },
+    "takes": {
+      "D2": {
+        "seed": 810422,
+        "memory_name": "d2",
+        "derived_memory_sha256": "2b863b65bfbf1ce821be19fcd52583449a4f54131c15e0691ba542f02c51d08f",
+        "raw_output_sha256": "2217d423403d51b0f6658edf4fad95721dac0d919ee547899ae0267933acbdd2"
+      },
+      "D3": {
+        "seed": 810423,
+        "memory_name": "d3",
+        "derived_memory_sha256": "f85ea1e089399ac0a36995064baa49d8f444a3efef34fc9d274b84610410f95b",
+        "raw_output_sha256": "a5862c9592d88e90825d3c29560a69084be2701626ac7bc5524f592d128307ab"
+      }
+    },
+    "reported_output": {"size": "1344x768", "duration_seconds": "4.458333"},
+    "runtime_revision": {
+      "model_weights": null,
+      "server_build": null,
+      "inference_and_memory_hook": null,
+      "scheduler_and_rng": null,
+      "runtime_environment": null
+    }
+  },
+  "proposal": {
+    "patch": [
+      {
+        "op": "remove",
+        "path": "/conditions/2",
+        "old_value": {"type": "image", "role": "keyframe", "frame_index": -1, "input": "landing.png"}
+      }
+    ],
+    "question": "保留首帧、同一外观图、视频引导和实例记忆时，移除终态关键帧能否在 D2、D3 两个种子都消除蓝车前后端身份翻转？",
+    "future_request_ceiling_including_failures": 2,
+    "acceptance": "两条均经独立同刻审片确认消除端点翻转，且保留摄影、滑行和运动连续性，才进入新种子复验。任一条仍翻转或运动退步就停止推广。顶框压溃和物理阶段仍需各自的验收证据。",
+    "strict_pairing_requirements": [
+      "按历史摘要核验提示词、静帧、引导视频、实例记忆和两条原始对照片。提交提示词沿用历史 Shell 命令替换语义，去除原文本尾部换行。",
+      "找回推理权重、服务构建、实例记忆接入实现、调度器、随机数行为和运行环境，逐项确认与历史运行一致。仅记录模型名称无法确定这些版本。",
+      "确认条件解析仅删除 -1 关键帧，其他条件的顺序、默认值及实例记忆加载与历史一致。派生记忆摘要由冻结模板按批处理规则仅替换名称后计算。重跑时复核实际加载、去噪第 6–12 步接入及同一配对种子。",
+      "任一执行版本、接口或种子发生变化时，只能另记为新条件下的探索。若端点冲突可在输入中直接确认，先处理输入验证再决定是否抽样。",
+      "实际调用需要下一轮明确授权。两条历史原始输出保留为各自的对照片。"
+    ]
+  },
+  "offline_usage": [
+    "python3 tools/ablation.py",
+    "python3 tools/ablation.py --archive-dir ARCHIVE --input-dir INPUTS --baseline-dir RAW",
+    "python3 tools/ablation.py --archive-dir ARCHIVE --input-dir INPUTS --baseline-dir RAW --require-files"
+  ],
+  "offline_outcome": {
+    "exit_status_0": "配置单变量差分成立。未提供的目录及缺件逐项标注，严格复现状态仍待验。",
+    "exit_status_1": "清单无效、已找到的材料读取失败或摘要不符，或者启用 --require-files 时材料不全。",
+    "derived_memory_provenance": "重建的是历史配方按各组名称得到的模板字节，服务实际加载需另取运行证据。"
+  }
+}

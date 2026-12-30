@@ -1,0 +1,1365 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "pairs_expected": 17,
+    "pairs_verified": 17,
+    "archive_pair_file_hashes_matched": 32,
+    "matched_input_hashes": 6
+  },
+  "pairs": {
+    "a1": {
+      "status": "verified",
+      "normal": {
+        "sha256": "39ebe034e0f0fe1b5c637399c47dcfff7f1eec3f2f21af6420b0a2e16a5a49f3",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "63a6a6aa5966a8ac728b90958dbc77fe9f9837ba2a872a5f9d6cbca914761e80",
+        "ordered_video_packets_sha256": "2ebce87a5c2ab8b2251ffe77cad5361f72feccc43376c906fd4253fe2f44f162"
+      },
+      "slow": {
+        "sha256": "c2884af1b65bce2be640455375fbb15a72cdbec40ab0de5740047da5dd5cbc3b",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "63a6a6aa5966a8ac728b90958dbc77fe9f9837ba2a872a5f9d6cbca914761e80",
+        "ordered_video_packets_sha256": "2ebce87a5c2ab8b2251ffe77cad5361f72feccc43376c906fd4253fe2f44f162"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "a2": {
+      "status": "verified",
+      "normal": {
+        "sha256": "694729c389a6c96751aabc2e3dedbe1890ea5db78e8f6ac67393084d1cd5b65c",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "400fb2a1783cf14de6e7aad078dd9cf73dfd749987f569f1e25134d0044a40ef",
+        "ordered_video_packets_sha256": "789f51f19d10b0e6a4c4b11a14c11f582bb8a7c65075ca4918b0ea5fee753d10"
+      },
+      "slow": {
+        "sha256": "7862a88a0018e6c52acdef47df6a00150097fe9e1aa408e9dc0103f487d3b401",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "400fb2a1783cf14de6e7aad078dd9cf73dfd749987f569f1e25134d0044a40ef",
+        "ordered_video_packets_sha256": "789f51f19d10b0e6a4c4b11a14c11f582bb8a7c65075ca4918b0ea5fee753d10"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "a3": {
+      "status": "verified",
+      "normal": {
+        "sha256": "dbc97f2512d2f956add12fe9835006ac90f97ee5ab90288b24291947c5c3ea5f",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "fe931dcaf01ca622b1ddb98a992e76d329c8675161927e97416c8738db313de3",
+        "ordered_video_packets_sha256": "d99772bb3a076fcb32bf12ec181767aa8d1958866f86f200fc7069d884fc91c8"
+      },
+      "slow": {
+        "sha256": "8554a3f075e647b78d0c825415280a7c7a197d3556c176020e2e5bf94e0b224a",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "fe931dcaf01ca622b1ddb98a992e76d329c8675161927e97416c8738db313de3",
+        "ordered_video_packets_sha256": "d99772bb3a076fcb32bf12ec181767aa8d1958866f86f200fc7069d884fc91c8"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "b1": {
+      "status": "verified",
+      "normal": {
+        "sha256": "9d762997ec69808714bd2835885c2139227d1e5b5d0bed5291da1e9bf98e7246",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "2e29500b80c0eabedb6925dbc6c3a6aa81b8883b43270673cf6767af2260c526",
+        "ordered_video_packets_sha256": "8257f2aab1f82e954d10176335f18438129cd1f985bd4bfc37d544ebdbe5642e"
+      },
+      "slow": {
+        "sha256": "caa053a6974bb88ca2a3d23426ef2412ad1b82a0c1d945c3d5cac18e2a5f56b7",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "2e29500b80c0eabedb6925dbc6c3a6aa81b8883b43270673cf6767af2260c526",
+        "ordered_video_packets_sha256": "8257f2aab1f82e954d10176335f18438129cd1f985bd4bfc37d544ebdbe5642e"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "b2": {
+      "status": "verified",
+      "normal": {
+        "sha256": "00218644abbcac82d57baeed49ff485903aaffd7c87faf38d405697810978382",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "7b5607ba65bbee5fd8c1a767c778387457958e48e5a5e07bcc90a668921448d7",
+        "ordered_video_packets_sha256": "fc9536ea2ff408e31b8e6bae8eebd0ee1426603254a7e82b54e45610ab2d672c"
+      },
+      "slow": {
+        "sha256": "d95e4b2ba1e220d83da6e40485014cfd9af5e65e64f29a4301f338d31578cb26",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "7b5607ba65bbee5fd8c1a767c778387457958e48e5a5e07bcc90a668921448d7",
+        "ordered_video_packets_sha256": "fc9536ea2ff408e31b8e6bae8eebd0ee1426603254a7e82b54e45610ab2d672c"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "b3": {
+      "status": "verified",
+      "normal": {
+        "sha256": "5cbe479923b0e42073528c85cbd5d83ee6bb3e526b0209a8f55f494c87929f07",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "54f8493d6e278bb05bd83ab9b0b134e813bdb03635cf0ca88557c9f2e4cfe2c6",
+        "ordered_video_packets_sha256": "b9added78ed3099e6b882c2d8811f1cc78c063311625cd2a1f90a803e0524f61"
+      },
+      "slow": {
+        "sha256": "5f3b884c32a13f98c3a5591fb6f316d03ea48f7fc53a80f4d87f1d96c1cc6597",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "54f8493d6e278bb05bd83ab9b0b134e813bdb03635cf0ca88557c9f2e4cfe2c6",
+        "ordered_video_packets_sha256": "b9added78ed3099e6b882c2d8811f1cc78c063311625cd2a1f90a803e0524f61"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "c1": {
+      "status": "verified",
+      "normal": {
+        "sha256": "47e6fc47a038c4616a516de9bb543524514fadacb84c3ea3175cdd02f51c83fc",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "0374af7b0fd2028fabd3945537478732b6b4852f4544ae2dcb06c8636de64464",
+        "ordered_video_packets_sha256": "fb4bfbd77a0024a42eac73fa42cf869e84bd5ec35f9fcef14077cf89609fbdf8"
+      },
+      "slow": {
+        "sha256": "20a23d9c3691832749965ae6dec412ed32826a9853cbfd45dd87ce989587a3a9",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "0374af7b0fd2028fabd3945537478732b6b4852f4544ae2dcb06c8636de64464",
+        "ordered_video_packets_sha256": "fb4bfbd77a0024a42eac73fa42cf869e84bd5ec35f9fcef14077cf89609fbdf8"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "c2": {
+      "status": "verified",
+      "normal": {
+        "sha256": "eaaddfa68c1d0ebd060b6ec684bb42b07b106eecb446270ad62ede149b4a9b50",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "d7d6d1aaefc54e756bb30cdcb64dc5925127a10a3e606f1b2d683334bef43bd6",
+        "ordered_video_packets_sha256": "7ecf692cd90d6e190e2b64ebef86531122eb0448cf8f54fa0125508e36472f62"
+      },
+      "slow": {
+        "sha256": "7df604c3906c2b72bc194fbd74a4866ef590feb8238168f6c2b0b456e3e4f105",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "d7d6d1aaefc54e756bb30cdcb64dc5925127a10a3e606f1b2d683334bef43bd6",
+        "ordered_video_packets_sha256": "7ecf692cd90d6e190e2b64ebef86531122eb0448cf8f54fa0125508e36472f62"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "c3": {
+      "status": "verified",
+      "normal": {
+        "sha256": "227721e51799a87ddcf3f0e7a3b1fd88e04de005162924786c4a37b1c3a9aa45",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "420f39a4a39e88c583b78d495bd08554ccd6ddcd1826b6919a7958c04bd38b33",
+        "ordered_video_packets_sha256": "4168df76c74f6b621a1abf4bd25bd459eac4d702ba91cbd4698e5d7260926807"
+      },
+      "slow": {
+        "sha256": "fecdada9fb8afd2436b2154a420e4c1b945fc311bf1b8131d963c2f4ee6328d7",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "420f39a4a39e88c583b78d495bd08554ccd6ddcd1826b6919a7958c04bd38b33",
+        "ordered_video_packets_sha256": "4168df76c74f6b621a1abf4bd25bd459eac4d702ba91cbd4698e5d7260926807"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "d1": {
+      "status": "verified",
+      "normal": {
+        "sha256": "982c508bfe758b10eef0254023c61a0eca1a646a2aa1507ead0d192517596e13",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "75cf23b10603f307f4ae78b643f65af622b12fe42b319d84bb3a825e08ed1419",
+        "ordered_video_packets_sha256": "43d9df0173ce6f5123d6ec5908d9ccf7932e159347e0117e055cb36291492d02"
+      },
+      "slow": {
+        "sha256": "28ab33b1b1c96e46a742f0f28309e402a82d2775aea0c063158b6a1a75b378f4",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "75cf23b10603f307f4ae78b643f65af622b12fe42b319d84bb3a825e08ed1419",
+        "ordered_video_packets_sha256": "43d9df0173ce6f5123d6ec5908d9ccf7932e159347e0117e055cb36291492d02"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "d2": {
+      "status": "verified",
+      "normal": {
+        "sha256": "be14d3c41a84cde73c8b30de2ff943ed3bf2068de8fe1e826653b5f85611dae4",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "44e4b599e292574a61cd946f4cc8f482153b3a5917cb18a6548a2999a35bf513",
+        "ordered_video_packets_sha256": "359c3ab0f5d42facc3ec725b71d6219ff5ac4bbb28ad0543d0664d3a88ee56dd"
+      },
+      "slow": {
+        "sha256": "bd3fe93f17ae05c14fd8cb4e55d9aebddc90229cd4db4ee7cfbb154969d2065f",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "44e4b599e292574a61cd946f4cc8f482153b3a5917cb18a6548a2999a35bf513",
+        "ordered_video_packets_sha256": "359c3ab0f5d42facc3ec725b71d6219ff5ac4bbb28ad0543d0664d3a88ee56dd"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "d3": {
+      "status": "verified",
+      "normal": {
+        "sha256": "de59532620bbbd81a89d98618226887e79fcd116d2394a6836a6c408024a5efe",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "45904f3f5c3bf420d483bf8f51cc0c5b44e3df171597d59d162e3cf45acfdb97",
+        "ordered_video_packets_sha256": "0e5b60c56a072358cd15b342a3f630c4af6857233a61513b0626ca123fc5399f"
+      },
+      "slow": {
+        "sha256": "4c9ad630b42fd1261fdeaff55e5a09bc6f509a2adced72428c72eadb2eb6d3eb",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "45904f3f5c3bf420d483bf8f51cc0c5b44e3df171597d59d162e3cf45acfdb97",
+        "ordered_video_packets_sha256": "0e5b60c56a072358cd15b342a3f630c4af6857233a61513b0626ca123fc5399f"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "e1": {
+      "status": "verified",
+      "normal": {
+        "sha256": "09ca1073d7b8b96081cb748f00b77f8933c2ad1111d4fbdf0bd473f4b8c702da",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "ca9711f6545a6fc0b4b4e7afd6231c9a97f1d877463e5699a0a6dc0a15bf466e",
+        "ordered_video_packets_sha256": "1840d560b8d6447cd38afc7af475f4bbf968c3a60989b4a066479eb64a436af7"
+      },
+      "slow": {
+        "sha256": "f3e7b48f772ed672c6f5aa453f01ceece2f3594411c05e234424ed702fb74e01",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "ca9711f6545a6fc0b4b4e7afd6231c9a97f1d877463e5699a0a6dc0a15bf466e",
+        "ordered_video_packets_sha256": "1840d560b8d6447cd38afc7af475f4bbf968c3a60989b4a066479eb64a436af7"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "e2": {
+      "status": "verified",
+      "normal": {
+        "sha256": "58d4870663e296b4afb12f8953c7b28c01f1261fbc195b5ae4e76375f5a9149d",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "b53883302e79536e13003009b0719b4914b4bcdfc49c26c1c445c4b651b31387",
+        "ordered_video_packets_sha256": "7e1a3a20d49d7f7f0dc65d55fb03d8c7eb1c8610c3cfc3e0ed39d1bbfc3c260b"
+      },
+      "slow": {
+        "sha256": "bb7ead00016c3c16e3be8f8ac57af90ec29aa7945cf6b1edf3e282bcbbaeff02",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "b53883302e79536e13003009b0719b4914b4bcdfc49c26c1c445c4b651b31387",
+        "ordered_video_packets_sha256": "7e1a3a20d49d7f7f0dc65d55fb03d8c7eb1c8610c3cfc3e0ed39d1bbfc3c260b"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "e3": {
+      "status": "verified",
+      "normal": {
+        "sha256": "b83b1e4dcdfebb8abccf5022e77e39ea840d8974f10e446d2438e836642bbdfc",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "31098e09638545954edf70ac89f0a547657591a7859765ac1736afc11c92edfe",
+        "ordered_video_packets_sha256": "51e95e9782885923884cf19832380801e70ff1026e3bdb87f779a98e4165874b"
+      },
+      "slow": {
+        "sha256": "ea9b5a766811545c3762ddfeda545ffaa1dbf4aaa1bde8d6ebd936545b8f7bbe",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "31098e09638545954edf70ac89f0a547657591a7859765ac1736afc11c92edfe",
+        "ordered_video_packets_sha256": "51e95e9782885923884cf19832380801e70ff1026e3bdb87f779a98e4165874b"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "full": {
+      "status": "verified",
+      "normal": {
+        "sha256": "2d2774debe4bb434b309cb1747e600d233908a65c6c16984a8ddb8353cac33b5",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "95/24",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "35b44034c2ffc11a0f26daa063fdc5886009d2e4c366baae16052813351119d9",
+        "ordered_video_packets_sha256": "460e767d7b42e1ce3aaa4a4effe739abd0dc33243f5ff5350b704e680251603a"
+      },
+      "slow": {
+        "sha256": "3e0adb148dea5eb3d8f4587863a61d501b5cdde02637dcbbc734da3e236a593b",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 96,
+        "frame_index_range": [
+          0,
+          95
+        ],
+        "video_rate": "24/5",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "475/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "5/24",
+        "nominal_frame_step_seconds": "5/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 96,
+        "pixel_hash_count": 96,
+        "unique_decoded_frames": 96,
+        "ordered_decoded_sha256": "35b44034c2ffc11a0f26daa063fdc5886009d2e4c366baae16052813351119d9",
+        "ordered_video_packets_sha256": "460e767d7b42e1ce3aaa4a4effe739abd0dc33243f5ff5350b704e680251603a"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    },
+    "union30": {
+      "status": "verified",
+      "normal": {
+        "sha256": "3a2c2f4d2d0902cc37409dae1e81404023bbf47b546044d982226b09086032c0",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1536,
+          864
+        ],
+        "frames": 480,
+        "frame_index_range": [
+          0,
+          479
+        ],
+        "video_rate": "120",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "479/120",
+        "duration_seconds": "4",
+        "container_duration_seconds": "4",
+        "last_frame_duration_seconds": "1/120",
+        "nominal_frame_step_seconds": "1/120",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 480,
+        "pixel_hash_count": 480,
+        "unique_decoded_frames": 480,
+        "ordered_decoded_sha256": "803e9491273d0f2a644beeb595164085b66dd80e64e8171684cdac03a1d30a14",
+        "ordered_video_packets_sha256": "d34dc1cb428e15f7391d7a0d5ac6203d6e0228f71f87be33838492517c859146"
+      },
+      "slow": {
+        "sha256": "c4ae18f4b74de797acf8e9d74bcb90870e719911c0166b21284da43bd6928c60",
+        "archive_sha256_matches": true,
+        "status": "decoded",
+        "size": [
+          1536,
+          864
+        ],
+        "frames": 480,
+        "frame_index_range": [
+          0,
+          479
+        ],
+        "video_rate": "24",
+        "time_base": "1/15360",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "479/24",
+        "duration_seconds": "20",
+        "container_duration_seconds": "20",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "media_contract": true,
+        "packet_count": 480,
+        "pixel_hash_count": 480,
+        "unique_decoded_frames": 480,
+        "ordered_decoded_sha256": "803e9491273d0f2a644beeb595164085b66dd80e64e8171684cdac03a1d30a14",
+        "ordered_video_packets_sha256": "d34dc1cb428e15f7391d7a0d5ac6203d6e0228f71f87be33838492517c859146"
+      },
+      "all_presentation_times_scaled_by_five": true,
+      "same_ordered_packet_payloads": true,
+      "same_ordered_decoded_pixels": true
+    }
+  },
+  "input_hashes": {
+    "00202.jpg": {
+      "status": "missing_file",
+      "expected_sha256": "e67b6af19adf51f9d92f14ef7f6cfb11b206b0df7342858167630e115ee0e261",
+      "observed_sha256": null
+    },
+    "00996.jpg": {
+      "status": "missing_file",
+      "expected_sha256": "64fb126a0c9c053eb31e6af6d61f343544e31e2a9ead6f607d5444bba28825e9",
+      "observed_sha256": null
+    },
+    "hero.png": {
+      "status": "match",
+      "expected_sha256": "c0b0056e522472deb36c02ac97c20bc515ed56dc6c052947dadc6504839bf16b",
+      "observed_sha256": "c0b0056e522472deb36c02ac97c20bc515ed56dc6c052947dadc6504839bf16b"
+    },
+    "landing.png": {
+      "status": "match",
+      "expected_sha256": "071ad2025d68b7143c9fd7a22a67357527fbde90ddb8645d9dcd9b8e3cde43a3",
+      "observed_sha256": "071ad2025d68b7143c9fd7a22a67357527fbde90ddb8645d9dcd9b8e3cde43a3"
+    },
+    "memory.json": {
+      "status": "match",
+      "expected_sha256": "507d1692c6b0c33f53a8d0be31324461f1e03116f6c89c019c4d56c16348d85f",
+      "observed_sha256": "507d1692c6b0c33f53a8d0be31324461f1e03116f6c89c019c4d56c16348d85f"
+    },
+    "prompt.txt": {
+      "status": "match",
+      "expected_sha256": "73966da88fa287ee27517bec608c1ce0fbfad659629341bc38ec8d54e56cc2ee",
+      "observed_sha256": "73966da88fa287ee27517bec608c1ce0fbfad659629341bc38ec8d54e56cc2ee"
+    },
+    "street.mp4": {
+      "status": "match",
+      "expected_sha256": "3f052d902b9372403b938a34c8e8d85a5d1b38db4afb1ac9d77ff3315f12d79a",
+      "observed_sha256": "3f052d902b9372403b938a34c8e8d85a5d1b38db4afb1ac9d77ff3315f12d79a"
+    },
+    "union.mp4": {
+      "status": "match",
+      "expected_sha256": "8d114ac4895209350b351770a6de0ba3ebabeaacd5fd75a13152e45e36b2cd4f",
+      "observed_sha256": "8d114ac4895209350b351770a6de0ba3ebabeaacd5fd75a13152e45e36b2cd4f"
+    }
+  },
+  "guides": {
+    "union.mp4": {
+      "sha256": "8d114ac4895209350b351770a6de0ba3ebabeaacd5fd75a13152e45e36b2cd4f",
+      "archive_sha256_matches": true,
+      "status": "decoded",
+      "size": [
+        1024,
+        576
+      ],
+      "frames": 96,
+      "frame_index_range": [
+        0,
+        95
+      ],
+      "video_rate": "24",
+      "time_base": "1/12288",
+      "first_pts_seconds": "0",
+      "last_pts_seconds": "95/24",
+      "duration_seconds": "4",
+      "container_duration_seconds": "4",
+      "last_frame_duration_seconds": "1/24",
+      "nominal_frame_step_seconds": "1/24",
+      "pts_zero_based_uniform": true,
+      "pts_strictly_increasing": true,
+      "video_only": true,
+      "media_contract": true
+    },
+    "street.mp4": {
+      "sha256": "3f052d902b9372403b938a34c8e8d85a5d1b38db4afb1ac9d77ff3315f12d79a",
+      "archive_sha256_matches": true,
+      "status": "decoded",
+      "size": [
+        1024,
+        576
+      ],
+      "frames": 96,
+      "frame_index_range": [
+        0,
+        95
+      ],
+      "video_rate": "24",
+      "time_base": "1/12288",
+      "first_pts_seconds": "0",
+      "last_pts_seconds": "95/24",
+      "duration_seconds": "4",
+      "container_duration_seconds": "4",
+      "last_frame_duration_seconds": "1/24",
+      "nominal_frame_step_seconds": "1/24",
+      "pts_zero_based_uniform": true,
+      "pts_strictly_increasing": true,
+      "video_only": true,
+      "media_contract": true
+    }
+  },
+  "guide_presentation_timestamps_match": true,
+  "union_guide_pts_match_every_fifth_union30_frame": true,
+  "history": {
+    "successful_receipts": 15,
+    "missing_or_unsuccessful_receipts": [],
+    "seed_pairings": [
+      {
+        "seed": 810421,
+        "matching_candidates": [
+          "a1",
+          "b1",
+          "c1",
+          "d1",
+          "e1"
+        ],
+        "complete": true
+      },
+      {
+        "seed": 810422,
+        "matching_candidates": [
+          "a2",
+          "b2",
+          "c2",
+          "d2",
+          "e2"
+        ],
+        "complete": true
+      },
+      {
+        "seed": 810423,
+        "matching_candidates": [
+          "a3",
+          "b3",
+          "c3",
+          "d3",
+          "e3"
+        ],
+        "complete": true
+      }
+    ],
+    "full_is_unpaired_historical_control": true,
+    "same_reported_model_for_all_candidates": true,
+    "same_recorded_arguments_within_each_route": {
+      "a": true,
+      "b": true,
+      "c": true,
+      "d": true,
+      "e": true
+    },
+    "raw_receipts_with_1344x768": 15,
+    "reported_raw_duration_seconds": [
+      4.458333
+    ],
+    "raw_frame_count_inferred_at_24_fps": [
+      107
+    ],
+    "raw_frame_evidence": "inferred_from_receipt_duration_at_24_fps",
+    "success_elapsed_seconds_sum": 10811,
+    "historical_budget": {
+      "status": "complete",
+      "client_calls": 21,
+      "service_tasks": 20,
+      "entered_denoising": 17,
+      "failed_during_denoising": 2,
+      "failed_in_text_encoding": 3,
+      "failed_without_service_task": 1,
+      "completed_candidates": 15,
+      "first_attempt_successes": 9,
+      "first_attempt_success_candidates": [
+        "a3",
+        "b1",
+        "b2",
+        "c2",
+        "c3",
+        "d2",
+        "d3",
+        "e2",
+        "e3"
+      ],
+      "recovered_candidates": [
+        "a1",
+        "a2",
+        "b3",
+        "c1",
+        "d1",
+        "e1"
+      ],
+      "failed_attempts_match_successful_seed": true,
+      "revised_service_task_limit": 18,
+      "revised_denoising_entry_limit": 15,
+      "service_task_overrun": 2,
+      "denoising_entry_overrun": 2
+    }
+  },
+  "evidence_limits": [
+    "The 107 raw frames are inferred from the job receipts. The 96 delivered frames can be decoded independently.",
+    "Raw candidate video bytes and the complete prefix-to-export link were outside this audit.",
+    "The archive records E compositing before export. The exported pairs cannot test its original generation frames.",
+    "The published pair manifests cover A1–E3 and Union30. Full has observed container hashes and pair equivalence.",
+    "The photo input hashes are checked only when local copies are supplied.",
+    "The guide comparison verifies the observed clocks. The guide-to-preview video content linkage was outside this audit."
+  ]
+}

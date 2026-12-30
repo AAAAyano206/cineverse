@@ -1,0 +1,183 @@
+{
+  "archive": {
+    "repository": "epic-scene-replication",
+    "revision": "3a60d1b79d314e197ee32e92442d419921ff4961",
+    "root": "research/",
+    "files": {
+      "model": {
+        "path": "2026-12-29-coupled/code/model.py",
+        "sha256": "6f6a553a5d030f01f8e32f9b6a37a38715e144c03ee7654af900e2a3e09a620b"
+      },
+      "scan": {
+        "path": "2026-12-29-coupled/scan.json",
+        "sha256": "129b2e6da82e016d1fe331882f2e84a9ea9723785220ef227ab43f867d9aa6c7"
+      },
+      "solve": {
+        "path": "2026-12-30-fusion/solver/shear10001/solve.json",
+        "sha256": "423e0e62cc57cf698ea224a364ac9c0238b57a15ead95518121130ac26ae4350"
+      },
+      "motion": {
+        "path": "2026-12-30-fusion/solver/shear10001/motion.npz",
+        "sha256": "b482863b2b8404f0cf2e26c2597ff09ca3624e80060a702e5346cc66dc5b50cf"
+      }
+    }
+  },
+  "engine": {
+    "repository": "cinematic-vehicle-dynamics",
+    "revision": "3a7f0ada5fc4aa9c9771aa1fefae4f8b95cbeb01",
+    "files": {
+      "cinematic_vehicle_dynamics/__init__.py": {
+        "git_oid": "293c0cbdef2f6234a2de52591b9a2ba71d42bcb2",
+        "sha256": "e2e430b8a99eea0fe65c7c1c24882b4e0de51c7cfd14c04f2382eb03149eba9e"
+      },
+      "cinematic_vehicle_dynamics/chassis.py": {
+        "git_oid": "eb27a9fc65f87b61da6246619a4c8bbb75b26631",
+        "sha256": "d06e050768bca9240b4f3b78c6177efbc0b395fc478bac3e06fda52f1bf99cf6"
+      },
+      "cinematic_vehicle_dynamics/contact.py": {
+        "git_oid": "6cd2f11ba72fee15b0c7d462b2470f076f0294da",
+        "sha256": "afe46b5fc659e96b5b4ed798a8d00ff55a084757d5c803cbfc67ba6f87013131"
+      },
+      "cinematic_vehicle_dynamics/engine.py": {
+        "git_oid": "9cddd566a545a6fc422d38fdf8f58849837d7215",
+        "sha256": "76853861b04989cf741b820e0f29d3e55d6000a32283ff8f684de80fde2fc929"
+      },
+      "cinematic_vehicle_dynamics/impact.py": {
+        "git_oid": "2b3b2f5176687997bb8cf3405f183bc448f66d1c",
+        "sha256": "c63f4ce89a994309d3de4c909fc0cd0226a7f75e3f0d1757bc94ec69faa56ee5"
+      },
+      "cinematic_vehicle_dynamics/rollover.py": {
+        "git_oid": "d98a0d93c4e3aa436e3a9516645ba7909519f22f",
+        "sha256": "70f1c3085515a81c7a66d051f5b0e8da7dffd37b0da354d0232f6471d22e93b9"
+      },
+      "cinematic_vehicle_dynamics/tread.py": {
+        "git_oid": "1cc2d975d512903f928eb116c554ad55987a02c5",
+        "sha256": "0b9c49c90de243101d77166a19a9a49685962a324b70bbbecc7b310110ee4a6b"
+      }
+    }
+  },
+  "outputs": {
+    "command": {
+      "file": "cmd-0.38726.npz",
+      "sha256": "faae15c6a0c58e0b2431e91e34d03e58a42176c824832efa2273f2af49d55f64",
+      "reference": "solve.json command_sha256",
+      "arrays": {
+        "init": {
+          "shape": [
+            20
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "de02ba4be85066423904dd809a611c01550febfc314e83ba5720edf234f61a1b"
+        },
+        "cmd": {
+          "shape": [
+            4800,
+            4
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "4e65dec4a1f455e91f822adcaf233b58090442c1b5b807a26b2d48204f58b0eb"
+        }
+      }
+    },
+    "static": {
+      "file": "static-abi.npz",
+      "sha256": "6f912e473313ee7f369618abb9a4448be5bbb02a9a624e408e791e94fc99bcc5",
+      "reference": "005 reconstruction from pinned sources, no historical static bundle digest",
+      "arrays": {
+        "par": {
+          "shape": [
+            33
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "a15b55c0b329d01dd0be02fb2966187030d89c7710dae44407dc59a5ccd3cdeb"
+        },
+        "rim": {
+          "shape": [
+            480,
+            3
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "894d0bd2a83b5b0f1bb9f2688bd0ce434a127f64eaeb425854fc854c7dae0a85"
+        },
+        "hub": {
+          "shape": [
+            4,
+            3
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "fe196d293e566d91aaceff6506f10e46319da691490b27b3f3517c761ea921f1"
+        },
+        "ns": {
+          "shape": [
+            14,
+            3
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "dac88b3b497ee599a7caa40a8e85062528e309d35e0e596f69e47ff98ca14f63"
+        },
+        "ds": {
+          "shape": [
+            14
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "4e03501bcb69a1035c5a7daaa9ac63df60d7360cda54c8e15e8bf6a9b94c85d0"
+        },
+        "nodes": {
+          "shape": [
+            16,
+            3
+          ],
+          "dtype": "<f8",
+          "sha256_c_bytes": "4fea6ba86b97f2c8f4f3603776b9d2b010dcbc8b1bbb4da4352785f0f49178a4"
+        }
+      }
+    }
+  },
+  "p0": {
+    "archived_pose_sha256": "e5899e8aaaf8b926a4f065f5bcf275455c5664e82498030a837306b0e8a766e5",
+    "teacher_columns": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "fields_per_car": [
+      "x",
+      "y",
+      "z",
+      "yaw",
+      "pitch",
+      "roll"
+    ],
+    "matching_fields_at_archive_precision": 12,
+    "archive_dtype": "float32"
+  },
+  "clock": {
+    "driver_source_hz": 1200,
+    "driver_source_seconds": 5,
+    "crop_source_rows": [
+      1020,
+      5820
+    ],
+    "command_rows": 4800,
+    "archive_sample_hz": 120
+  },
+  "verified_environment": {
+    "python": "3.15.2",
+    "numpy": "2.5.5",
+    "platform": "macOS arm64"
+  },
+  "replay": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1 python3 -B tools/driver005.py --archive-research \"$ARCHIVE/research\" --model \"$MODEL\" --engine \"$ENGINE\" --output \"$NEW_DIR\""
+}

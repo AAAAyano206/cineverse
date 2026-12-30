@@ -1,0 +1,25 @@
+{
+  "revision": "ef44183ec20b8a75449df8f5a7600a48d667257a",
+  "files": {
+    "tools/physon_impact/graph_unified_schema.py": "b973abd06624b9acba9000bd41bd18b0341a122e0a14d49fd470cdfd2921d38d",
+    "tools/physon_impact/graph_unified_model.py": "381447aa97a18c8792bad33f7a7adfd4b750169742d4f8cc4d35e4a4a3839bf0",
+    "tools/physon_impact/graph_rollout.py": "fb34a84b296400fdccb4879067e6843ceb9dad5753969d1c2aa49130f06edcc3",
+    "tools/physon_impact/run_pure_physon_rollout.py": "ab2b6d06d5c1fca4babb0ef6abc6ad1785a95aa2e69eff8ec62be89247384a56",
+    "tools/physon_impact/unified_physon_model.py": "84da2cb664869b9ff031c7073890d52b84694332d5d6049892ccd2e59b962b8f",
+    "tools/physon_impact/unified_physon_data.py": "8feb2eb49863bcdfeef3a1a36f955ea56f0e6579300e9d49b4b9fe22f86bedcc",
+    "tools/physon_impact/full_state_model.py": "f21d0db61c52e0f4dd5818d714b11c3b0cbd5e6bb15e07b144323c27f07357ec",
+    "tools/physon_impact/full_state_data.py": "c113e8ac0d23069f18f9fcc82ad7ba71ae0d460d059a7a5f7727a8b6c499df2b",
+    "tools/physon_impact/physon_unified_sim.py": "f4c4170108b461b7a152bd5b78ad888b0ab525142ca47d016459311562bea8c3",
+    "tools/physon_amd/v3/v3_model.py": "6b653d365f7e1f2129b4baa49f002f6814578cdbf1dcad456905c481207a8abf",
+    "weights/physon_graph_unified/physon_graph_unified_v1.pt": "4e55a7a0129fba4f5a482d9cf2ce9d614da6b5bddc12b0c0e8a6c50c0dde70c2",
+    "weights/physon_pure_v2/u_main.pt": "e973bc77859f87a8d3695268c3a48450912577a0f7e3a97bed7d02d8884fc8d7",
+    "results/physon_pure_v2/single_main_groups_eval.json": "f9a75d89ee987f23d1c509fc31467a5dc5ec572f0aabf2cefd747bce3802150f",
+    "docs/assets/physon_graph_unified/test_metrics.json": "e5930ba689f0ac47abb36597ac3ad1d0804087d62ec6f82d2abbc9861ef424ff",
+    "docs/assets/physon_graph_unified/physon5024_white_input_ref.mp4": "f21d0a14cd63ac68167b42be3b793f88e94fa277dca1755e95cd5fb2b7c6057a",
+    "docs/assets/physon_graph_unified/h3_5024_white_w2_plain.mp4": "c1610848ea1e348d10db731bae5da70f5ba7c0a125c93b2e95cb3a30acd38acb",
+    "tools/physon_impact/eval_graph_test.py": "a04f88342c8ffd2de1fff799105be883be8fe90e90a6193efcdf4d444b9d10bd",
+    "tools/physon_impact/eval_unified_groups.py": "33d64a82c022ae89e288687bce9edfee66ee1bbedaa020d39b9906e62f6a9e69",
+    "tools/physon_impact/unified_rollout.py": "3f82e02bdc1711e927a2982b063a1f80aa9ad601ec2b65706df942a0310577b6",
+    "results/physon_pure_v2/u_main_canon_groups_eval.json": "3bbd1bfca5146a81acd86abb6565b9997aab80933124c46f018736963b8bf808"
+  }
+}

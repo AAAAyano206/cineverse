@@ -4,6 +4,12 @@
 
 [五分钟交付路线与 42 项技术取舍](docs/plan.md) · [阶段验收](docs/gates.md) · [研究台账](research/ledger.md)
 
+## Physon 能否接管四秒预演
+
+**可做离线对照，暂不接管物理状态。** 两套真实权重都能从显式初态运行四秒，两车位姿可以往返。但把原轨迹直接降到每秒 10 个样本，会漏掉右前轮绊墩的全部 13 个有载记录。上游 24 场大侧滚测试有 4 次误报和 4 次漏报。保留独立的接触、部件损伤和相机记录。[兼容性实测、对照与复跑](research/003/README.md)
+
+![四秒预演的接触载荷在不同采样率下的保留情况](research/003/sampling.png)
+
 ## 翻滚时的左门旧伤
 
 **新控制方案已拦截。** [复核门板朝向](research/001d/README.md)发现主镜 2.900 秒起的 17 个物理时刻，三个门点所在的名义平面均背向镜头。即便坐标全都跟上，也可能误改其他部件。T20、T21 暂不放行。
@@ -31,6 +37,7 @@ python3 -B tools/ablation.py
 python3 -B tools/door_tracking.py
 python3 -B tools/swept.py --require-all
 python3 -B tools/door_facing.py
+python3 -B tools/physon_audit.py
 python3 -B -m unittest discover -s tools -p 'test_*.py'
 ```
 

@@ -1,0 +1,20 @@
+{
+  "J7": {
+    "sha256": "f21d0a14cd63ac68167b42be3b793f88e94fa277dca1755e95cd5fb2b7c6057a",
+    "frames": 144,
+    "fps": 24,
+    "last_pts": "143/24",
+    "unique_decoded": 144,
+    "width": 1280,
+    "height": 720
+  },
+  "N4": {
+    "sha256": "c1610848ea1e348d10db731bae5da70f5ba7c0a125c93b2e95cb3a30acd38acb",
+    "frames": 158,
+    "fps": 24,
+    "last_pts": "157/24",
+    "unique_decoded": 158,
+    "width": 1344,
+    "height": 768
+  }
+}

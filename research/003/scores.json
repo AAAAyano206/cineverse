@@ -1,0 +1,110 @@
+{
+  "revision": "ef44183ec20b8a75449df8f5a7600a48d667257a",
+  "vehicle": {
+    "n": 24,
+    "prefix_s": 0.4,
+    "roll45": {
+      "counts": {
+        "TP": 3,
+        "FP": 4,
+        "FN": 4,
+        "TN": 13
+      },
+      "false_positive": [
+        "s_920119",
+        "s_920153",
+        "s_920255",
+        "s_920357"
+      ],
+      "false_negative": [
+        "s_920000",
+        "s_920136",
+        "s_920187",
+        "s_920221"
+      ]
+    },
+    "mean_roll_deg": [
+      26.887916666666666,
+      26.607916666666668
+    ],
+    "roll_mae_deg": 27.248333333333335,
+    "mean_node_rmse_m": 13.273954166666666,
+    "mean_final_node_rmse_m": 24.733591666666666,
+    "mean_final_break_fraction_abs_error": [
+      0.30020416666666666,
+      0.31409583333333335
+    ],
+    "canon_crosscheck": {
+      "same_ids": 24,
+      "changed_angles": 7,
+      "max_difference_deg": 0.14000000000000057,
+      "changed_classes": 0
+    }
+  },
+  "graph": {
+    "n": 32,
+    "mean_rmse_m": 5.939,
+    "median_rmse_m": 3.704,
+    "mean_naive_rmse_m": 33.2365,
+    "wins": 31,
+    "losses": [
+      5029
+    ],
+    "best_scene": 5024,
+    "best_rmse_m": 0.734,
+    "mean_final_bond_f1": 0.52285625,
+    "range_final_bond_f1": [
+      0.125,
+      0.7627
+    ],
+    "B_in_water": {
+      "counts": {
+        "TP": 19,
+        "FP": 5,
+        "FN": 1,
+        "TN": 7
+      },
+      "false_positive": [
+        5008,
+        5012,
+        5014,
+        5015,
+        5025
+      ],
+      "false_negative": [
+        5023
+      ]
+    },
+    "A_onroad": {
+      "counts": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 5,
+        "TN": 26
+      },
+      "false_positive": [
+        5002
+      ],
+      "false_negative": [
+        5014,
+        5015,
+        5021,
+        5023,
+        5025
+      ]
+    },
+    "collision_happened": {
+      "counts": {
+        "TP": 23,
+        "FP": 0,
+        "FN": 2,
+        "TN": 7
+      },
+      "false_positive": [],
+      "false_negative": [
+        5002,
+        5018
+      ]
+    }
+  }
+}

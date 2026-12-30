@@ -1,0 +1,13 @@
+{
+  "forwards": 10,
+  "frames": 41,
+  "bit": 0,
+  "category": "bumper",
+  "preserved_samples": 41,
+  "broken_end": 124,
+  "final_A_m": [
+    32.07581424713135,
+    3.77141092883216,
+    -1.530067787402206
+  ]
+}

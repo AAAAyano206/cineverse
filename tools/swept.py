@@ -4,6 +4,7 @@ import copy
 import itertools
 import json
 import math
+import sys
 
 from door_tracking import GRID, footprint, geometry, load, nearest
 
@@ -133,15 +134,27 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--require-all", action="store_true", help="reject any failure, including shifts")
     parser.add_argument("--details", action="store_true", help="print per-window totals and missed indices")
-    parser.add_argument("--weights", action="store_true", help="only emit the accepted original sparse stencil")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--weights", action="store_true", help="require both coverage and nominal facing")
+    group.add_argument("--diagnostic-weights", action="store_true", help="offline inspection with hold labels")
     args = parser.parse_args()
     tracks = load()
     results = {name: run(shift(tracks, *offset)) for name, offset in SHIFTS.items()}
-    if args.weights:
+    if args.weights or args.diagnostic_weights:
+        from door_facing import audit, read_facing
         summary, rows = results["original"]
         if not summary["swept"]["passed"]:
             parser.error("original geometry rejected, no weights")
-        print(json.dumps([{"token": r["token"], "points": r["sparse"]} for r in rows["swept"]], indent=2))
+        held = audit(read_facing(), verbose=False)
+        if args.weights and held:
+            print(f"nominal panel facing blocks windows {held}, no weights exported", file=sys.stderr)
+            return 1
+        if args.diagnostic_weights:
+            print(json.dumps({"diagnostic_only": True, "held": held,
+                              "windows": [{"token": r["token"], "points": r["sparse"]}
+                                          for r in rows["swept"]]}, indent=2))
+        else:
+            print(json.dumps([{"token": r["token"], "points": r["sparse"]} for r in rows["swept"]], indent=2))
     else:
         for name, (summary, rows) in results.items():
             for arm, stats in summary.items():

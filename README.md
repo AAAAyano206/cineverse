@@ -6,6 +6,8 @@
 
 ## 翻滚时的左门旧伤
 
+**新控制方案已拦截。** [复核门板朝向](research/001d/README.md)发现主镜 2.900 秒起的 17 个物理时刻，三个门点所在的名义平面均背向镜头。即便坐标全都跟上，也可能误改其他部件。T20、T21 暂不放行。
+
 对每个门点检查控制范围能否跟上车门。[固定中心对照](research/001b/README.md)把漏写从 46/235 降到 5/235。[沿轨迹分配](research/001c/README.md)在各窗写格不超过存档上限的条件下，降到 0/235。下图展示最困难的一个点。结果只覆盖已知轨迹的控制位置，画面可见性和模型响应尚待验证。
 
 ![门点原位置、均值和沿轨迹分配](research/001c/coverage.png)
@@ -28,6 +30,7 @@ python3 -B tools/check_ends.py
 python3 -B tools/ablation.py
 python3 -B tools/door_tracking.py
 python3 -B tools/swept.py --require-all
+python3 -B tools/door_facing.py
 python3 -B -m unittest discover -s tools -p 'test_*.py'
 ```
 

@@ -35,11 +35,11 @@
 ```sh
 python3 -B tools/swept.py --require-all
 python3 -B tools/swept.py --details
-python3 -B tools/swept.py --weights
+python3 -B tools/swept.py --diagnostic-weights
 python3 -B -m unittest discover -s tools -p 'test_*.py'
 ```
 
-仅需 Python 3.11+ 标准库。原输入、网格坐标与快照复核见 [001b](../001b/README.md)。`--weights` 输出通过本轮主镜几何门槛的 5 个时间窗、14 条条件、122 个逐点权重，每项为 x、y、响应。只供离线分析，不能直接代替旧模型接口。复跑图表需 Matplotlib 与中文字体。
+仅需 Python 3.11+ 标准库。原输入、网格坐标与快照复核见 [001b](../001b/README.md)。`--diagnostic-weights` 输出主镜的 5 个时间窗、14 条条件、122 个逐点权重，每项为 x、y、响应，并标出 [001d 追加的朝向拦截](../001d/README.md)。普通 `--weights` 导出已被拦截。上述数据只供离线分析，不能直接代替旧模型接口。复跑图表需 Matplotlib 与中文字体。
 
 持有原快照者可用 Pillow、FFmpeg 和本地中文字体重建审片副本。脚本只读取经散列锁定的 Union30 预演。P280–364 共 85 帧，120 Hz 原预演逐帧按 10 fps 展示，为 8.5 秒的 12 倍诊断慢放。三列始终使用同一原画面局部，片中无新生成内容。输出路径须为未占用的本地文件，勿分发原片像素。
 

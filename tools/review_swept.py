@@ -9,6 +9,7 @@ import subprocess
 from PIL import Image, ImageDraw, ImageFont
 
 from audit import FUSION, file_hash, media
+from door_facing import audit, read_facing
 from swept import geometry, load, nearest, swept
 
 EVIDENCE = Path(__file__).resolve().parents[1] / "research/001/media.json"
@@ -20,11 +21,15 @@ BG, INK, MUTED = "#0E1B2A", "#EEF5FD", "#B0CADC"
 GREEN, ORANGE = "#6BF7CB", "#FF9167"
 
 
-def panel(frame, w, row, versions, counts, font):
+def panel(frame, w, row, versions, counts, font, held, angle):
     p = row[0]
     canvas = Image.new("RGB", SIZE, BG)
     draw = ImageDraw.Draw(canvas)
-    draw.text((26, 14), "翻滚中的左后门   /   同一段历史预演，三种控制位置", font=font[30], fill=INK)
+    draw.text((26, 14), "左后门跟踪   /   同一预演，三种位置", font=font[30], fill=INK)
+    note = "背向镜头" if angle <= 0 else "接近侧对" if angle <= .1 else "朝向镜头"
+    status = "整窗拦截" if w["token"] in held else "遮挡待核"
+    draw.text((590, 22), f"门板{note}   {angle:+.3f}    /    {status}", font=font[23],
+              fill=ORANGE if w["token"] in held else MUTED)
     draw.text((1698, 22), f"P{p}     {p/120:.3f} s     T{w['token']}     12 倍慢放", anchor="ra", font=font[23], fill=MUTED)
     for i, (label, parts) in enumerate(zip(("原采样位置", "引导帧均值", "沿轨迹分配"), versions)):
         x0 = 4+i*576
@@ -49,8 +54,8 @@ def panel(frame, w, row, versions, counts, font):
         draw.text((x0+22, 77), label, font=font[24], fill=INK)
         draw.text((x0+WIDTH-20, 80), f"本帧漏 {missed} / {len(parts)}    累计 {counts[i]}",
                   font=font[20], fill=ORANGE if missed else GREEN, anchor="ra")
-    draw.text((26, 671), "浅绿格为同窗车门写入范围。圆点表示自身覆盖，橙叉表示该门点漏写。", font=font[23], fill=INK)
-    draw.text((26, 718), "P280–364  原始预演每秒 120 帧，逐帧以每秒 10 帧播放。仅供位置检查，遮挡与画面质量待验。", font=font[20], fill=MUTED)
+    draw.text((26, 671), "浅绿格为控制范围。圆点表示自身覆盖，橙叉表示漏写。门板背向镜头时，绿点仍可能落在别的部件上。", font=font[23], fill=INK)
+    draw.text((26, 718), "P280–364   /   历史预演 120 fps，逐帧以 10 fps 播放。上方数字为门点最小朝向余弦，采用未变形平面近似。", font=font[20], fill=MUTED)
     draw.rectangle((26, 767, 1701, 771), fill="#2B4053")
     draw.rectangle((26, 767, 26+round(1675*(p-279)/N), 771), fill=GREEN)
     return canvas
@@ -62,6 +67,11 @@ def build(root, output, fontpath):
     if file_hash(src) != expected or output.exists():
         raise ValueError("input mismatch or output already exists")
     fonts = {n: ImageFont.truetype(str(fontpath), n) for n in (20, 23, 24, 30)}
+    facing = read_facing()
+    held = audit(facing, verbose=False)
+    angles = {}
+    for _, _, index, _, _, value in facing:
+        angles[int(index)] = min(angles.get(int(index), 1.), float(value))
     counts = [0, 0, 0]
     output.parent.mkdir(exist_ok=True, parents=True)
     with ExitStack() as stack:
@@ -80,7 +90,7 @@ def build(root, output, fontpath):
             for row in w["rows"]:
                 raw = reader.stdout.read(WIDTH*HEIGHT*3)
                 frame = Image.frombytes("RGB", (WIDTH, HEIGHT), raw)
-                writer.stdin.write(panel(frame, w, row, versions, counts, fonts).tobytes())
+                writer.stdin.write(panel(frame, w, row, versions, counts, fonts, held, angles[row[0]]).tobytes())
         writer.stdin.close()
         if reader.stdout.read(1) or reader.wait() or writer.wait() or counts != [46, 5, 0]:
             raise ValueError("diagnostic stream or counts")

@@ -1,0 +1,76 @@
+{
+  "historical_preview": false,
+  "camera_sha256": "1c9822e571eb9da1830a0e19ef3d8ec0506ee9f57116281528840dceea4194e5",
+  "scan_sha256": "129b2e6da82e016d1fe331882f2e84a9ea9723785220ef227ab43f867d9aa6c7",
+  "inputs": {
+    "S": "5fb4e8637c38b5952f0af9a22294e5111ab41e7b864584311eb7a5ee14618208",
+    "H": "dabf4ccffcb086247b2fcd55b14966bc9c403e9853f2053b1545ce4cf8ca0106",
+    "I": "e61cb4dd6b2c838789f2513e48b11233326234dac093fe5efff62fca0dd68d52"
+  },
+  "videos": {
+    "comparison.mp4": {
+      "sha256": "52eeb66fae266ae2bfc94dd5d824993477728d3d97d05b01b95e45f0cdb49d2f",
+      "archive_sha256_matches": null,
+      "status": "decoded",
+      "size": [
+        1536,
+        904
+      ],
+      "frames": 480,
+      "frame_index_range": [
+        0,
+        479
+      ],
+      "video_rate": "120",
+      "time_base": "1/15360",
+      "first_pts_seconds": "0",
+      "last_pts_seconds": "479/120",
+      "duration_seconds": "4",
+      "container_duration_seconds": "4",
+      "last_frame_duration_seconds": "1/120",
+      "nominal_frame_step_seconds": "1/120",
+      "pts_zero_based_uniform": true,
+      "pts_strictly_increasing": true,
+      "video_only": true,
+      "media_contract": true,
+      "packet_count": 480,
+      "pixel_hash_count": 480,
+      "unique_decoded_frames": 480,
+      "ordered_decoded_sha256": "a6585fae4358664a25dd59cc9038cd65ad62f6cc3727a849fafe52e54ee2441a",
+      "ordered_video_packets_sha256": "37d7bd8bd007165ee009e2acb4503d676a18bdad2d97abc8e20d35dc87762aa0"
+    },
+    "comparison-slow.mp4": {
+      "sha256": "7f78cf6a23057f2ce2fcc804ca92b9cd9a2f0ec01bcc19dd0af0d9a8fe1928bb",
+      "archive_sha256_matches": null,
+      "status": "decoded",
+      "size": [
+        1536,
+        904
+      ],
+      "frames": 480,
+      "frame_index_range": [
+        0,
+        479
+      ],
+      "video_rate": "24",
+      "time_base": "1/15360",
+      "first_pts_seconds": "0",
+      "last_pts_seconds": "479/24",
+      "duration_seconds": "20",
+      "container_duration_seconds": "20",
+      "last_frame_duration_seconds": "1/24",
+      "nominal_frame_step_seconds": "1/24",
+      "pts_zero_based_uniform": true,
+      "pts_strictly_increasing": true,
+      "video_only": true,
+      "media_contract": true,
+      "packet_count": 480,
+      "pixel_hash_count": 480,
+      "unique_decoded_frames": 480,
+      "ordered_decoded_sha256": "a6585fae4358664a25dd59cc9038cd65ad62f6cc3727a849fafe52e54ee2441a",
+      "ordered_video_packets_sha256": "37d7bd8bd007165ee009e2acb4503d676a18bdad2d97abc8e20d35dc87762aa0"
+    }
+  },
+  "blind": null,
+  "render_seconds": 18.819
+}

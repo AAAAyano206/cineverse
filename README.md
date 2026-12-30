@@ -4,6 +4,14 @@
 
 [五分钟交付路线与 42 项技术取舍](docs/plan.md) · [阶段验收](docs/gates.md) · [研究台账](research/ledger.md)
 
+## 005 · 顶框不再穿地，车辆为什么仍未通过
+
+**16 点代理中，步末单侧约束把穿地压到 0.001 毫米容差内。** 但顶载峰值增加 50%–64%，蓝车有 32 帧未达到稳定倒扣要求。实际水平路程只差约 1.84 毫米。原始上舱支撑顶点未随历史仓库归档，原镜头仍未通过。
+
+[四秒原速](research/005/comparison.mp4) · [二十秒慢放](research/005/comparison-slow.mp4) · [双频实验与结论](research/005/README.md) · [独立复核](research/005/audit.md) · [匿名审片](research/005/sealed.md)
+
+![落顶初期的力峰值和随后 32 帧的车身摆动](research/005/curves.png)
+
 ## 004 · 哪些结果可以接入四秒镜头
 
 **保留按原始时间窗回读状态的工具，继续拦截存在物理或身份冲突的镜头。** 9 个合成直线追越场景中，Physon 轨迹与固定几何判据判对 7 个，匀速对照判对 9 个。两次漏判在参考接触之前已出现约 20 厘米的横向间距偏差。旧镜头另查到接触求解时已有顶框压入，车顶、底盘和驾驶舱证据仍不齐全，160 个未拦截的门锚点次中，有 35 次存在轮胎遮挡风险。
@@ -48,6 +56,7 @@ python3 -B tools/door_facing.py
 python3 -B tools/physon_audit.py
 python3 -B tools/roof004.py
 python3 -B tools/world004.py
+python3 -B tools/judge005.py
 python3 -B -m unittest discover -s tools -p 'test_round004.py'
 ```
 

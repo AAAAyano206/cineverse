@@ -1,0 +1,25 @@
+{
+  "methods": {
+    "V6": "I",
+    "Q3": "S",
+    "K4": "H"
+  },
+  "source_P": {
+    "view-01.png": 338,
+    "view-02.png": 339,
+    "view-03.png": 340,
+    "view-04.png": 343,
+    "view-05.png": 351,
+    "view-06.png": 369,
+    "view-07.png": 479
+  },
+  "blind_sha256": {
+    "view-01.png": "971e0a025790a82351dd2f19a35e4e870eaf44d09d8ab7512e71156d00a95f6c",
+    "view-02.png": "fa65214b07f9d02e870968fa5055ae7e6c1c43f54f0cfc47a1d2103d4ee02762",
+    "view-03.png": "e8ab9de9781a4b4b8bc5c5dce998f192027b7ba79f535ba2201095c37e1a4f54",
+    "view-04.png": "63ae62f25cffbb2b14db211c767a20850e444332d7124d904558fc20f35c9eed",
+    "view-05.png": "28167e0990335c17cb592a64025a6873667d727a72feb460d4fc9f35d83a481f",
+    "view-06.png": "e7c6b829ac1d6c37b20f59be0827b5aea0fdffc142fa4177bc2b004737c42bce",
+    "view-07.png": "bc0b9018cfed276c76a197c45a8512789aa6f658ff59027766a1b76d31984f65"
+  }
+}

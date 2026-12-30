@@ -4,9 +4,17 @@
 
 [五分钟交付路线与 42 项技术取舍](docs/plan.md) · [阶段验收](docs/gates.md) · [研究台账](research/ledger.md)
 
+## 004 · 哪些结果可以接入四秒镜头
+
+**保留按原始时间窗回读状态的工具，继续拦截存在物理或身份冲突的镜头。** 9 个合成直线追越场景中，Physon 轨迹与固定几何判据判对 7 个，匀速对照判对 9 个。两次漏判在参考接触之前已出现约 20 厘米的横向间距偏差。旧镜头另查到接触求解时已有顶框压入，车顶、底盘和驾驶舱证据仍不齐全，160 个未拦截的门锚点次中，有 35 次存在轮胎遮挡风险。
+
+[五项实验及复跑](research/004/README.md) · [9 秒轨迹动画](research/004/a/lateral.mp4) · [顶框三层净空](research/004/b/README.md) · [四秒状态回读](research/004/c/README.md) · [匿名审片](research/004/sealed.md) · [车门遮挡检查](research/004/e/README.md)
+
+![两次漏判在参考接触前的横向间距](research/004/a/lateral.png)
+
 ## Physon 能否接管四秒预演
 
-**可做离线对照，暂不接管物理状态。** 两套真实权重都能从显式初态运行四秒，两车位姿可以往返。但把原轨迹直接降到每秒 10 个样本，会漏掉右前轮绊墩的全部 13 个有载记录。上游 24 场大侧滚测试有 4 次误报和 4 次漏报。保留独立的接触、部件损伤和相机记录。[兼容性实测、对照与复跑](research/003/README.md)
+**可做离线对照，暂不接管物理状态。** 两套真实权重都能从显式初态运行四秒，两车位姿可以往返。但把原轨迹直接降到每秒 10 个样本，会漏掉蓝车轮墩通道的全部 13 个有载记录。上游 24 场大侧滚测试有 4 次误报和 4 次漏报。保留独立的接触、部件损伤和相机记录。[兼容性实测、对照与复跑](research/003/README.md)
 
 ![四秒预演的接触载荷在不同采样率下的保留情况](research/003/sampling.png)
 
@@ -28,7 +36,7 @@
 
 ## 复核
 
-Python 3.11 及以上，以下命令只需标准库，可核对公开表、封存记录、相容性与离线差分。默认检查复现既有冲突时成功退出。给车端检查附加 `--require-compatible` 时，当前输入应被拦截并返回 1。
+Python 3.11 及以上。第一组命令只需标准库，可核对公开表、封存记录、相容性与离线差分。默认检查复现既有冲突时成功退出。给车端检查附加 `--require-compatible` 时，当前输入应被拦截并返回 1。
 
 ```sh
 python3 -B tools/kinematics.py
@@ -38,6 +46,16 @@ python3 -B tools/door_tracking.py
 python3 -B tools/swept.py --require-all
 python3 -B tools/door_facing.py
 python3 -B tools/physon_audit.py
+python3 -B tools/roof004.py
+python3 -B tools/world004.py
+python3 -B -m unittest discover -s tools -p 'test_round004.py'
+```
+
+下列命令另需 NumPy。未装 PyTorch 或 MuJoCo 时跳过对应的引擎测试。[本轮环境及可复算范围](research/004/README.md)
+
+```sh
+python3 -B tools/visibility004.py
+python3 -B tools/visibility004_check.py
 python3 -B -m unittest discover -s tools -p 'test_*.py'
 ```
 

@@ -1,0 +1,66 @@
+{
+  "revision": "3a60d1b79d314e197ee32e92442d419921ff4961",
+  "verified_files": 34,
+  "verified_bytes": 26140141,
+  "R115": {
+    "still_receipts_matching": 6,
+    "width": 1536,
+    "height": 1024,
+    "p26_unique_frames": 480,
+    "admitted": false,
+    "first_blocker": "top:missing",
+    "blockers": [
+      "top:missing",
+      "bottom:missing",
+      "driver:derived",
+      "console:unreadable",
+      "driver_seat_wheel_console:unreadable",
+      "continuity:static-only"
+    ]
+  },
+  "BA46": {
+    "decoded_bgr_receipts_matching": 480,
+    "capture_groups": 214,
+    "indexed_files": 856,
+    "crane_proxy_count_per_instance": 118175,
+    "admitted": false,
+    "first_blocker": "top:unreadable",
+    "blockers": [
+      "top:unreadable",
+      "bottom:unreadable",
+      "driver:unreadable",
+      "seat:unreadable",
+      "wheel:unreadable",
+      "console:unreadable",
+      "driver_seat_wheel_console:unreadable",
+      "handedness:unreadable"
+    ]
+  },
+  "BA46_orbit_camera_only": {
+    "front": {
+      "closest_frame": 0,
+      "azimuth_offset_deg": 0.000231
+    },
+    "left": {
+      "closest_frame": 120,
+      "azimuth_offset_deg": 0.000231
+    },
+    "rear": {
+      "closest_frame": 240,
+      "azimuth_offset_deg": 0.000231
+    },
+    "right": {
+      "closest_frame": 360,
+      "azimuth_offset_deg": 0.000231
+    },
+    "top": {
+      "axis_offset_deg": 76.396,
+      "frames_within_30_deg": 0
+    },
+    "bottom": {
+      "axis_offset_deg": 103.604,
+      "frames_within_30_deg": 0
+    },
+    "elevation_deg": 13.604
+  }
+}

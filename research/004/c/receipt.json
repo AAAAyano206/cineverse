@@ -1,0 +1,298 @@
+{
+  "public": {
+    "sha256": "b168d0d2864eb5b622ce16f64f626deeedc9817981c0052cd509e51f835f2855",
+    "frames": 480,
+    "clocks": {
+      "10": {
+        "groups": 40,
+        "per_group": 12,
+        "first_sample_only": {
+          "side_N": {
+            "positive": 4,
+            "first": 120,
+            "peak": 216,
+            "peak_N": 105673.0784755
+          },
+          "curb_N": {
+            "positive": 0,
+            "first": null,
+            "peak": null,
+            "peak_N": null
+          },
+          "roof_N": {
+            "positive": 11,
+            "first": 348,
+            "peak": 348,
+            "peak_N": 48493.21556548
+          }
+        }
+      },
+      "24": {
+        "groups": 96,
+        "per_group": 5,
+        "first_sample_only": {
+          "side_N": {
+            "positive": 9,
+            "first": 110,
+            "peak": 215,
+            "peak_N": 118722.06714544
+          },
+          "curb_N": {
+            "positive": 3,
+            "first": 185,
+            "peak": 190,
+            "peak_N": 484509.43231462
+          },
+          "roof_N": {
+            "positive": 28,
+            "first": 340,
+            "peak": 345,
+            "peak_N": 104362.52832005
+          }
+        }
+      },
+      "120": {
+        "groups": 480,
+        "per_group": 1,
+        "first_sample_only": {
+          "side_N": {
+            "positive": 46,
+            "first": 109,
+            "peak": 212,
+            "peak_N": 131052.93445198
+          },
+          "curb_N": {
+            "positive": 13,
+            "first": 182,
+            "peak": 196,
+            "peak_N": 1317803.21506128
+          },
+          "roof_N": {
+            "positive": 141,
+            "first": 339,
+            "peak": 342,
+            "peak_N": 170012.56809824
+          }
+        }
+      }
+    },
+    "events": {
+      "side_N": {
+        "positive": 46,
+        "first": 109,
+        "peak": 212,
+        "peak_N": 131052.93445198
+      },
+      "curb_N": {
+        "positive": 13,
+        "first": 182,
+        "peak": 196,
+        "peak_N": 1317803.21506128
+      },
+      "roof_N": {
+        "positive": 141,
+        "first": 339,
+        "peak": 342,
+        "peak_N": 170012.56809824
+      }
+    },
+    "contact_windows": {
+      "side_N": [
+        [
+          109,
+          123
+        ],
+        [
+          130,
+          149
+        ],
+        [
+          212,
+          225
+        ]
+      ],
+      "curb_N": [
+        [
+          182,
+          191
+        ],
+        [
+          195,
+          199
+        ]
+      ],
+      "roof_N": [
+        [
+          339,
+          480
+        ]
+      ]
+    },
+    "curb_hits_per_10hz_phase": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "full": {
+    "sha256": "c5ec7972fa489df9db094ad0b96f26237068a3cf17ee84301e8d6e37309e14c5",
+    "frames": 480,
+    "clocks": {
+      "10": {
+        "groups": 40,
+        "per_group": 12,
+        "first_sample_only": {
+          "side_N": {
+            "positive": 4,
+            "first": 120,
+            "peak": 216,
+            "peak_N": 105673.0784754967
+          },
+          "curb_N": {
+            "positive": 0,
+            "first": null,
+            "peak": null,
+            "peak_N": null
+          },
+          "roof_N": {
+            "positive": 11,
+            "first": 348,
+            "peak": 348,
+            "peak_N": 48493.21556547714
+          }
+        }
+      },
+      "24": {
+        "groups": 96,
+        "per_group": 5,
+        "first_sample_only": {
+          "side_N": {
+            "positive": 9,
+            "first": 110,
+            "peak": 215,
+            "peak_N": 118722.06714544348
+          },
+          "curb_N": {
+            "positive": 3,
+            "first": 185,
+            "peak": 190,
+            "peak_N": 484509.4323146223
+          },
+          "roof_N": {
+            "positive": 28,
+            "first": 340,
+            "peak": 345,
+            "peak_N": 104362.52832004687
+          }
+        }
+      },
+      "120": {
+        "groups": 480,
+        "per_group": 1,
+        "first_sample_only": {
+          "side_N": {
+            "positive": 46,
+            "first": 109,
+            "peak": 212,
+            "peak_N": 131052.93445197532
+          },
+          "curb_N": {
+            "positive": 13,
+            "first": 182,
+            "peak": 196,
+            "peak_N": 1317803.2150612837
+          },
+          "roof_N": {
+            "positive": 141,
+            "first": 339,
+            "peak": 342,
+            "peak_N": 170012.56809823582
+          }
+        }
+      }
+    },
+    "events": {
+      "side_N": {
+        "positive": 46,
+        "first": 109,
+        "peak": 212,
+        "peak_N": 131052.93445197532
+      },
+      "curb_N": {
+        "positive": 13,
+        "first": 182,
+        "peak": 196,
+        "peak_N": 1317803.2150612837
+      },
+      "roof_N": {
+        "positive": 141,
+        "first": 339,
+        "peak": 342,
+        "peak_N": 170012.56809823582
+      }
+    },
+    "contact_windows": {
+      "side_N": [
+        [
+          109,
+          123
+        ],
+        [
+          130,
+          149
+        ],
+        [
+          212,
+          225
+        ]
+      ],
+      "curb_N": [
+        [
+          182,
+          191
+        ],
+        [
+          195,
+          199
+        ]
+      ],
+      "roof_N": [
+        [
+          339,
+          480
+        ]
+      ]
+    },
+    "detail": {
+      "camera_sha256": "1c9822e571eb9da1830a0e19ef3d8ec0506ee9f57116281528840dceea4194e5",
+      "damage_sha256": "ade0bfaef6dc48572b8b1d96686b9a7d22cbfacac13d8b0d93205117bc86f6f0",
+      "door_increments": 4,
+      "node_increments": 66,
+      "last_door_change_P": 114,
+      "last_roof_set_change_P": 349
+    },
+    "curb_hits_per_10hz_phase": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  }
+}

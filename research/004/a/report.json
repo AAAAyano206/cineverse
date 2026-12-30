@@ -1,0 +1,84 @@
+{
+  "design_sha256": "c7c5958a74a5de55df87794ee731c0899101e14d202bf44409681775cfbbd6f6",
+  "prediction_sha256": "c2bcbf7f1d5d90d3d8ee5fd03177017e2bed59181360408d057bd7cc52e5ad45",
+  "reference_sha256": "6e95b37a43c709198ff54c5266ee4369b28e244ee72087c900b7e23abb3bc639",
+  "prediction_sealed_at_utc": "2026-12-30T14:33:06.001576000Z",
+  "reference_started_at_utc": "2026-12-30T14:34:21.320932000Z",
+  "reference_engine": "MuJoCo 3.6.0",
+  "upstream_revision": "ef44183ec20b8a75449df8f5a7600a48d667257a",
+  "checkpoint_sha256": "e973bc77859f87a8d3695268c3a48450912577a0f7e3a97bed7d02d8884fc8d7",
+  "reference_cases_positive": 6,
+  "reference_cases_negative": 3,
+  "window_s": 4,
+  "prediction_hz": 10,
+  "reference_hz": 240,
+  "timing_tolerance_s": 0.1,
+  "metrics": {
+    "u_main": {
+      "tp": 4,
+      "tn": 3,
+      "fp": 0,
+      "fn": 2,
+      "correct": 7,
+      "mean_abs_first_contact_error_s": 0.04062500000000002,
+      "max_abs_first_contact_error_s": 0.08750000000000002,
+      "true_positive_timing_within_tolerance": 4
+    },
+    "constant_velocity": {
+      "tp": 6,
+      "tn": 3,
+      "fp": 0,
+      "fn": 0,
+      "correct": 9,
+      "mean_abs_first_contact_error_s": 0.045138888888888916,
+      "max_abs_first_contact_error_s": 0.08750000000000002,
+      "true_positive_timing_within_tolerance": 6
+    }
+  },
+  "model_forward_calls": 40,
+  "shared_true_positive_cases": [
+    "A01",
+    "A02",
+    "A03",
+    "A04"
+  ],
+  "shared_true_positive_mae_s": {
+    "u_main": 0.04062500000000002,
+    "constant_velocity": 0.04062500000000002
+  },
+  "gates": {
+    "reference_has_both_classes": true,
+    "u_main_zero_misclassifications": false,
+    "u_main_all_true_positives_within_tolerance": true,
+    "better_than_constant_velocity": false
+  },
+  "local_gate_pass": false,
+  "replay": {
+    "case": "A05",
+    "predictions_exact": true,
+    "reference_exact": true
+  },
+  "attempts": {
+    "model": 10,
+    "reference": 10
+  },
+  "resources": {
+    "model": {
+      "runs": 10,
+      "threads": 1,
+      "cpu_s": 0.1778350000000002,
+      "wall_s": 0.1937994160107337,
+      "python": "3.13.15",
+      "numpy": "2.6.0",
+      "torch": "2.16.0"
+    },
+    "reference": {
+      "runs": 10,
+      "threads": 1,
+      "cpu_s": 0.65191,
+      "wall_s": 0.6523182910168543,
+      "python": "3.13.15",
+      "numpy": "2.6.0"
+    }
+  }
+}

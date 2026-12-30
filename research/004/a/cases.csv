@@ -1,0 +1,10 @@
+case,offset_m,reference_contact,reference_first_s,reference_first_pair,reference_first_normal_n,reference_first_step,u_main_contact,u_main_first_s,u_main_class,u_main_timing_error_s,u_main_first_pair,constant_velocity_contact,constant_velocity_first_s,constant_velocity_class,constant_velocity_timing_error_s,constant_velocity_first_pair,u_main_first_broken_s,u_main_broken_keys_at_end
+A01,0.2,True,0.775,A:chassis B:bumper_6,58355.51607353009,186,True,0.8,TP,0.025000000000000022,A:chassis B:chassis,True,0.8,TP,0.025000000000000022,A:chassis B:bumper_1,,0
+A02,0.8,True,0.775,A:chassis B:bumper_3,502774.00690314325,186,True,0.8,TP,0.025000000000000022,A:chassis B:bumper_1,True,0.8,TP,0.025000000000000022,A:chassis B:bumper_1,,0
+A03,1.27,True,0.775,A:chassis B:bumper_1,279115.8156328019,186,True,0.8,TP,0.025000000000000022,A:chassis B:bumper_1,True,0.8,TP,0.025000000000000022,A:chassis B:bumper_1,,0
+A04,1.53,True,0.8125,A:wheel_front_left B:bumper_1,636119.7421780444,195,True,0.9,TP,0.08750000000000002,A:wheel_front_left B:wheel_rear_right,True,0.9,TP,0.08750000000000002,A:wheel_front_left B:wheel_rear_right,,0
+A05,1.72,True,0.8125,A:wheel_front_left B:bumper_1,457549.78915863193,195,False,,FN,,,True,0.9,TP,0.08750000000000002,A:wheel_front_left B:wheel_rear_right,,0
+A06,1.78,True,0.8791666666666667,A:wheel_front_left B:wheel_rear_right,248361.58224562852,211,False,,FN,,,True,0.9,TP,0.02083333333333337,A:wheel_front_left B:wheel_rear_right,,0
+A07,1.83,False,,,,,False,,TN,,,False,,TN,,,,0
+A08,1.96,False,,,,,False,,TN,,,False,,TN,,,,0
+A09,2.25,False,,,,,False,,TN,,,False,,TN,,,,0

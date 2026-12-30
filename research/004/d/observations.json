@@ -1,0 +1,56 @@
+{
+  "R115": {
+    "directions": {
+      "front": {"state": "readable", "source": "r115-01", "locator": "full", "face": "front", "note": "窄前灯、黑色大格栅、下两侧导流片。"},
+      "rear": {"state": "readable", "source": "r115-05", "locator": "full", "face": "rear", "note": "红色横灯带、尾门缝、双椭圆排气。"},
+      "left": {"state": "readable", "source": "r115-03", "locator": "full", "face": "left", "note": "车头在画左，近侧两个把手及两个轮心可读。"},
+      "right": {"state": "readable", "source": "r115-06", "locator": "full", "face": "right", "note": "车头在画右，车身窗线和分叉轮辐可跟读。"},
+      "top": {"state": "missing", "note": "六张交付图无俯视。02、04 的斜向和车顶边不计顶视。"},
+      "bottom": {"state": "missing", "note": "六张交付图无仰视。05 的排气口与暗边不显示底板或悬架。"}
+    },
+    "continuity": {
+      "kind": "still",
+      "state": "static-only",
+      "locators": ["01", "02", "03", "04", "05", "06"],
+      "note": "前灯和前导流片经 02 接至 03，再由 04 尾灯和排气接至 05。06 检查另一侧。原件是同一外观制作谱系，未测连续转面或未见机位。"
+    },
+    "cockpit": {
+      "driver": {"state": "derived", "source": "r115-p26", "locator": "F064/F240/F320/F460", "note": "驾驶员头和手位于车辆左前座区域。只见左侧。原 R115 静帧没有可辨乘员，跟拍人物来自旧局部生成。"},
+      "seat": {"state": "readable", "source": "r115-01", "locator": "full", "note": "两前座头枕位置可读，03 可接续近侧前座。"},
+      "wheel": {"state": "readable", "source": "r115-01", "locator": "full", "note": "从正前看盘圈在画右，靠车辆左前座，03 可见盘圈在前座前方。"},
+      "console": {"state": "unreadable", "note": "正前中控低于可读窗线，侧跟深度被窗线和镜壳遮挡。"},
+      "driver_seat_wheel_console": {"state": "unreadable", "note": "固定左侧可读人物头手与前座的局部关系，无法确认中控、持续握持及四者三维相对位置。"},
+      "handedness": {"state": "readable", "source": "r115-01", "locator": "full", "side": "left", "note": "以从前向后观察的画右为车辆左，03 左侧盘圈和近侧前座对应。"}
+    }
+  },
+  "BA46": {
+    "directions": {
+      "front": {"state": "readable", "source": "ba46-orbit", "locator": 0, "face": "front", "note": "前白灯腔、细镀铬格栅带、带标志的前饰面一致。"},
+      "rear": {"state": "readable", "source": "ba46-orbit", "locator": 240, "face": "rear", "note": "红白尾灯、尾箱面、蓝牌区域与后保险杠可追。"},
+      "left": {"state": "readable", "source": "ba46-orbit", "locator": 120, "face": "left", "note": "前灯在画左、尾红灯在画右，车轮和窗柱连续。"},
+      "right": {"state": "readable", "source": "ba46-orbit", "locator": 360, "face": "right", "note": "前灯在画右、尾红灯在画左，车轮和窗柱连续。"},
+      "top": {"state": "unreadable", "source": "ba46-crane", "locator": "F000", "note": "开场高位已露规律空洞及玻璃与车顶色块。外壳高位诊断有画面，缺可读完整顶向材料及实拍核校。"},
+      "bottom": {"state": "unreadable", "source": "ba46-adaptive", "locator": "F280/F348", "note": "外壳露底为散斑。crane F280/F335 的平滑底板出自程序 chassis() 代理。缺实测底部原件。"}
+    },
+    "continuity": {
+      "kind": "orbit",
+      "state": "sampled-readable",
+      "orientation": [
+        {"frame": 0, "expected": "front", "visible_end": "front"},
+        {"frame": 120, "expected": "front-left-of-image", "visible_end": "front-left-of-image"},
+        {"frame": 240, "expected": "rear", "visible_end": "rear"},
+        {"frame": 360, "expected": "front-right-of-image", "visible_end": "front-right-of-image"},
+        {"frame": 479, "expected": "front", "visible_end": "front"}
+      ],
+      "note": "前灯与格栅沿两侧的轮拱、门缝和后尾灯追归前脸。现有素材支持抽样转面接续。F000 首见前挡竖纹是舱内不可读，抽帧所见未触发换端。"
+    },
+    "cockpit": {
+      "driver": {"state": "unreadable", "note": "F000 前挡模糊，F110/F350 两侧暗窗，无法确认是否有人。"},
+      "seat": {"state": "unreadable", "note": "F000 反射与舱内色块无清楚边界。"},
+      "wheel": {"state": "unreadable", "note": "无能和座位可靠关联的盘圈。"},
+      "console": {"state": "unreadable", "note": "无可定位的中控面。"},
+      "driver_seat_wheel_console": {"state": "unreadable", "note": "无法核对任何四者相对位置。"},
+      "handedness": {"state": "unreadable", "note": "驾驶侧无法从车外包壳、行车方向或牌照颜色反推。"}
+    }
+  }
+}

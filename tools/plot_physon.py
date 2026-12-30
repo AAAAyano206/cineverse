@@ -14,13 +14,13 @@ def main():
                          "font.size":10, "axes.unicode_minus":False})
     fig, axes = plt.subplots(3,1,figsize=(10.6,6.6))
     fig.subplots_adjust(top=.79,bottom=.14,left=.22,right=.943,hspace=.68)
-    fig.text(.052,.913,"每 0.1 秒取一个点，右前轮绊墩的两次受力都消失了",fontsize=19,weight="bold")
+    fig.text(.052,.913,"每 0.1 秒取一个点，两段轮墩载荷都消失了",fontsize=19,weight="bold")
     fig.text(.052,.853,"Union30 原始载荷记录（千牛）",color=teal,weight="bold")
     fig.text(.365,.853,"●   从零时刻起每 12 个样本保留一个",color=red,weight="bold")
     fig.text(.944,.853,"横轴为原始时间（秒）",ha="right",color=muted)
     data, events = signals(), transfer()["events"]
     for ax, (key,name,start,end,limit) in zip(axes,[
-            ("side_N","侧碰",96,228,150), ("curb_N","右前轮绊墩",168,216,1500),
+            ("side_N","侧碰",96,228,150), ("curb_N","轮墩接触",168,216,1500),
             ("roof_N","落顶",324,384,200)]):
         p = range(start,end+1)
         base = [data[key][i]/1000 for i in p]

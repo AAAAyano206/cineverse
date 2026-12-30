@@ -1,0 +1,45 @@
+{
+  "revision": "3a60d1b79d314e197ee32e92442d419921ff4961",
+  "design_sha256": "83fbfc826014c2ed5c708f8ae8e3496263cf521c502e053de8945b5f6a5d4cad",
+  "motion_csv_sha256": "b41feae14e2fbcf10b2f234b78c40eaef0c51a7c4318c571b9f56353e80e1c31",
+  "source": {
+    "2026-12-30-fusion/solver/shear10001/motion.npz": "b482863b2b8404f0cf2e26c2597ff09ca3624e80060a702e5346cc66dc5b50cf",
+    "2026-12-30-fusion/solver/shear10001/solve.json": "423e0e62cc57cf698ea224a364ac9c0238b57a15ead95518121130ac26ae4350",
+    "2026-12-30-fusion/union30/render.json": "656493a633a5222c9db627594068d0a133b8e6c154610faba967517f8c280e9c",
+    "2026-12-30-fusion/union30/surface.npy": "645642be6013b2f446a95b7876a5b4f7d395f42ecd35ff1baebaa7543a89c041",
+    "2026-12-30-fusion/memory.json": "507d1692c6b0c33f53a8d0be31324461f1e03116f6c89c019c4d56c16348d85f",
+    "2026-12-29-coupled/inputs/camera.npz": "9c8b98c5aa305dd0e9223603a182b828125dccf099aa60fdc3ab3a6ec8773072",
+    "2026-12-29-coupled/scan.json": "129b2e6da82e016d1fe331882f2e84a9ea9723785220ef227ab43f867d9aa6c7",
+    "2026-12-29-coupled/code/camera.py": "8c3e3652ff2cc12efb01c766b801dcb39d6c70d552ba859b53987dd29d6db309",
+    "2026-12-30-fusion/signed.json": "84f84a90b19da81879ea7192ab5d259459a8c4a82d36ec6eb92cefa5cdd54a74"
+  },
+  "read_only": {
+    "2026-12-30-fusion/engine.py": "08e81e6c9dce73a7fd14f48ce33a14e79297524c1117c77cedc747828952d8bc",
+    "2026-12-30-fusion/signed.py": "9b1e9894cbfbb4038c766a8925dfb7d99a2cec9042a22e682838c4640322d20e",
+    "2026-12-29-coupled/witness/witness.py": "97350eaabe2461850bb9f69476d69f02f3d01eb3511f387419a0c2cb9c9eab65",
+    "2026-12-29-coupled/code/layer128.cpp": "0b4e50fb8087afcdb332d892fff0f04f564dfdbcba4a77e0b191b18614345d48",
+    "2026-12-29-coupled/code/model.py": "6f6a553a5d030f01f8e32f9b6a37a38715e144c03ee7654af900e2a3e09a620b",
+    "2026-12-30-contact/envelope.py": "8dcf446dca176b58e42bb7f36b657cc969bcc27ebf3fd082500142c312d7aacb",
+    "2026-12-30-contact/nearest.py": "9593804dc0c9f9f8dd6db35f63e21b6f15130a514262797d7a093aa09ad4f2b2",
+    "2026-12-30-contact/solver/build_kernel.py": "4aa4aa353251d63d29dadc9bdc663f1007084ffac9357ab923dff3c67479922d",
+    "2026-12-30-contact/solver/run.py": "0b6fd59f3ebe391e5705397cfa47eafe994108a723a54eed6090c783a8fb6d65",
+    "2026-12-30-contact/surface.py": "e57d3b266d3f5df6dd91518ce03f8a2b578ffb5ddae22e4227b95b4f9fa9308b",
+    "2026-12-30-contact/traction.py": "1149cbc8905bdc96921d0234ce0700b09151f7acb26ba284e5b57cfb40d178d8",
+    "2026-12-30-contact/unilateral.py": "1f37a83064c56b41204eac17c620f6a819e829c5e4a079866f56722e74843b80",
+    "2026-12-30-fusion/fracture.py": "53eeaa86b585d90370f427a51e883b103cc5634dc22d5981f123dfd85853f8ba",
+    "2026-12-30-fusion/patch.py": "7f2497716eed88ec1319541866f7056a48657e81396249eb412fb5743ac91218",
+    "2026-12-30-fusion/roof.md": "df422acea75d62c5ec4db9dfcd4e4835378af9bea19b1358cbc45f77ac09ddd8",
+    "2026-12-30-fusion/roof.py": "81588cfa6fc49adf504a9fba69a5dd448c37cf12c608859df36d11534ce3f956",
+    "2026-12-30-fusion/union30/support.json": "d0cefead7064f69a3c17b1bb14a44fea67043c9c4930464dbff238ae2967b68b"
+  },
+  "window_end": "roof[...,13] positive part of last compression, not peak. roof[...,6] same-call normal force. Zero has no positive clearance magnitude.",
+  "frame_start": "P=0..479 selects teacher, cap, surface and scan. Compare height minima only at identical clocks.",
+  "threshold_mm": -0.001,
+  "contact_law": {
+    "knee_m": 0.014,
+    "ratio": 2.625,
+    "scale_min": 0.015,
+    "scale_max": 4.0,
+    "top_fraction": 0.25
+  }
+}

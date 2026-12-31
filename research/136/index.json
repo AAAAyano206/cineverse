@@ -1,0 +1,502 @@
+{
+  "37": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "未分胜负"
+  },
+  "38": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "未分胜负"
+  },
+  "39": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "未分胜负"
+  },
+  "40": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "007B摩擦可读"
+  },
+  "41": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "未分胜负"
+  },
+  "42": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "未分胜负"
+  },
+  "43": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "未分胜负"
+  },
+  "44": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "未分胜负"
+  },
+  "45": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "010胜出"
+  },
+  "46": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/sealed.md",
+    "decision": "010胜出"
+  },
+  "47": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "拒绝固定比例"
+  },
+  "48": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "拒绝平行投影"
+  },
+  "49": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "拒绝同尺度"
+  },
+  "50": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "分柱处理"
+  },
+  "51": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "不足以辨裂纹"
+  },
+  "52": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "禁用跨尺度原样复制"
+  },
+  "53": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "仅两端近静止"
+  },
+  "54": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "未见独有尖峰"
+  },
+  "55": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "需计入偏航"
+  },
+  "56": {
+    "protocol": "history/protocol.md",
+    "evidence": "history/result.json",
+    "decision": "未排除同量级"
+  },
+  "57": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "拒绝直取"
+  },
+  "58": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "粗对照"
+  },
+  "59": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留仿射"
+  },
+  "60": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "拒绝单应"
+  },
+  "61": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留稠密配准"
+  },
+  "62": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "遮挡不足"
+  },
+  "63": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留来源门"
+  },
+  "64": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留亮度门"
+  },
+  "65": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保护有代价"
+  },
+  "66": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留本帧支撑"
+  },
+  "67": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留面积门"
+  },
+  "68": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留纹理门"
+  },
+  "69": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "只传细节"
+  },
+  "70": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保持色度"
+  },
+  "71": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "保留方向门"
+  },
+  "72": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "弃三边约束"
+  },
+  "73": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "拒绝无条件时间中值"
+  },
+  "74": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "弃双尺度加门"
+  },
+  "75": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "仅包络成立"
+  },
+  "76": {
+    "protocol": "recover/protocol.md",
+    "evidence": "recover/measurements.json",
+    "decision": "拒绝集成"
+  },
+  "77": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "78": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "79": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "80": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "81": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "82": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "83": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "84": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "85": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "86": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "87": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "88": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "89": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "90": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "停用"
+  },
+  "91": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "停用"
+  },
+  "92": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "93": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "94": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "95": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "96": {
+    "protocol": "fold/protocol.md",
+    "evidence": "fold/results.json",
+    "decision": "局部判据成立"
+  },
+  "97": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "未优于绝对值"
+  },
+  "98": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "局部有益"
+  },
+  "99": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "不能共用"
+  },
+  "100": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "采用轮廓"
+  },
+  "101": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "稳定"
+  },
+  "102": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "分区"
+  },
+  "103": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "需要校正"
+  },
+  "104": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "早晚误差下降"
+  },
+  "105": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "放弃全局增益"
+  },
+  "106": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "保住局部路纹"
+  },
+  "107": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "未侵入"
+  },
+  "108": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "已保护"
+  },
+  "109": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "随速度退场"
+  },
+  "110": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "有来源支持"
+  },
+  "111": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "保留雨动"
+  },
+  "112": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "保护灯带"
+  },
+  "113": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "保留过渡"
+  },
+  "114": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "保留尺度补偿"
+  },
+  "115": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "拒绝线性收口"
+  },
+  "116": {
+    "protocol": "ground/protocol.md",
+    "evidence": "ground/result.json",
+    "decision": "未新增截断"
+  },
+  "117": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/preflight/result.json",
+    "decision": "三次收口通过"
+  },
+  "118": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "留出误差下降"
+  },
+  "119": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "灯下保护未通过"
+  },
+  "120": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "入射光变化"
+  },
+  "121": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "明暗两侧可测"
+  },
+  "122": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "随卸载变化"
+  },
+  "123": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "未发现越界"
+  },
+  "124": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "未发现截断"
+  },
+  "125": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "两项可分离"
+  },
+  "126": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "合成次序未通过"
+  },
+  "127": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/result.json",
+    "decision": "继续拦截恢复"
+  },
+  "128": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/validation.json",
+    "decision": "初印失败后技术修复"
+  },
+  "129": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/validation.json",
+    "decision": "黄线通过"
+  },
+  "130": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/validation.json",
+    "decision": "接续量测通过"
+  },
+  "131": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/validation.json",
+    "decision": "跟踪覆盖不足"
+  },
+  "132": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/validation.json",
+    "decision": "停车量测通过"
+  },
+  "133": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/validation.json",
+    "decision": "雨动量测通过"
+  },
+  "134": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/final/validation.json",
+    "decision": "声画时钟通过"
+  },
+  "135": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/sealed.md",
+    "decision": "否决"
+  },
+  "136": {
+    "protocol": "screen/protocol.md",
+    "evidence": "screen/sealed.md",
+    "decision": "否决"
+  }
+}

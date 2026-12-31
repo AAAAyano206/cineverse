@@ -106,8 +106,18 @@ def compare(d,dest):
         finally:
             if proc.poll() is None:
                 proc.terminate()
-    info,*_=media(video,count=164,fps=12,size=(1600,508),compare=True)
-    if not info['media_contract']:
+    return verify_compare(video)
+
+def verify_compare(video):
+    from fractions import Fraction
+    info,pts,*_=media(video,count=164,fps=12,size=(1600,508),compare=True)
+    # A 41/3 second duration cannot be expressed in ffprobe's microsecond
+    # format field. Preserve the generic negative and verify each exact PTS.
+    info['comparison_clock']=(pts==[Fraction(i,12) for i in range(164)]
+        and info['duration_seconds']=='41/3' and info['last_frame_duration_seconds']=='1/12'
+        and info['video_only'] and info['unique_decoded_frames']==164 and info['size']==[1600,508]
+        and abs(Fraction(info['container_duration_seconds'])-Fraction(41,3))<=Fraction(1,2000000))
+    if not info['comparison_clock']:
         raise ValueError('invalid crop export')
     return info
 

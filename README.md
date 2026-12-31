@@ -6,6 +6,12 @@
 
 [五分钟交付路线与 42 项技术取舍](docs/plan.md) · [阶段验收](docs/gates.md) · [研究台账](research/ledger.md)
 
+## 037–136 · 回到《雨线》，九秒试印未胜过 010
+
+[100 项研究报告](research/136/README.md) · [逐项索引](research/136/index.json) · [两轮匿名审片](research/136/history/sealed.md) · [整镜原判](research/136/screen/sealed.md) · [母版与播放版](research/136/screen/final/validation.json)
+
+**保留 010，036 只作物理预演。** 在同一双车镜头上做了车底相邻帧恢复、近侧顶框残形与湿地接触光影实验。盲审最早在抽样中指出模型感的是 F58，早于车顶着地。五段全幅和局部均判平，跟踪覆盖另有退步，0/12、合格 0 秒。试印和半速对比受原片条款限制，仅在授权本地提供。公开复核运行 `python3 -B tools/check136.py`。
+
 ## 017–036 · 湿路单车翻覆，七秒连续有声预演
 
 [播放原速片](research/036/runout.mp4) · [四分之一速](research/036/runout-quarter.mp4) · [离线逐帧页，下载后打开](research/036/review.html) · [二十轮报告与复跑](research/036/README.md) · [独立原判](research/036/sealed.md)

@@ -1,0 +1,294 @@
+{
+  "Rainline-136-master.mp4": {
+    "matched": 113,
+    "missing": [
+      97,
+      98,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "motion_sha256": "6b0efa2b82d5892665d8a02a5371dcf0714e262a80c0855c97f9ef21dcb3d062",
+    "rest": 0.8874,
+    "reverse": 0,
+    "road_max": 1.2,
+    "samples": {
+      "0": {
+        "crop_laplacian_sd": 31.937,
+        "crop_mean": 63.771,
+        "whole_black": 0,
+        "whole_white": 67
+      },
+      "110": {
+        "crop_laplacian_sd": 15.354,
+        "crop_mean": 64.666,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "128": {
+        "crop_laplacian_sd": 15.738,
+        "crop_mean": 63.638,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "152": {
+        "crop_laplacian_sd": 14.572,
+        "crop_mean": 59.125,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "168": {
+        "crop_laplacian_sd": 14.669,
+        "crop_mean": 58.445,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "186": {
+        "crop_laplacian_sd": 15.098,
+        "crop_mean": 57.291,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "215": {
+        "crop_laplacian_sd": 15.157,
+        "crop_mean": 57.261,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "40": {
+        "crop_laplacian_sd": 23.245,
+        "crop_mean": 56.726,
+        "whole_black": 0,
+        "whole_white": 17
+      },
+      "64": {
+        "crop_laplacian_sd": 13.03,
+        "crop_mean": 59.055,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "75": {
+        "crop_laplacian_sd": 15.597,
+        "crop_mean": 68.582,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "95": {
+        "crop_laplacian_sd": 20.365,
+        "crop_mean": 69.6,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "96": {
+        "crop_laplacian_sd": 14.314,
+        "crop_mean": 68.782,
+        "whole_black": 0,
+        "whole_white": 0
+      }
+    },
+    "seam": 11.23,
+    "silver_step_difference": 0.0,
+    "stop_px": 0.099
+  },
+  "Rainline-136.mp4": {
+    "matched": 112,
+    "missing": [
+      97,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      118
+    ],
+    "motion_sha256": "67e0d27da41d84c53d4d46cf404e7a15733735a563fba2fc1fb99646b6f49cc4",
+    "rest": 0.7869,
+    "reverse": 0,
+    "road_max": 1.19,
+    "samples": {
+      "0": {
+        "crop_laplacian_sd": 31.915,
+        "crop_mean": 63.793,
+        "whole_black": 0,
+        "whole_white": 68
+      },
+      "110": {
+        "crop_laplacian_sd": 15.104,
+        "crop_mean": 64.706,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "128": {
+        "crop_laplacian_sd": 15.472,
+        "crop_mean": 63.705,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "152": {
+        "crop_laplacian_sd": 14.255,
+        "crop_mean": 59.218,
+        "whole_black": 3,
+        "whole_white": 0
+      },
+      "168": {
+        "crop_laplacian_sd": 14.29,
+        "crop_mean": 58.532,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "186": {
+        "crop_laplacian_sd": 14.873,
+        "crop_mean": 57.447,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "215": {
+        "crop_laplacian_sd": 15.109,
+        "crop_mean": 57.301,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "40": {
+        "crop_laplacian_sd": 23.241,
+        "crop_mean": 56.762,
+        "whole_black": 0,
+        "whole_white": 13
+      },
+      "64": {
+        "crop_laplacian_sd": 13.039,
+        "crop_mean": 59.057,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "75": {
+        "crop_laplacian_sd": 15.584,
+        "crop_mean": 68.615,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "95": {
+        "crop_laplacian_sd": 20.347,
+        "crop_mean": 69.626,
+        "whole_black": 0,
+        "whole_white": 0
+      },
+      "96": {
+        "crop_laplacian_sd": 14.281,
+        "crop_mean": 68.802,
+        "whole_black": 0,
+        "whole_white": 0
+      }
+    },
+    "seam": 11.216,
+    "silver_step_difference": 0.011,
+    "stop_px": 0.123
+  },
+  "assets": {
+    "Rainline-136-master.mp4": {
+      "audio_packet_clock_sha256": "fd8d32b695b7a2eb2d728acac732d0f91e688e97621bff53d4304e3072cd1ce3",
+      "samples_per_channel": 432000,
+      "video": {
+        "archive_sha256_matches": null,
+        "container_duration_seconds": "9",
+        "duration_seconds": "9",
+        "first_pts_seconds": "0",
+        "frame_index_range": [
+          0,
+          215
+        ],
+        "frames": 216,
+        "last_frame_duration_seconds": "1/24",
+        "last_pts_seconds": "215/24",
+        "nominal_frame_step_seconds": "1/24",
+        "ordered_decoded_sha256": "4ed149760e5c74b6ebc28ce2a8f96e1d4e497c9f519d09b6e6522ff6f7050895",
+        "ordered_video_packets_sha256": "83532bf6c30dc6c1b7b3188c2455d7a6432138e1bf14126c0ed8f05a183242ad",
+        "packet_count": 216,
+        "pixel_hash_count": 216,
+        "pts_strictly_increasing": true,
+        "pts_zero_based_uniform": true,
+        "sha256": "520ac3813a66d5dc78cb8ed7668995f3ba5beb319b581a037b202d2f7c17a69e",
+        "size": [
+          1344,
+          768
+        ],
+        "status": "decoded",
+        "time_base": "1/12288",
+        "unique_decoded_frames": 216,
+        "video_only": false,
+        "video_rate": "24"
+      }
+    },
+    "Rainline-136-quarter.mp4": {
+      "archive_sha256_matches": null,
+      "container_duration_seconds": "36",
+      "duration_seconds": "36",
+      "first_pts_seconds": "0",
+      "frame_index_range": [
+        0,
+        215
+      ],
+      "frames": 216,
+      "last_frame_duration_seconds": "1/6",
+      "last_pts_seconds": "215/6",
+      "media_contract": true,
+      "nominal_frame_step_seconds": "1/6",
+      "ordered_decoded_sha256": "23534a19ae90ff5f7377e12f016b8c0d6b1afa2ed45582027389a3239987e60c",
+      "ordered_video_packets_sha256": "14ac6eaddeec5ff16602c69c25a1a3341f35e76c30d484eb18f531a8ddc64c68",
+      "packet_count": 216,
+      "pixel_hash_count": 216,
+      "pts_strictly_increasing": true,
+      "pts_zero_based_uniform": true,
+      "sha256": "49ec9a7a0f3b77b019d46ebdf4abe096028db1d6a4b29b2ae62d47b77fd1f75b",
+      "size": [
+        1344,
+        768
+      ],
+      "status": "decoded",
+      "time_base": "1/12288",
+      "unique_decoded_frames": 216,
+      "video_only": true,
+      "video_rate": "6"
+    },
+    "Rainline-136.mp4": {
+      "audio_packet_clock_sha256": "fd8d32b695b7a2eb2d728acac732d0f91e688e97621bff53d4304e3072cd1ce3",
+      "samples_per_channel": 432000,
+      "video": {
+        "archive_sha256_matches": null,
+        "container_duration_seconds": "9",
+        "duration_seconds": "9",
+        "first_pts_seconds": "0",
+        "frame_index_range": [
+          0,
+          215
+        ],
+        "frames": 216,
+        "last_frame_duration_seconds": "1/24",
+        "last_pts_seconds": "215/24",
+        "nominal_frame_step_seconds": "1/24",
+        "ordered_decoded_sha256": "23534a19ae90ff5f7377e12f016b8c0d6b1afa2ed45582027389a3239987e60c",
+        "ordered_video_packets_sha256": "14ac6eaddeec5ff16602c69c25a1a3341f35e76c30d484eb18f531a8ddc64c68",
+        "packet_count": 216,
+        "pixel_hash_count": 216,
+        "pts_strictly_increasing": true,
+        "pts_zero_based_uniform": true,
+        "sha256": "174df6b9dce959e9661a9c3e567e4fe17d6b6e5c4d21ab33c97e03485335f030",
+        "size": [
+          1344,
+          768
+        ],
+        "status": "decoded",
+        "time_base": "1/12288",
+        "unique_decoded_frames": 216,
+        "video_only": false,
+        "video_rate": "24"
+      }
+    }
+  },
+  "changed_count": 146,
+  "clock_and_sound": true,
+  "exact_yuv": "b81b2a15864fac7007a0c9f5f77c067bea9d55eb14fd8b9beae8ef5c4491745a",
+  "first_delta": 70
+}

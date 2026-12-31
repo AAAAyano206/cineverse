@@ -1,0 +1,32 @@
+{
+  "archive_sha256_matches": null,
+  "comparison_clock": true,
+  "container_duration_seconds": "13666667/1000000",
+  "duration_seconds": "41/3",
+  "first_pts_seconds": "0",
+  "frame_index_range": [
+    0,
+    163
+  ],
+  "frames": 164,
+  "last_frame_duration_seconds": "1/12",
+  "last_pts_seconds": "163/12",
+  "media_contract": false,
+  "nominal_frame_step_seconds": "1/12",
+  "ordered_decoded_sha256": "09613ade38cd8104326fb3db5b503bb686af2aa89d4bd4d1a3c611e2cb0f0324",
+  "ordered_video_packets_sha256": "99ae7691b9ce1b4cfcc737a335541083c49a9a77ca7712b7cfdbc0984ed9b185",
+  "packet_count": 164,
+  "pixel_hash_count": 164,
+  "pts_strictly_increasing": true,
+  "pts_zero_based_uniform": true,
+  "sha256": "cac9dc18ce76ddacf45032f79bcc90079655c70d822dbee7e839901c33bd9905",
+  "size": [
+    1600,
+    508
+  ],
+  "status": "decoded",
+  "time_base": "1/12288",
+  "unique_decoded_frames": 164,
+  "video_only": true,
+  "video_rate": "12"
+}

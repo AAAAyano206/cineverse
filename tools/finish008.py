@@ -32,7 +32,7 @@ def now():
     return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
 
 
-def reserve(mode, source, refs):
+def reserve(mode, source, refs, native=False):
     BUDGET.parent.mkdir(exist_ok=True, parents=True)
     scripts = ('finish007', 'shell007', 'impact007', 'matte008', 'cage008', 'cabin008', 'finish008')
     hashes = {n:file_hash(ROOT/'tools'/(n+'.py')) for n in scripts}
@@ -43,6 +43,8 @@ def reserve(mode, source, refs):
         require(sum(r['mode']==mode for r in prior)<LIMITS[mode], 'round limit')
         record = dict(mode=mode, attempt=len(prior)+1, source=file_hash(source),
                       references=[file_hash(p) for p in refs], scripts=hashes, utc=now())
+        if native:
+            record['post_review'] = 'transmitted light only'
         f.write(json.dumps(record)+'\n')
         f.flush()
         os.fsync(f.fileno())
@@ -62,14 +64,14 @@ def width(image, f):
                      cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 
 
-def process(image, f, treatment):
+def process(image, f, treatment, native=False):
     src = width(image,f)
     note = dict(frame=f)
     if treatment and f>=69:
         _, _, dy, response = cage008.pose(f)
         note.update(response, **cabin008.aperture_stats(f))
         settled = matte008.lower(src,f,dy)
-        output = cabin008.tint(src,settled,f)
+        output = cabin008.tint(src,settled,f,native=native)
         delta = cv2.absdiff(output,src)
         require(not delta[425:].any() and not delta[:50].any()
                 and not delta[:,:210].any() and not delta[:,768:].any(), 'unbounded motion')
@@ -101,7 +103,7 @@ def writer(dst, detail, src):
                 proc.terminate()
 
 
-def encode(src,dst,treatment):
+def encode(src,dst,treatment,native=False):
     rows = []
     if treatment:
         # Fill disoccluded strips only with evidence from this exact print.
@@ -116,7 +118,7 @@ def encode(src,dst,treatment):
         for f in range(96):
             image = np.frombuffer(rgb.read(W*H*3),np.uint8).reshape(H,W,3)
             buf = yuv.read(W*H*3//2)
-            out,note = process(image,f,treatment)
+            out,note = process(image,f,treatment,native)
             if out is not image:
                 buf = io.remap_delta(buf,image,out)
             note['yuv_sha256'] = hashlib.sha256(buf).hexdigest()
@@ -165,6 +167,7 @@ def main():
     p.add_argument('source',type=Path)
     p.add_argument('output',type=Path)
     p.add_argument('--pair',nargs=2,type=Path,default=[])
+    p.add_argument('--native', action='store_true', help='post-review surface ablation')
     a = p.parse_args()
     require(file_hash(a.source)==io.ARCHIVE['sha256'], 'expected 006')
     require(bool(a.pair)==(a.mode=='detail'), 'paired prints required only for detail')
@@ -172,10 +175,11 @@ def main():
     note = dst.with_suffix('.json')
     require(not dst.exists() and not note.exists() and dst.suffix=='.mp4','new output only')
     dst.parent.mkdir(exist_ok=True,parents=True)
-    ticket = reserve(a.mode,a.source,a.pair)
+    require(not a.native or a.mode=='candidate', 'correction must count as a candidate')
+    ticket = reserve(a.mode,a.source,a.pair,a.native)
     start = time.monotonic()
     result = (diptych(a.source,dst,a.pair) if a.mode=='detail' else
-              encode(a.source,dst,a.mode!='control'))
+              encode(a.source,dst,a.mode!='control',a.native))
     peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
     if sys.platform=='darwin':
         peak /= 1024.

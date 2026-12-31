@@ -67,7 +67,7 @@ def aperture_stats(f):
                 smallest_link_projection_px=round(float(spans.min()),4))
 
 
-def tint(plate, lowered, f):
+def tint(plate, lowered, f, *, native=False):
     """Rasterise four articulated side panels and their shared folded edges.
 
     Use the current plate for transmission and highlights. Only the visible
@@ -119,6 +119,9 @@ def tint(plate, lowered, f):
     ink = back.copy()
     mask = uv[:,:,0]>=0
     ink[mask] = glass[mask]*luma[mask,None]+np.float32([3.,4.,5.])
+    if native:
+        transmit(region, nodes, coords, uv, glass, luma, back, s, dy)
+        return lowered
     # Highlights on the flattened structural lips use preselected paint
     # samples. The deformed beam and its glint share vertices at every join.
     def stroke(points, width, bgr, strength=1., offset=(0.,0.)):
@@ -187,3 +190,35 @@ def tint(plate, lowered, f):
     fused = cv2.resize(soft,(ex-ox,ey-oy),interpolation=cv2.INTER_AREA)
     region[:] = np.clip(np.rint(region.astype(np.float32)+fused),0,255).astype(np.uint8)
     return lowered
+
+
+def transmit(region, nodes, coords, uv, glass, luma, back, s, travel):
+    """Post-review treatment. Shade only transmitted plate light, no line art."""
+    def distance(a, b):
+        axis = b-a
+        u = np.clip(((coords-a)@axis)/(axis@axis),0.,1.)
+        delta = coords-a-u[...,None]*axis
+        return np.hypot(delta[...,0],delta[...,1])/s
+
+    # The inspected material is narrow. Boundary pixels must keep the
+    # original seal and spray, even when the pane is only six pixels tall.
+    valid = (uv[:,:,0] >= 0).astype(np.uint8)
+    inside = cv2.distanceTransform(valid,cv2.DIST_L2,3)/s
+    envelope = np.clip((inside-.23)/1.95,0.,1.)
+    light = np.clip(.83+.15*luma,.93,1.06)
+    transmitted = glass*light[...,None]
+    # Sampled rear, centre and front posts have dark cores. The projected
+    # metal width tapers toward the roof. Never lay a new chrome line over it.
+    for i, radius in enumerate((1.45,2.8,1.75)):
+        a,k,b = nodes[i]
+        d = np.minimum(distance(a,k),distance(k,b))
+        shade = np.exp(-.5*(d/radius)**2)*.60
+        transmitted += (np.float32([25.,17.,12.])-transmitted)*shade[...,None]
+    # Transmitted, mist-obscured detail and wet specular highlights from
+    # the same input exposure. Blur the *difference*, leaving the plate grain.
+    veil = np.clip((back[...,1]-54.)/52.,0.,1.)
+    mix = envelope*(1.-.75*veil)*min(1.,travel/7.)
+    delta = (transmitted-back)*mix[...,None]
+    soft = cv2.GaussianBlur(np.float32(delta),(0,0),sigmaX=4.4,sigmaY=3.9)
+    edit = cv2.resize(soft,(region.shape[1],region.shape[0]),interpolation=cv2.INTER_AREA)
+    region[:] = np.clip(np.rint(region+edit),0,255).astype(np.uint8)

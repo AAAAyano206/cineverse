@@ -1,0 +1,15 @@
+{
+  "picture_sha256": "c1b20c2504579d2a9d9e55b9d78c127c75e9dd48b7cced899afadbcffb7d0db7",
+  "fps": 24,
+  "count": 96,
+  "sheets": {
+    "M7-01.jpg": "40b7c91e2f148255a32d21f4afc67f2e3e13f36e98e0b9fc6c26dcb9b2d49913",
+    "M7-02.jpg": "1f45f379ed8788d8c467a9723ecede93759f90def6bb8badeab9a2c1e8be6512",
+    "M7-03.jpg": "4a6a666a1e8ddd83ba1f73adfce1b2261ebf45a8529f53ccaf508a3a24c3b24a",
+    "M7-04.jpg": "1c503de8e3c95a284a63dd89d93694f7790cdd87380a5573936952bd2ff3cccb",
+    "M7-05.jpg": "46636edecdc4fd5b34df4e6a6767a343185594696275a19e09254cc8e4ee85f3",
+    "M7-06.jpg": "26bebed329d1f1a0473aa0251e9ea07a6932ba5b055d1bbaf36a48d267d8e8cf",
+    "M7-07.jpg": "0d61c243e76d603fd30d6ba994d7a18592b35f13d5245b098f0a1edc07165692",
+    "M7-08.jpg": "74c420a260c8ad16ba8d7e368c33aa1562b29f18302cd83fc54d3e86ef1264c0"
+  }
+}

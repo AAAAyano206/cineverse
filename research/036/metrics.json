@@ -1,0 +1,100 @@
+{
+  "movie": {
+    "sha256": "159c701979e87c0dd25e1a94253e301468975ff99002d3fc92424732f07fa84c",
+    "archive_sha256_matches": null,
+    "status": "decoded",
+    "size": [
+      1024,
+      576
+    ],
+    "frames": 168,
+    "frame_index_range": [
+      0,
+      167
+    ],
+    "video_rate": "24",
+    "time_base": "1/12288",
+    "first_pts_seconds": "0",
+    "last_pts_seconds": "167/24",
+    "duration_seconds": "7",
+    "container_duration_seconds": "7",
+    "last_frame_duration_seconds": "1/24",
+    "nominal_frame_step_seconds": "1/24",
+    "pts_zero_based_uniform": true,
+    "pts_strictly_increasing": true,
+    "video_only": false,
+    "media_contract": false,
+    "packet_count": 168,
+    "pixel_hash_count": 168,
+    "unique_decoded_frames": 168,
+    "ordered_decoded_sha256": "b17da3eaf2ecfc8db950cd89e79498117e4b80bded88130992146962f73cd293",
+    "ordered_video_packets_sha256": "5b4d1ecfcc588a92dee7cc9778b46c184642060fd5279c9d9d49c0de54ff4013",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "duration": "7.000000",
+        "nb_frames": "168"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "duration": "7.000000",
+        "nb_frames": "330"
+      }
+    ],
+    "av_contract": true,
+    "decoded_samples_per_channel": 336000,
+    "audio_pcm_sha256": "4f8ef9bb870d7b64b9b2910a04edd523ad6971f31d42c75bb5050abc69150447"
+  },
+  "seed": 7311,
+  "raw_sha256": "4fe59021e68c42f6c9ab899a356a3c1fa7e3df4135c4b16d4d4f49082c959bb4",
+  "sound": {
+    "rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "samples_per_channel": 336000,
+    "seed": 65036,
+    "pcm_peak_dbfs": -3.344,
+    "pcm_rms_dbfs": -26.008,
+    "integrated_lufs": -22.557,
+    "events_s": {
+      "trip": 1.1333333333333333,
+      "side_contact": 1.5677083333333333,
+      "roof_impact": 2.095833333333333,
+      "rebound": 2.236458333333333,
+      "roof_settle": 2.339583333333333,
+      "stop": 6.010416666666667
+    },
+    "triggers_s": {
+      "trip": 1.1333333333333333,
+      "side_contact": 1.5677083333333333,
+      "roof_impact": 2.095833333333333,
+      "roof_settle": 2.339583333333333,
+      "stop": 6.010416666666667
+    },
+    "slide_grains": 148,
+    "master": "9ce75079e5abfbab880ec2f8d0d85b7a6c5e00847c21313f012174a1614fca4b"
+  },
+  "events": {
+    "trip": 1.1333333333333333,
+    "side_contact": 1.5677083333333333,
+    "roof_impact": 2.095833333333333,
+    "rebound": 2.236458333333333,
+    "roof_settle": 2.339583333333333,
+    "roof_crown_impact": 2.5854166666666667,
+    "crush_start": 2.60625,
+    "crush_last": 2.892708333333333,
+    "slide": 2.5854166666666667,
+    "stop": 6.010416666666667,
+    "roll_90": 1.546875,
+    "roll_180": 2.5885416666666665
+  },
+  "drift": 0.0,
+  "max_trigger_error": 0.0,
+  "gate": true,
+  "film_accepted": false,
+  "finding": "原速片 168 帧、7 秒，PCM 触发误差上限 0.000 ms，末半秒车体位移 0.00 mm。"
+}

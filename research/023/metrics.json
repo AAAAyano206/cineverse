@@ -1,0 +1,95 @@
+{
+  "rows": [
+    {
+      "view": "A",
+      "deg": 0,
+      "protected": {
+        "pixels": 73400,
+        "mae": 0.0017574931880108991,
+        "p95": 0.0
+      },
+      "boxes": {
+        "hood": 0.0,
+        "door": 0.0
+      },
+      "wheel": [
+        10.959232913182746,
+        0.05898747868047756
+      ]
+    },
+    {
+      "view": "A",
+      "deg": 90,
+      "floor": {
+        "roi": 33467,
+        "marked": 33467,
+        "fraction": 1.0
+      }
+    },
+    {
+      "view": "A",
+      "deg": 120,
+      "floor": {
+        "roi": 33511,
+        "marked": 33511,
+        "fraction": 1.0
+      }
+    },
+    {
+      "view": "B",
+      "deg": 0,
+      "protected": {
+        "pixels": 63834,
+        "mae": 0.0037858612442689893,
+        "p95": 0.0
+      }
+    },
+    {
+      "view": "B",
+      "deg": 90,
+      "floor": {
+        "roi": 24718,
+        "marked": 24685,
+        "fraction": 0.998664940529169
+      }
+    },
+    {
+      "view": "B",
+      "deg": 120,
+      "floor": {
+        "roi": 23373,
+        "marked": 23373,
+        "fraction": 1.0
+      }
+    },
+    {
+      "view": "C",
+      "deg": 0,
+      "protected": {
+        "pixels": 80270,
+        "mae": 0.0008845147626759686,
+        "p95": 0.0
+      }
+    },
+    {
+      "view": "C",
+      "deg": 270,
+      "floor": {
+        "roi": 28550,
+        "marked": 28550,
+        "fraction": 1.0
+      }
+    },
+    {
+      "view": "C",
+      "deg": 300,
+      "floor": {
+        "roi": 17300,
+        "marked": 17300,
+        "fraction": 1.0
+      }
+    }
+  ],
+  "gate": true,
+  "finding": "三个机位保护区差为 0.002、0.004、0.001，六个底面最低 99.87%。"
+}

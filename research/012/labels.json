@@ -1,0 +1,45 @@
+{
+  "size": [
+    1728,
+    1104
+  ],
+  "az_el_deg": [
+    [
+      57,
+      12
+    ],
+    [
+      237,
+      12
+    ]
+  ],
+  "order": [
+    "rear +Y",
+    "front +Y",
+    "rear -Y",
+    "front -Y"
+  ],
+  "xy_px": [
+    [
+      1309,
+      687
+    ],
+    [
+      618,
+      804
+    ],
+    [
+      669,
+      798
+    ],
+    [
+      1353,
+      670
+    ]
+  ],
+  "source": "manual hub center estimates on Camry oblique reprojections, before receiving fit; no new photographs",
+  "image_sha256": [
+    "c76b3828a0c6fc1909cc777288da8f4eef94de30532787a30b27d2eca09dff57",
+    "b696222f9774ecc59496fcf39f70b6375411e5d7995a88da8314569b281c977a"
+  ]
+}

@@ -13,8 +13,8 @@ def main():
     rows=[(str(a),str(a)+' DEG') for a in (0,45,90,120,150,180,270)]
     groups=[str(n-1),str(n)] if n!=16 else ['11','16']
     if n==16:
-        rows=[(str(a),str(a)+' DEG') for a in (0,45,90,120,150,180,270)]
-        rows += [(f'{i}-{a}',f'{i} / {a} DEG') for i in ('B','C') for a in (0,90,120,180)]
+        for i,angles in [('B',(0,90,120,180)),('C',(0,270,300,180))]:
+            rows += [(f'{i}-{a}',f'{i} / {a} DEG') for a in angles]
     d=WORK/key
     folder=d/'blind'
     folder.mkdir(exist_ok=False)

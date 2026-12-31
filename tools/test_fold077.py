@@ -1,8 +1,11 @@
 import json
 import unittest
 
-import cv2
-import numpy as np
+try:
+    import cv2
+    import numpy as np
+except ModuleNotFoundError as exc:
+    raise unittest.SkipTest("optional image tests require NumPy and OpenCV") from exc
 
 import fold077
 

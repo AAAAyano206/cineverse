@@ -1,0 +1,25 @@
+{
+  "attempts": [
+    {
+      "operation": "decode and validate trial",
+      "outcome": "Missing transfer and primaries flags in master",
+      "file": "Rainline-136-master.mp4"
+    },
+    {
+      "operation": "metadata-only remux, failed verification",
+      "outcome": "Pixel hash unchanged by remux, original master already mismatched raw YUV",
+      "decoded": "176979f45aeacd8e1e96ed4929335ace7c5ef84637d84da9a23cdea4e516b50a",
+      "frame0_different_samples": 704958
+    }
+  ],
+  "synthetic_roundtrip": {
+    "raw_input_unspecified": false,
+    "raw_input_tagged_bt709": true
+  },
+  "budget": {
+    "technical_reprint": 1,
+    "new_content": 0,
+    "blind_redraw": 0
+  },
+  "locked": "Use exactly the same input YUV hash, only correct video input/output metadata. Initial rejection remains in force."
+}

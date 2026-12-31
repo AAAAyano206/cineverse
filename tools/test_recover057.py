@@ -1,8 +1,11 @@
 """Regression tests for recovery boundaries and neighbor evidence gates."""
 import unittest
 
-import cv2
-import numpy as np
+try:
+    import cv2
+    import numpy as np
+except ModuleNotFoundError as exc:
+    raise unittest.SkipTest("optional image tests require NumPy and OpenCV") from exc
 import recover057 as recover
 
 

@@ -186,7 +186,7 @@ class Ground:
                            np.clip((84.-self.v)/35.,0.,1.))
         # The right-hand dash is truncated on the real plate. Its
         # continuation uses the new painted line instead of splicing tips.
-        clear *= 1.-np.clip((self.u-775.)/230.,0.,1.)*np.clip((self.v-365.)/55.,0.,1.)
+        clear = clear * (1.-np.clip((self.u-775.)/230.,0.,1.)*np.clip((self.v-365.)/55.,0.,1.))
         mask = np.maximum(mask,clear*np.clip(guide/42.,0.,1.))
         # A short, road-registered transfer on the unobstructed outer rows.
         # It keeps fine highlight structure up to the first lane transition.

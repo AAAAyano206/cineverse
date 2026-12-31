@@ -1,0 +1,122 @@
+{
+  "columns": [
+    "K8",
+    "S3"
+  ],
+  "fps": 24,
+  "zero_based": true,
+  "sheets": {
+    "T1.jpg": {
+      "frames": [
+        0,
+        10,
+        20,
+        32
+      ],
+      "crop_whxy": [
+        730,
+        335,
+        286,
+        260
+      ],
+      "scale": 1,
+      "sha256": "8c92b4922e49997e84ba0dbe6261c1a00208fe9e45d806828542491ba91c5869"
+    },
+    "T2.jpg": {
+      "frames": [
+        40,
+        42,
+        45,
+        48
+      ],
+      "crop_whxy": [
+        750,
+        410,
+        265,
+        190
+      ],
+      "scale": 1,
+      "sha256": "70f855849d278fb0cb7ac9e5ae7387481f2b69159339e4bbf60fb790e1f4e6e1"
+    },
+    "T3.jpg": {
+      "frames": [
+        55,
+        60,
+        64,
+        68
+      ],
+      "crop_whxy": [
+        660,
+        356,
+        238,
+        70
+      ],
+      "scale": 1,
+      "sha256": "a90975390495090defb0a5e428d88c17ce1a9866ea3a0742d993e76b2ca12a86"
+    },
+    "T4.jpg": {
+      "frames": [
+        70,
+        72,
+        73,
+        74
+      ],
+      "crop_whxy": [
+        670,
+        342,
+        118,
+        64
+      ],
+      "scale": 1,
+      "sha256": "675a3775b2318218a6922aca4cd90361ce5afaf55a651099177296535979f96d"
+    },
+    "T5.jpg": {
+      "frames": [
+        75,
+        76,
+        77,
+        79
+      ],
+      "crop_whxy": [
+        660,
+        321,
+        112,
+        65
+      ],
+      "scale": 1,
+      "sha256": "3e7a061fac1aa6953c4c1c8d7f8f963993c85810abdffdd6ce993b426fbef8dd"
+    },
+    "T6.jpg": {
+      "frames": [
+        81,
+        85,
+        90,
+        95
+      ],
+      "crop_whxy": [
+        660,
+        312,
+        112,
+        65
+      ],
+      "scale": 1,
+      "sha256": "d5e19e57c85b418807151cc09d053b7a42d5f7789801bb9f31cd509dbedfd1d2"
+    },
+    "T7.jpg": {
+      "frames": [
+        12,
+        47,
+        66,
+        74
+      ],
+      "crop_whxy": [
+        672,
+        384,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "4f5c933b30dcb6bfb784869e51daf11cb1d6a8d5f1b21a37c89c7f48a5780eb7"
+    }
+  }
+}

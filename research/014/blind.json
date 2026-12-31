@@ -1,0 +1,36 @@
+{
+  "columns": [
+    "Q2",
+    "P8"
+  ],
+  "frames": {
+    "v01.jpg": {
+      "view": "0",
+      "sha256": "26754dbf6d825480a06fa0d7f6f51fea8cbe7bcc5eca7710a43c87717aedc762"
+    },
+    "v02.jpg": {
+      "view": "45",
+      "sha256": "0c862733b8f04db9d6b726a70a0ed1a25c933894c615a1cdf3effb2411c19a8a"
+    },
+    "v03.jpg": {
+      "view": "90",
+      "sha256": "f80d399752061528bc721807925708d4cfbd23331ecb3362b27457de30656983"
+    },
+    "v04.jpg": {
+      "view": "120",
+      "sha256": "eb91013a9152d99a5795cd08878fa85fcb446fa2359d7a1cbc8b6bb72154cc40"
+    },
+    "v05.jpg": {
+      "view": "150",
+      "sha256": "da6d1f76badc0552724ddcec9aa3e940fea948635d9a8664b2fb711fa7aa5c54"
+    },
+    "v06.jpg": {
+      "view": "180",
+      "sha256": "4e632bc766535255faae68da56c75f63e624ef8c86d04316236edaf467bea7a8"
+    },
+    "v07.jpg": {
+      "view": "270",
+      "sha256": "89380ef7ab39264d725e0cf43db021b0208c59978d540d1ce9dac50017fdfd6c"
+    }
+  }
+}

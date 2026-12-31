@@ -43,11 +43,18 @@ def trim(p,layout):
     s = np.minimum(1.,cap/np.sqrt(np.linalg.eigvalsh(cov)[:,-1]))
     f = np.stack([s,s,np.minimum(fz,s)],axis=1)
     new = f[:,:,None]*cov*f[:,None,:]
+    # Nearly planar PLY samples have eigenvalues near double precision zero.
+    # Reject material negatives. Correct only the transformed flat samples.
+    minimum = np.linalg.eigvalsh(new)[:,0]
+    require(minimum.min()>=-1.e-13,'negative covariance')
+    flat = minimum<1.e-14
+    new[flat] += np.eye(3)*1.e-13
     out = p.copy()
     change = ((f!=1).any(axis=1) & (z<-.16))
     out[change,3:12] = (A @ new[change] @ A.T).reshape(-1,9)
     require(np.all(np.linalg.eigvalsh(new[change])>0),'covariance degeneracy')
     return out,keep,dict(input=len(p),removed=int((~keep).sum()),
+                         regularized=int((keep & change & flat).sum()),
                          bounded=int((keep & change).sum()),untouched=int((keep & ~change).sum()))
 
 

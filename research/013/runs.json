@@ -1,0 +1,79 @@
+[
+  {
+    "round": "013",
+    "slot": "candidate",
+    "utc": "2026-12-31T16:14:38.067954+00:00",
+    "inputs": {
+      "research/013/protocol.md": "93d2395bd08d91c9e037d449ae8ad020ed0c0c446763e53a63be86ba8dbc523d",
+      "research/011/poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+      "tools/trial012.py": "0a552edbdca091f55690a242970ae1f927b158ec21bf04a6713a1cf471177f3f",
+      "tools/scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+      "tools/cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+      "tools/splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+      "tools/render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+      "research/012/metrics.json": "c2a69025e6f8b1f87038ef1d0c0593b0cf07923cb5d0c78141c3443fcc00d850",
+      "tools/field013.py": "98922d2946b0b98eda893dc1f503232a0184d8345efd6c6a8931d2c81b12b1c6",
+      "tools/spill013.py": "2e7a0ee577c45a5f73521e794eb113d9690a2fafb01d267c87290ddf64c2d4cc",
+      "research/011/screening.json": "a4e8d057071825e1c76b5006ea3c4bff6796bc931cdc89e859101f6fb26c9ccc",
+      "camry.ply": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+    },
+    "status": "failed",
+    "error": "ValueError",
+    "wall_s": 0.0562,
+    "process_peak_mib": 181.36
+  },
+  {
+    "round": "013",
+    "slot": "repair",
+    "utc": "2026-12-31T16:14:57.897643+00:00",
+    "inputs": {
+      "research/013/protocol.md": "93d2395bd08d91c9e037d449ae8ad020ed0c0c446763e53a63be86ba8dbc523d",
+      "research/011/poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+      "tools/trial012.py": "0a552edbdca091f55690a242970ae1f927b158ec21bf04a6713a1cf471177f3f",
+      "tools/scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+      "tools/cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+      "tools/splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+      "tools/render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+      "research/012/metrics.json": "c2a69025e6f8b1f87038ef1d0c0593b0cf07923cb5d0c78141c3443fcc00d850",
+      "tools/field013.py": "3d813fc7ddd0a6fbca9def0e49a5cdb95db9137945fe3adc6aa28a63c23ed5ce",
+      "tools/spill013.py": "2e7a0ee577c45a5f73521e794eb113d9690a2fafb01d267c87290ddf64c2d4cc",
+      "research/011/screening.json": "a4e8d057071825e1c76b5006ea3c4bff6796bc931cdc89e859101f6fb26c9ccc",
+      "camry.ply": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+    },
+    "status": "complete",
+    "artifacts": {
+      "angles.jpg": "ea2b8ebd55dafb8b94aaf5bcfe42880296d0361b9bcaefd6a478920e5c70b4ff",
+      "metrics.json": "c152a9861134191c19ef5936073e74b886001d667bd59f051b1a9f932bdf6e79",
+      "sides.png": "38ad7d914f8e08f1435b68c69777137246e65d72f0f2ce2046b7181fde359221"
+    },
+    "wall_s": 2.5073,
+    "process_peak_mib": 286.81
+  },
+  {
+    "round": "013",
+    "slot": "replay",
+    "utc": "2026-12-31T16:15:00.634380+00:00",
+    "inputs": {
+      "research/013/protocol.md": "93d2395bd08d91c9e037d449ae8ad020ed0c0c446763e53a63be86ba8dbc523d",
+      "research/011/poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+      "tools/trial012.py": "0a552edbdca091f55690a242970ae1f927b158ec21bf04a6713a1cf471177f3f",
+      "tools/scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+      "tools/cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+      "tools/splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+      "tools/render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+      "research/012/metrics.json": "c2a69025e6f8b1f87038ef1d0c0593b0cf07923cb5d0c78141c3443fcc00d850",
+      "tools/field013.py": "3d813fc7ddd0a6fbca9def0e49a5cdb95db9137945fe3adc6aa28a63c23ed5ce",
+      "tools/spill013.py": "2e7a0ee577c45a5f73521e794eb113d9690a2fafb01d267c87290ddf64c2d4cc",
+      "research/011/screening.json": "a4e8d057071825e1c76b5006ea3c4bff6796bc931cdc89e859101f6fb26c9ccc",
+      "camry.ply": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+    },
+    "status": "complete",
+    "artifacts": {
+      "angles.jpg": "ea2b8ebd55dafb8b94aaf5bcfe42880296d0361b9bcaefd6a478920e5c70b4ff",
+      "metrics.json": "c152a9861134191c19ef5936073e74b886001d667bd59f051b1a9f932bdf6e79",
+      "sides.png": "38ad7d914f8e08f1435b68c69777137246e65d72f0f2ce2046b7181fde359221"
+    },
+    "wall_s": 2.5016,
+    "process_peak_mib": 288.58
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "adopted": false,
+  "source": "010",
+  "tested_scene_frames": 10,
+  "changed_scene_frames": 0,
+  "required_qualified_frames": 3,
+  "qualified_scene_frames": 0,
+  "reason": "候选在十个非留出场景帧上逐像素等于 010，无可辨结构恢复。",
+  "deterministic_sha256": "989d68686d4c6dafa4b88f9d443a20b2fb07e655d2a010c8ec69ddc4edeb93cb"
+}

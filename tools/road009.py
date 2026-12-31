@@ -26,7 +26,7 @@ def grade(src):
 # Road coordinates at x=437. The far rows become thinner in projection.
 # Start, length and gap come from the last source frame, in native pixels.
 MARKS = [
-    (-15, 699, 91, 266, 1.3), (4, 679, 108, 286, 1.55),
+    (-23, 699, 91, 266, 1.3), (-5, 679, 108, 286, 1.55),
     (16, 666, 114, 313, 1.65), (43, 646, 128, 347, 1.85),
     (77, 622, 146, 394, 2.15), (116, 592, 179, 445, 2.35),
     (188, 550, 211, 531, 2.9), (243.45, 0, 0, 0, 5.25),
@@ -177,9 +177,20 @@ class Ground:
         for y, *_ in MARKS:
             mask *= np.clip((abs(v0-y)-8.)/5.,0.,1.)
         mask *= np.clip((1350.-self.u)/162.,0.,1.)
-        bright = (plate[:,:,1]>102).astype(np.uint8)
+        bright = (plate[:,:,1]>137).astype(np.uint8)
         bright = cv2.dilate(bright, np.ones((13,17),np.uint8))
-        mask *= 1.-cv2.GaussianBlur(bright.astype(F),(0,0),1.9)
+        # Exclude paint remnants but keep soft, bright puddles intact.
+        mask *= 1.-cv2.GaussianBlur(bright.astype(F),(0,0),4.8)
+        guide = np.minimum(np.minimum(self.u,W-1-self.u),np.minimum(self.v,H-1-self.v))
+        clear = np.maximum(np.clip((self.v-362.)/55.,0.,1.),
+                           np.clip((84.-self.v)/35.,0.,1.))
+        # The right-hand dash is truncated on the real plate. Its
+        # continuation uses the new painted line instead of splicing tips.
+        clear *= 1.-np.clip((self.u-775.)/230.,0.,1.)*np.clip((self.v-365.)/55.,0.,1.)
+        mask = np.maximum(mask,clear*np.clip(guide/42.,0.,1.))
+        # A short, road-registered transfer on the unobstructed outer rows.
+        # It keeps fine highlight structure up to the first lane transition.
+        self.edge = np.clip((np.maximum(self.v-350.,96.-self.v))/55.,0.,1.)
         self.source = np.dstack((plate,grade(mask*255.)))
 
     def render(self,m):
@@ -205,6 +216,10 @@ class Ground:
             src_y = B+(v-245.)+(SLOPE+.000107*(v-245.))*(u-A)
             plate = cv2.remap(self.source, u,src_y,cv2.INTER_LINEAR)
             fade = plate[:,:,3:4].astype(F)*((1.-smooth((n-1.)/21.))/255.)
+            # Gradually replace the high-contrast photographed lane marks.
+            paint = np.clip((plate[:,:,1].astype(F)-95.)/28.,0.,1.)
+            paint = cv2.dilate(paint, np.ones((11,21),np.uint8))
+            fade *= 1.-(paint*self.edge*smooth((n-1.)/4.))[:,:,None]
             road = grade(road.astype(F)+(plate[:,:,:3].astype(F)-road)*fade+.5)
         gouge = cv2.remap(self.trail,mx,my,cv2.INTER_LINEAR)
         fade = np.clip((-x-17.)/48.,0.,1.)

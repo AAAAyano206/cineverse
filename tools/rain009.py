@@ -58,7 +58,7 @@ def wetprint(frame, part, cx, cy, scale, rng, silver=False):
     if silver:
         # Back light and leading headlamp have different wet-road spectra.
         shiver = np.clip(1.+.28*d2+.18*disturbance,.2,1.9)
-        for xi,yi,tone in ((-146,59,[13.,18.,79.]),(143,39,[72.,96.,112.])):
+        for xi,yi,tone in ((-146,51,[7.,11.,46.]),(143,38,[66.,88.,102.])):
             glow = bell(u+2.*disturbance,v,xi,yi,7.5,19.)*shiver
             zone += glow[...,None]*np.array(tone,F)
     else:
@@ -161,6 +161,9 @@ class Grit:
                     rng.uniform(0.,1.)))
     def draw(self,frame,m):
         s = m['scale']
+        # Integrate the moving flecks and their shadows into the shutter
+        # footprint instead of stamping high-contrast points over the wet road.
+        under = frame.copy()
         for f,u,v,vx,vy,height,r,phase,gloss in self.chips:
             t = m['frame']-f
             if t<0:
@@ -180,7 +183,7 @@ class Grit:
                     w = (t-start)/period
                     h = height*4.*w*(1.-w)*e
             angle = phase+min(t,13)*1.07
-            diffuse = np.array([28.,22.,16.])
+            diffuse = np.array([37.,31.,25.])
             spec = (max(0.,sin(angle))**5)*gloss
             color = diffuse + np.array([134.,128.,124.])*spec
             dy = h*.34
@@ -190,6 +193,7 @@ class Grit:
             dx,dy = r*np.cos(angle),r*np.sin(angle)*.6
             cv2.line(frame,(round(x-dx),round(y-dy)),(round(x+dx),round(y+dy)),
                      tuple(map(float,color)),2 if r>2.4 else 1)
+        frame[:] = under + cv2.GaussianBlur(frame-under,(0,0),sigmaX=.68+.205*m['speed_mps'],sigmaY=.61)
 
 
 class Shot:
@@ -199,6 +203,14 @@ class Shot:
         self.silver = Passing(plate)
         self.spray = Mist()
         self.grit = Grit()
+        self.residual = None
+        # At exactly the source viewpoint, compare diffuse light on the
+        # replacement layers with the photographed illumination and plume.
+        # Transfer the low frequencies only, without copying any silhouettes.
+        predicted = self.frame(CUT)
+        diffuse = plate.astype(F)-predicted.astype(F)
+        self.residual = cv2.GaussianBlur(diffuse,(0,0),sigmaX=15.,sigmaY=8.4)
+        self.residual[360:] *= .18
 
     def frame(self,f):
         m = sample(f)
@@ -218,6 +230,10 @@ class Shot:
         self.grit.draw(shot,m)
         composite(shot,car)
         self.spray.spatter(shot,m,rng)
+        if self.residual is not None and n<13:
+            shift = np.float32([[1.,0.,m['x']-437.],[0.,1.,m['y']-268.]])
+            fill = cv2.warpAffine(self.residual,shift,(W,H),borderMode=cv2.BORDER_REPLICATE)
+            shot += fill*(1.-smooth((n-1.)/12.))
         finish(shot,m,rng)
         return grade(shot+.5)
 

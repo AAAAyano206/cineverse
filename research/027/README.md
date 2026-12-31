@@ -11,3 +11,5 @@
 执行 2 笔，含失败 0 笔，正式主程序累计 13.57 秒，单进程峰值 708.97 MiB。两份成功结果逐文件相同。复跑用 `python3 -B tools/confirm027.py 27 candidate --output "$out"`，在同一新目录中把 candidate 改为 replay 再运行。环境见 [016](../016/README.md)。没有生成请求或训练。
 
 涉及扫描的衍生画面来自 Neel Gajera，[CC BY 4.0 原始出处与版本](../011/scan.md)。变换包括重投影、结构补充、外观处理与对照标注，按本轮协议取用。单项判据不授予电影签收。
+
+[匿名原判](sealed.md) · [解盲表](key.json) · [全部九对静帧](blind/) · [封存提交](https://github.com/AAAAyano206/cineverse/commit/582a7bf)

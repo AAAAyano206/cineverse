@@ -1,0 +1,814 @@
+{
+  "joint_acceptance": false,
+  "solver_driven": false,
+  "model_stills_only": true,
+  "columns": {
+    "X3": "009C",
+    "M6": "008R"
+  },
+  "single": {
+    "K7": "009C"
+  },
+  "selected_attempt": 3,
+  "attempts": [
+    {
+      "reservation": {
+        "mode": "candidate",
+        "source": "4d140ddafbf9c131d72b4aec97d604c86c1a0aeeaf9bb2ca77010814569701c9",
+        "sound": "6473fb5e682ce961cb89170746b7a7424afecf9aacd5ebd06525f974e455aa2d",
+        "scripts": {
+          "finish007": "2abe94492c69db6be1fd85f16edce0a21302b204a49124bb9b51e7c89a5cf09b",
+          "finish009": "fc42682c6f9156182f9eb3442d6b75961149cfd4900876bc066c8319b4eb9059",
+          "cabin008": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+          "cage008": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+          "shell007": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+          "body009": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+          "slide009": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+          "road009": "4c00160acf9af9ed160df67239c98a624ad2b07ca44be9aa264a8971bcdff9dd",
+          "rain009": "ceee92abb723a3fd1c0edbc2ffa698458f96802f6dee25541fde978b6e03a284",
+          "joint009": "33ce1a2edb9453b12157fb5f62227dcafa073ff7cf440802a1af43878eb9b208",
+          "foley009": "7d3b190e3b1234922a776871dc5ccf3a33a3c2441d4ffe9a32ebf528a2d4a594",
+          "foley006": "10da47e7d8b704c4d860543c89e007e240ceae7b6d85e47847700d28d030ac44"
+        },
+        "attempt": 1,
+        "utc": "2026-12-31T03:19:26+00:00"
+      },
+      "finished": "2026-12-31T03:19:40+00:00",
+      "wall_s": 13.8444,
+      "peak_parent_mib": 805.86,
+      "ordered_input_sha256": "bf35cb8c5ccdece1f42f7c63ba63dc978f0ffe66a3a73ec5ba56311a1a2558ce",
+      "pillar_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        318,
+        399,
+        428,
+        357,
+        220,
+        222,
+        293,
+        320,
+        338,
+        331,
+        322,
+        332,
+        331,
+        323,
+        322,
+        326,
+        317,
+        314,
+        309,
+        283,
+        274,
+        271,
+        262,
+        261,
+        256,
+        243
+      ],
+      "video": {
+        "sha256": "f6f5bc918de8b8e3b08b18501cca782da917d283337532dbc7b7b6e6881dac2d",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 216,
+        "frame_index_range": [
+          0,
+          215
+        ],
+        "video_rate": "24",
+        "time_base": "1/12288",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "215/24",
+        "duration_seconds": "9",
+        "container_duration_seconds": "9",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": false,
+        "packet_count": 216,
+        "pixel_hash_count": 216,
+        "unique_decoded_frames": 216,
+        "ordered_decoded_sha256": "cf33e8b8f91af4f068d3c5ae084bfa9000f3dfa5e4af3b28ed081fa6d922979f",
+        "ordered_video_packets_sha256": "97c8315828acc22c1bdec5dd1f6e293be40ab2961d7d8c58843c679a754ba8db"
+      },
+      "audio_packet_clock_sha256": "fd8d32b695b7a2eb2d728acac732d0f91e688e97621bff53d4304e3072cd1ce3",
+      "samples_per_channel": 432000
+    },
+    {
+      "reservation": {
+        "mode": "candidate",
+        "source": "4d140ddafbf9c131d72b4aec97d604c86c1a0aeeaf9bb2ca77010814569701c9",
+        "sound": "6473fb5e682ce961cb89170746b7a7424afecf9aacd5ebd06525f974e455aa2d",
+        "scripts": {
+          "finish007": "2abe94492c69db6be1fd85f16edce0a21302b204a49124bb9b51e7c89a5cf09b",
+          "finish009": "fc42682c6f9156182f9eb3442d6b75961149cfd4900876bc066c8319b4eb9059",
+          "cabin008": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+          "cage008": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+          "shell007": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+          "body009": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+          "slide009": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+          "road009": "3be6a367b9651aa3ee3334e4f757c7dbe4fd7ac99d97fe52471cc22a464e2940",
+          "rain009": "ab7b26abc326e75597f9b06914d1c5b1233e3f17cdac689e2ddaa5d85ee2eab6",
+          "joint009": "33ce1a2edb9453b12157fb5f62227dcafa073ff7cf440802a1af43878eb9b208",
+          "foley009": "7d3b190e3b1234922a776871dc5ccf3a33a3c2441d4ffe9a32ebf528a2d4a594",
+          "foley006": "10da47e7d8b704c4d860543c89e007e240ceae7b6d85e47847700d28d030ac44"
+        },
+        "attempt": 2,
+        "utc": "2026-12-31T03:21:19+00:00"
+      },
+      "status": "failed_mask_shape",
+      "partial_frames": 96,
+      "partial_audio_seconds": 2.56,
+      "partial_sha256": "36d73b4df8661caff483ac827b640efa5884c010a0a8ede498560d21a374862f",
+      "wall_s": null,
+      "peak_parent_mib": null
+    },
+    {
+      "reservation": {
+        "mode": "candidate",
+        "source": "4d140ddafbf9c131d72b4aec97d604c86c1a0aeeaf9bb2ca77010814569701c9",
+        "sound": "6473fb5e682ce961cb89170746b7a7424afecf9aacd5ebd06525f974e455aa2d",
+        "scripts": {
+          "finish007": "2abe94492c69db6be1fd85f16edce0a21302b204a49124bb9b51e7c89a5cf09b",
+          "finish009": "fc42682c6f9156182f9eb3442d6b75961149cfd4900876bc066c8319b4eb9059",
+          "cabin008": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+          "cage008": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+          "shell007": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+          "body009": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+          "slide009": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+          "road009": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+          "rain009": "ab7b26abc326e75597f9b06914d1c5b1233e3f17cdac689e2ddaa5d85ee2eab6",
+          "joint009": "33ce1a2edb9453b12157fb5f62227dcafa073ff7cf440802a1af43878eb9b208",
+          "foley009": "7d3b190e3b1234922a776871dc5ccf3a33a3c2441d4ffe9a32ebf528a2d4a594",
+          "foley006": "10da47e7d8b704c4d860543c89e007e240ceae7b6d85e47847700d28d030ac44"
+        },
+        "attempt": 3,
+        "utc": "2026-12-31T03:21:58+00:00"
+      },
+      "finished": "2026-12-31T03:22:12+00:00",
+      "wall_s": 14.2209,
+      "peak_parent_mib": 832.44,
+      "ordered_input_sha256": "1228cb35ca717e756c01b2224f825b6539dcd7e6eff0c8ae6b39964e52cbfdff",
+      "pillar_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        318,
+        399,
+        428,
+        357,
+        220,
+        222,
+        293,
+        320,
+        338,
+        331,
+        322,
+        332,
+        331,
+        323,
+        322,
+        326,
+        317,
+        314,
+        309,
+        283,
+        274,
+        271,
+        262,
+        261,
+        256,
+        243
+      ],
+      "video": {
+        "sha256": "963f80528c2cce8140b1170507480b8ab516e2455b650381981d0b8fa1f15d27",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 216,
+        "frame_index_range": [
+          0,
+          215
+        ],
+        "video_rate": "24",
+        "time_base": "1/12288",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "215/24",
+        "duration_seconds": "9",
+        "container_duration_seconds": "9",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": false,
+        "packet_count": 216,
+        "pixel_hash_count": 216,
+        "unique_decoded_frames": 216,
+        "ordered_decoded_sha256": "64dcab2cbf5244445fa1bb9aa26f6da497bc6fdc8624df4f697f18cc664140d8",
+        "ordered_video_packets_sha256": "18346007528e337cfea4bd11f97abfc14f1e8db090de72cb4022f5decaf0d91c"
+      },
+      "audio_packet_clock_sha256": "fd8d32b695b7a2eb2d728acac732d0f91e688e97621bff53d4304e3072cd1ce3",
+      "samples_per_channel": 432000
+    },
+    {
+      "reservation": {
+        "mode": "replay",
+        "source": "4d140ddafbf9c131d72b4aec97d604c86c1a0aeeaf9bb2ca77010814569701c9",
+        "sound": "6473fb5e682ce961cb89170746b7a7424afecf9aacd5ebd06525f974e455aa2d",
+        "scripts": {
+          "finish007": "2abe94492c69db6be1fd85f16edce0a21302b204a49124bb9b51e7c89a5cf09b",
+          "finish009": "fc42682c6f9156182f9eb3442d6b75961149cfd4900876bc066c8319b4eb9059",
+          "cabin008": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+          "cage008": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+          "shell007": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+          "body009": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+          "slide009": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+          "road009": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+          "rain009": "ab7b26abc326e75597f9b06914d1c5b1233e3f17cdac689e2ddaa5d85ee2eab6",
+          "joint009": "33ce1a2edb9453b12157fb5f62227dcafa073ff7cf440802a1af43878eb9b208",
+          "foley009": "7d3b190e3b1234922a776871dc5ccf3a33a3c2441d4ffe9a32ebf528a2d4a594",
+          "foley006": "10da47e7d8b704c4d860543c89e007e240ceae7b6d85e47847700d28d030ac44"
+        },
+        "attempt": 4,
+        "utc": "2026-12-31T03:22:50+00:00"
+      },
+      "finished": "2026-12-31T03:23:04+00:00",
+      "wall_s": 14.3186,
+      "peak_parent_mib": 834.48,
+      "ordered_input_sha256": "1228cb35ca717e756c01b2224f825b6539dcd7e6eff0c8ae6b39964e52cbfdff",
+      "pillar_pixels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        318,
+        399,
+        428,
+        357,
+        220,
+        222,
+        293,
+        320,
+        338,
+        331,
+        322,
+        332,
+        331,
+        323,
+        322,
+        326,
+        317,
+        314,
+        309,
+        283,
+        274,
+        271,
+        262,
+        261,
+        256,
+        243
+      ],
+      "video": {
+        "sha256": "963f80528c2cce8140b1170507480b8ab516e2455b650381981d0b8fa1f15d27",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 216,
+        "frame_index_range": [
+          0,
+          215
+        ],
+        "video_rate": "24",
+        "time_base": "1/12288",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "215/24",
+        "duration_seconds": "9",
+        "container_duration_seconds": "9",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": false,
+        "packet_count": 216,
+        "pixel_hash_count": 216,
+        "unique_decoded_frames": 216,
+        "ordered_decoded_sha256": "64dcab2cbf5244445fa1bb9aa26f6da497bc6fdc8624df4f697f18cc664140d8",
+        "ordered_video_packets_sha256": "18346007528e337cfea4bd11f97abfc14f1e8db090de72cb4022f5decaf0d91c"
+      },
+      "audio_packet_clock_sha256": "fd8d32b695b7a2eb2d728acac732d0f91e688e97621bff53d4304e3072cd1ce3",
+      "samples_per_channel": 432000
+    },
+    {
+      "reservation": {
+        "mode": "detail",
+        "source": "963f80528c2cce8140b1170507480b8ab516e2455b650381981d0b8fa1f15d27",
+        "sound": "6473fb5e682ce961cb89170746b7a7424afecf9aacd5ebd06525f974e455aa2d",
+        "scripts": {
+          "finish007": "2abe94492c69db6be1fd85f16edce0a21302b204a49124bb9b51e7c89a5cf09b",
+          "finish009": "fc42682c6f9156182f9eb3442d6b75961149cfd4900876bc066c8319b4eb9059",
+          "cabin008": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+          "cage008": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+          "shell007": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+          "body009": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+          "slide009": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+          "road009": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+          "rain009": "ab7b26abc326e75597f9b06914d1c5b1233e3f17cdac689e2ddaa5d85ee2eab6",
+          "joint009": "33ce1a2edb9453b12157fb5f62227dcafa073ff7cf440802a1af43878eb9b208",
+          "foley009": "7d3b190e3b1234922a776871dc5ccf3a33a3c2441d4ffe9a32ebf528a2d4a594",
+          "foley006": "10da47e7d8b704c4d860543c89e007e240ceae7b6d85e47847700d28d030ac44"
+        },
+        "attempt": 5,
+        "utc": "2026-12-31T03:23:04+00:00"
+      },
+      "finished": "2026-12-31T03:23:11+00:00",
+      "wall_s": 6.6894,
+      "peak_parent_mib": 82.27,
+      "ordered_input_sha256": "d03d6f0db529b3549ce3b6fbacd8d4d30b5aa76a725e603cd63cd1d2f4732523",
+      "pillar_pixels": [],
+      "video": {
+        "sha256": "40eba7f8cf320ce0e28f80b04bd57146b0f87901698d0f30955a0cd4dcfeef04",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 148,
+        "frame_index_range": [
+          0,
+          147
+        ],
+        "video_rate": "12",
+        "time_base": "1/12288",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "49/4",
+        "duration_seconds": "37/3",
+        "container_duration_seconds": "12333333/1000000",
+        "last_frame_duration_seconds": "1/12",
+        "nominal_frame_step_seconds": "1/12",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": true,
+        "packet_count": 148,
+        "pixel_hash_count": 148,
+        "unique_decoded_frames": 148,
+        "ordered_decoded_sha256": "be54ed46b69adb602c61be94f40551fe501bed1de7c88d8b1ee09fc9a00c7557",
+        "ordered_video_packets_sha256": "d6f85fec99c9d00621f963532920825243db9f6be5af7c3c34383a74dca443e3"
+      }
+    }
+  ],
+  "documents": {
+    "protocol.md": "4a119fbb08256aadc8b0e81c6531daef3b67e1cc386a35a296f7cd0d5f3e358a",
+    "blind.json": "7ecec6c7dbb94738bf58f91ff94cc188920f12daa48ce384f3ee03ce1c61b759",
+    "sealed.md": "d4ad7d5713b44d9f401b3636fac18a55fa3df107f9203c4cd7af436a8c9d307e",
+    "road.json": "cfbd86fefffc4cf9c854dded905a9e499bae4025c964bf8b68c1cb41052be57d",
+    "motion.json": "8a7f12b11cbc82ffeb44914acd6e5ae47fe24917f036a9938bc17bc7d0481d04"
+  },
+  "measurement_script": "e3207ed9649defa1c58216b99399e70581f76acbdf103287f593c78e2fd5ed5e",
+  "first_seam": {
+    "silver_car_fixed_source_frame": 95,
+    "silver_car_template_replay": {
+      "rear_lamp": {
+        "x": 659,
+        "y": 145,
+        "half_width": 21,
+        "half_height": 12
+      },
+      "front_wheel": {
+        "x": 903,
+        "y": 177,
+        "half_width": 27,
+        "half_height": 27
+      }
+    },
+    "silver_car_px_per_frame": {
+      "rear_lamp": {
+        "93": {
+          "delta": [
+            13.043,
+            -0.206
+          ],
+          "correlation": 0.962
+        },
+        "94": {
+          "delta": [
+            13.379,
+            -0.484
+          ],
+          "correlation": 0.942
+        },
+        "95": {
+          "delta": [
+            14.288,
+            -0.416
+          ],
+          "correlation": 1.0
+        },
+        "96": {
+          "delta": [
+            14.322,
+            -0.479
+          ],
+          "correlation": 0.921
+        },
+        "97": {
+          "delta": [
+            13.322,
+            -0.429
+          ],
+          "correlation": 0.952
+        },
+        "98": {
+          "delta": [
+            14.636,
+            -0.335
+          ],
+          "correlation": 0.937
+        },
+        "99": {
+          "delta": [
+            14.154,
+            -0.394
+          ],
+          "correlation": 0.913
+        },
+        "100": {
+          "delta": [
+            15.313,
+            -0.005
+          ],
+          "correlation": 0.929
+        },
+        "101": {
+          "delta": [
+            15.69,
+            -0.09
+          ],
+          "correlation": 0.923
+        },
+        "102": {
+          "delta": [
+            15.952,
+            0.106
+          ],
+          "correlation": 0.903
+        },
+        "103": {
+          "delta": [
+            17.429,
+            0.452
+          ],
+          "correlation": 0.92
+        }
+      },
+      "front_wheel": {
+        "93": {
+          "delta": [
+            12.145,
+            -0.25
+          ],
+          "correlation": 0.981
+        },
+        "94": {
+          "delta": [
+            12.655,
+            -0.061
+          ],
+          "correlation": 0.986
+        },
+        "95": {
+          "delta": [
+            13.0,
+            0.149
+          ],
+          "correlation": 1.0
+        },
+        "96": {
+          "delta": [
+            12.876,
+            -0.255
+          ],
+          "correlation": 0.917
+        },
+        "97": {
+          "delta": [
+            13.276,
+            -0.506
+          ],
+          "correlation": 0.962
+        },
+        "98": {
+          "delta": [
+            13.699,
+            -0.185
+          ],
+          "correlation": 0.925
+        },
+        "99": {
+          "delta": [
+            14.298,
+            -0.05
+          ],
+          "correlation": 0.948
+        },
+        "100": {
+          "delta": [
+            14.543,
+            -0.11
+          ],
+          "correlation": 0.934
+        },
+        "101": {
+          "delta": [
+            15.324,
+            0.254
+          ],
+          "correlation": 0.93
+        },
+        "102": {
+          "delta": [
+            15.367,
+            0.01
+          ],
+          "correlation": 0.944
+        },
+        "103": {
+          "delta": [
+            16.366,
+            0.663
+          ],
+          "correlation": 0.911
+        }
+      }
+    },
+    "adjacent_absolute_luma_difference": {
+      "92": 8.184,
+      "93": 8.249,
+      "94": 8.975,
+      "95": 8.922,
+      "96": 13.55,
+      "97": 9.252,
+      "98": 9.006,
+      "99": 8.805,
+      "100": 8.64,
+      "101": 8.56,
+      "102": 8.56,
+      "103": 8.677,
+      "104": 8.8
+    },
+    "still_frame_review": {
+      "observed_frames": [
+        95,
+        96,
+        105,
+        115,
+        120,
+        125,
+        135,
+        145,
+        150,
+        155,
+        165,
+        175,
+        185,
+        186,
+        197,
+        215
+      ],
+      "F95-96": "蓝车和银车保持行进方向。左下道路突然出现块状纹理接边，车尾水雾与画面明暗同时改变，近侧车身轮廓仍相连。",
+      "F105-120": "车尾与道路交界左后方可见数个黑色针点。F120 可见近后轮、底盘和头灯的几何位置延续。",
+      "F186-215": "倒扣、弯折的近侧车顶边与下沿留在画面内，可看见车顶边轮廓，单侧机位对顶面可见性有限。"
+    },
+    "camera_compensation_limit": "下方白虚线与车的投影纵深不同，长滑段前向中位数是视频像素量，不是实车距离或滑行速度。停止区间另用同一条邻侧道路行内的真白线端点直接抵消。"
+  },
+  "synthetic_controls": {
+    "stopped": {
+      "status": "within_limit",
+      "worst_pairwise_px": 0.194,
+      "elapsed_seconds": 1.208
+    },
+    "uniform": {
+      "status": "exceeds_limit",
+      "worst_pairwise_px": 8.117,
+      "elapsed_seconds": 1.208
+    },
+    "returns": {
+      "status": "exceeds_limit",
+      "worst_pairwise_px": 3.529,
+      "elapsed_seconds": 1.208
+    }
+  }
+}

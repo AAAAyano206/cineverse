@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>雨线　·　同帧对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0e12;color:#e3ebed;font:14px/1.5 system-ui,sans-serif}
+main{width:min(94vw,1344px,125vh);margin:16px auto 28px}
+header,nav,footer,section{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header{margin:12px 0}h1{margin:0;font-size:22px;letter-spacing:2px}small,footer{color:#9aaab8}
+small{font:11px monospace;letter-spacing:2px}output{margin-left:auto;font:14px monospace;color:#f1c087}
+figure{position:relative;margin:0;background:#121b20;aspect-ratio:7/4;overflow:hidden;border-radius:6px;user-select:none;touch-action:none;cursor:ew-resize}
+img{position:absolute;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#old{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#divider{position:absolute;left:var(--pos);height:100%;border-left:2px solid white;box-shadow:0 0 5px #0006}
+#divider:after{content:'‹  ›';position:absolute;top:50%;transform:translate(-53%,-50%);background:white;color:black;font:bold 19px/32px system-ui;text-align:center;width:32px;border-radius:50%}
+#view{position:absolute;top:10px;left:12px;background:#111c;padding:4px 9px;border-radius:4px;font-size:12px;pointer-events:none}
+nav{margin-top:10px}button{font:inherit;border:1px solid #31404a;background:#18232c;color:inherit;border-radius:6px;padding:6px 13px;cursor:pointer}
+button:hover{background:#273540}button[aria-pressed=true]{color:#151819;background:#f1c087;border-color:#f1c087}
+section{margin:10px 0}input{flex:1;min-width:90px;accent-color:#f1c087;cursor:pointer}
+footer{font-size:12px;border-top:1px solid #29343c;margin-top:14px;padding-top:10px}
+@media(max-width:700px){main{width:96vw}small{display:none}nav,section{gap:6px}button{padding:6px 8px;font-size:13px}footer{padding-inline:4px}}
+</style>
+<main>
+<header><h1>雨线</h1><small>CINEVERSE　/　同帧对照</small><output id="clock"></output></header>
+<figure id="stage" style="--pos:0%" aria-label="拖动画面比较原版和修订版">
+<img id="new" alt="007B 修订版"><img id="old" alt="006 原版"><div id="divider" hidden></div><span id="view"></span>
+</figure>
+<section><button id="prev">上一帧</button><input type="range" min="0" max="95" value="74" id="time" aria-label="选择帧"><button id="next">下一帧</button></section>
+<nav id="versions"><button data-pos="100">006 原版</button><button data-pos="0">007B 修订版</button><button data-pos="50">左右对照</button></nav>
+<nav id="marks"><button data-frame="0">车头</button><button data-frame="40">近侧轴距</button><button data-frame="45">抬升</button><button data-frame="64">翻转</button><button data-frame="70">落顶</button><button data-frame="74">火花</button><button data-frame="79">卸载</button><button data-frame="95">尾帧</button></nav>
+<footer>拖动画面移动分界线，左侧为原版。按空格切换两版，用 ← → 逐帧检查。静帧取自两条原速影片，帧号从 0 开始。仅限本地审片。</footer>
+</main>
+<script>
+'use strict';
+const frames=/*FRAMES*/null;
+const el=id=>document.getElementById(id);
+let frame=74, pos=0;
+function show(n){
+  frame=Math.max(0,Math.min(95,Math.round(n)));
+  el('time').value=frame;
+  el('clock').textContent='F'+String(frame).padStart(2,'0')+'   /   '+(frame/24).toFixed(3)+' s';
+  el('old').src=frames[0][frame];
+  el('new').src=frames[1][frame];
+  for(const b of el('marks').children)b.setAttribute('aria-pressed',Number(b.dataset.frame)===frame);
+}
+function wipe(n){
+  pos=Math.max(0,Math.min(100,n));
+  el('stage').style.setProperty('--pos',pos+'%');
+  el('divider').hidden=pos===0||pos===100;
+  el('view').textContent=pos===0?'007B　修订版':pos===100?'006　原版':'左 006　/　右 007B';
+  for(const b of el('versions').children)b.setAttribute('aria-pressed',Number(b.dataset.pos)===(el('divider').hidden?pos:50));
+}
+function drag(e){
+  const box=el('stage').getBoundingClientRect();
+  wipe((e.clientX-box.left)*100/box.width);
+}
+if(frames){
+  el('stage').onpointerdown=e=>{el('stage').setPointerCapture(e.pointerId);drag(e)};
+  el('stage').onpointermove=e=>{if(el('stage').hasPointerCapture(e.pointerId))drag(e)};
+  el('time').oninput=e=>show(Number(e.target.value));
+  el('prev').onclick=()=>show(frame-1);
+  el('next').onclick=()=>show(frame+1);
+  for(const b of el('marks').children)b.onclick=()=>show(Number(b.dataset.frame));
+  for(const b of el('versions').children)b.onclick=()=>wipe(Number(b.dataset.pos));
+  document.onkeydown=e=>{
+    if(e.metaKey||e.altKey||e.ctrlKey)return;
+    if(e.key==='ArrowLeft')show(frame-1);
+    else if(e.key==='ArrowRight')show(frame+1);
+    else if(e.key===' '&&!e.repeat)wipe(pos===0?100:0);
+    else return;
+    e.preventDefault();
+  };
+  show(frame);wipe(pos);
+}else el('view').textContent='本页为模板。使用 view007.py 和授权本地样片生成对照页。';
+</script>
+</html>

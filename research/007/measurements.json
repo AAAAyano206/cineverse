@@ -1,0 +1,1542 @@
+{
+  "006": {
+    "source_sha256": "921facbd2bcbab748972dfc2d2da07b5283c7558a643c6e09f2517f655713eaa",
+    "video": {
+      "width": 1344,
+      "height": 768,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "7:4",
+      "avg_frame_rate": "24/1",
+      "time_base": "1/12288",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler"
+      }
+    },
+    "coordinate_origin": "top-left, zero-based frame and pixel indices",
+    "scope": "manual image-plane projections at the sampled poses",
+    "placement_range": "conservative endpoint-radius sensitivity, not statistical confidence",
+    "frames": {
+      "0": {
+        "pts_seconds": "0",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            444,
+            455,
+            2
+          ],
+          "near_front_hub": [
+            718,
+            516,
+            2
+          ],
+          "rear_rim_top": [
+            438,
+            426,
+            2
+          ],
+          "rear_rim_bottom": [
+            447,
+            486,
+            2
+          ],
+          "front_rim_top": [
+            708,
+            481,
+            2
+          ],
+          "front_rim_bottom": [
+            722,
+            551,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            788,
+            472,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            896,
+            434,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            670,
+            415,
+            5
+          ],
+          "far_windshield_lower_corner": [
+            756,
+            389,
+            5
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 280.7,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 60,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 70,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 114.5,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 89.8,
+            "placement_radius_px": 10
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.2137,
+            "placement_range": [
+              0.1967,
+              0.2313
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2494,
+            "placement_range": [
+              0.2318,
+              0.2674
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.4079,
+            "placement_range": [
+              0.374,
+              0.4427
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.3201,
+            "placement_range": [
+              0.2804,
+              0.3608
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.15
+      },
+      "20": {
+        "pts_seconds": "5/6",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            431,
+            465,
+            2
+          ],
+          "near_front_hub": [
+            725,
+            518,
+            2
+          ],
+          "rear_rim_top": [
+            424,
+            437,
+            2
+          ],
+          "rear_rim_bottom": [
+            433,
+            495,
+            2
+          ],
+          "front_rim_top": [
+            711,
+            485,
+            2
+          ],
+          "front_rim_bottom": [
+            728,
+            551,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            794,
+            470,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            882,
+            422,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            659,
+            417,
+            5
+          ],
+          "far_windshield_lower_corner": [
+            738,
+            383,
+            5
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 298.7,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 58,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 66,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 100.2,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 86.0,
+            "placement_radius_px": 10
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.1941,
+            "placement_range": [
+              0.1784,
+              0.2104
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2209,
+            "placement_range": [
+              0.2048,
+              0.2375
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.3355,
+            "placement_range": [
+              0.3047,
+              0.3672
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.2879,
+            "placement_range": [
+              0.2511,
+              0.3257
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.28
+      },
+      "32": {
+        "pts_seconds": "4/3",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            464,
+            465,
+            2
+          ],
+          "near_front_hub": [
+            770,
+            517,
+            2
+          ],
+          "rear_rim_top": [
+            456,
+            435,
+            2
+          ],
+          "rear_rim_bottom": [
+            464,
+            494,
+            2
+          ],
+          "front_rim_top": [
+            759,
+            484,
+            2
+          ],
+          "front_rim_bottom": [
+            774,
+            549,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            842,
+            471,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            915,
+            425,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            710,
+            414,
+            5
+          ],
+          "far_windshield_lower_corner": [
+            769,
+            379,
+            5
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 310.4,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 59,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 65,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 86.3,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 68.6,
+            "placement_radius_px": 10
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.1901,
+            "placement_range": [
+              0.1749,
+              0.2056
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2094,
+            "placement_range": [
+              0.194,
+              0.2252
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.278,
+            "placement_range": [
+              0.249,
+              0.3077
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.221,
+            "placement_range": [
+              0.1864,
+              0.2565
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.25
+      },
+      "40": {
+        "pts_seconds": "5/3",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            484,
+            484,
+            2
+          ],
+          "near_front_hub": [
+            815,
+            533,
+            2
+          ],
+          "rear_rim_top": [
+            477,
+            454,
+            2
+          ],
+          "rear_rim_bottom": [
+            487,
+            516,
+            2
+          ],
+          "front_rim_top": [
+            808,
+            500,
+            2
+          ],
+          "front_rim_bottom": [
+            820,
+            570,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            890,
+            483,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            953,
+            436,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            748,
+            426,
+            6
+          ],
+          "far_windshield_lower_corner": [
+            806,
+            393,
+            6
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 334.6,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 62,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 70,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 78.6,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 66.7,
+            "placement_radius_px": 12
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.1853,
+            "placement_range": [
+              0.1713,
+              0.1996
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2092,
+            "placement_range": [
+              0.1949,
+              0.2238
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.2349,
+            "placement_range": [
+              0.2085,
+              0.2619
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.1994,
+            "placement_range": [
+              0.1616,
+              0.2381
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.21
+      },
+      "56": {
+        "pts_seconds": "7/3",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            392,
+            207,
+            3
+          ],
+          "upper_front_hub": [
+            694,
+            224,
+            3
+          ],
+          "lower_rear_hub": [
+            455,
+            315,
+            9
+          ],
+          "lower_front_hub": [
+            731,
+            334,
+            9
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 302.5,
+            "placement_radius_px": 6
+          },
+          "lower_wheelbase": {
+            "px": 276.7,
+            "placement_radius_px": 18
+          },
+          "front_axle_span": {
+            "px": 116.1,
+            "placement_radius_px": 12
+          },
+          "rear_axle_span": {
+            "px": 125.0,
+            "placement_radius_px": 12
+          },
+          "mean_axle_span": {
+            "px": 120.5,
+            "placement_radius_px": 12.0
+          },
+          "mean_wheelbase": {
+            "px": 289.6,
+            "placement_radius_px": 12.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.4163,
+            "placement_range": [
+              0.3599,
+              0.4775
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.08
+      },
+      "60": {
+        "pts_seconds": "5/2",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            381,
+            171,
+            3
+          ],
+          "upper_front_hub": [
+            654,
+            199,
+            3
+          ],
+          "lower_rear_hub": [
+            425,
+            307,
+            9
+          ],
+          "lower_front_hub": [
+            684,
+            333,
+            9
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 274.4,
+            "placement_radius_px": 6
+          },
+          "lower_wheelbase": {
+            "px": 260.3,
+            "placement_radius_px": 18
+          },
+          "front_axle_span": {
+            "px": 137.3,
+            "placement_radius_px": 12
+          },
+          "rear_axle_span": {
+            "px": 142.9,
+            "placement_radius_px": 12
+          },
+          "mean_axle_span": {
+            "px": 140.1,
+            "placement_radius_px": 12.0
+          },
+          "mean_wheelbase": {
+            "px": 267.4,
+            "placement_radius_px": 12.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.5241,
+            "placement_range": [
+              0.4586,
+              0.5957
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.11
+      },
+      "64": {
+        "pts_seconds": "8/3",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            392,
+            169,
+            4
+          ],
+          "upper_front_hub": [
+            633,
+            210,
+            4
+          ],
+          "lower_rear_hub": [
+            395,
+            329,
+            10
+          ],
+          "lower_front_hub": [
+            643,
+            365,
+            10
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 244.5,
+            "placement_radius_px": 8
+          },
+          "lower_wheelbase": {
+            "px": 250.6,
+            "placement_radius_px": 20
+          },
+          "front_axle_span": {
+            "px": 155.3,
+            "placement_radius_px": 14
+          },
+          "rear_axle_span": {
+            "px": 160.0,
+            "placement_radius_px": 14
+          },
+          "mean_axle_span": {
+            "px": 157.7,
+            "placement_radius_px": 14.0
+          },
+          "mean_wheelbase": {
+            "px": 247.5,
+            "placement_radius_px": 14.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.637,
+            "placement_range": [
+              0.5494,
+              0.7351
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.06
+      },
+      "72": {
+        "pts_seconds": "3",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            399,
+            143,
+            10
+          ],
+          "upper_front_hub": [
+            595,
+            172,
+            10
+          ],
+          "lower_rear_hub": [
+            331,
+            247,
+            4
+          ],
+          "lower_front_hub": [
+            538,
+            286,
+            4
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 198.1,
+            "placement_radius_px": 20
+          },
+          "lower_wheelbase": {
+            "px": 210.6,
+            "placement_radius_px": 8
+          },
+          "front_axle_span": {
+            "px": 127.5,
+            "placement_radius_px": 14
+          },
+          "rear_axle_span": {
+            "px": 124.3,
+            "placement_radius_px": 14
+          },
+          "mean_axle_span": {
+            "px": 125.9,
+            "placement_radius_px": 14.0
+          },
+          "mean_wheelbase": {
+            "px": 204.4,
+            "placement_radius_px": 14.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.6158,
+            "placement_range": [
+              0.5122,
+              0.7346
+            ]
+          }
+        },
+        "preview_decoded_mean_abs_bgr_delta": 1.05
+      }
+    }
+  },
+  "007B": {
+    "source_sha256": "27fef2dbd66df4d8b14f724abd608daa4fdf0e4add01721adbb6054199efb0e1",
+    "video": {
+      "width": 1344,
+      "height": 768,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "7:4",
+      "avg_frame_rate": "24/1",
+      "time_base": "1/12288",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "encoder": "Lavc63.24.100 libx264"
+      }
+    },
+    "coordinate_origin": "top-left, zero-based frame and pixel indices",
+    "scope": "manual image-plane projections at the sampled poses",
+    "placement_range": "conservative endpoint-radius sensitivity, not statistical confidence",
+    "frames": {
+      "0": {
+        "pts_seconds": "0",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            452,
+            455,
+            2
+          ],
+          "near_front_hub": [
+            707,
+            516,
+            2
+          ],
+          "rear_rim_top": [
+            446,
+            426,
+            2
+          ],
+          "rear_rim_bottom": [
+            453,
+            486,
+            2
+          ],
+          "front_rim_top": [
+            701,
+            481,
+            2
+          ],
+          "front_rim_bottom": [
+            713,
+            552,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            768,
+            472,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            911,
+            434,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            650,
+            416,
+            5
+          ],
+          "far_windshield_lower_corner": [
+            763,
+            383,
+            5
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 262.2,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 60,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 71,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 148.0,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 117.7,
+            "placement_radius_px": 10
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.2288,
+            "placement_range": [
+              0.2104,
+              0.2479
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2708,
+            "placement_range": [
+              0.2517,
+              0.2905
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.5643,
+            "placement_range": [
+              0.5258,
+              0.6041
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.449,
+            "placement_range": [
+              0.4047,
+              0.4947
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "near_wheelbase": -18.5,
+            "rear_rim_height": 0,
+            "front_rim_height": 1,
+            "visible_lamp_span": 33.5,
+            "windshield_lower_span": 27.9
+          },
+          "ratios": {
+            "rear_rim_height_over_near_wheelbase": 0.0151,
+            "front_rim_height_over_near_wheelbase": 0.0214,
+            "visible_lamp_span_over_near_wheelbase": 0.1564,
+            "windshield_lower_span_over_near_wheelbase": 0.1289
+          }
+        }
+      },
+      "20": {
+        "pts_seconds": "5/6",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            439,
+            466,
+            2
+          ],
+          "near_front_hub": [
+            715,
+            518,
+            2
+          ],
+          "rear_rim_top": [
+            430,
+            437,
+            2
+          ],
+          "rear_rim_bottom": [
+            443,
+            496,
+            2
+          ],
+          "front_rim_top": [
+            707,
+            485,
+            2
+          ],
+          "front_rim_bottom": [
+            721,
+            552,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            778,
+            470,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            892,
+            423,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            652,
+            418,
+            5
+          ],
+          "far_windshield_lower_corner": [
+            747,
+            379,
+            5
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 280.9,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 59,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 67,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 123.3,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 102.7,
+            "placement_radius_px": 10
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.2101,
+            "placement_range": [
+              0.1931,
+              0.2276
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2386,
+            "placement_range": [
+              0.2212,
+              0.2565
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.439,
+            "placement_range": [
+              0.4048,
+              0.4743
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.3656,
+            "placement_range": [
+              0.3254,
+              0.407
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "near_wheelbase": -17.8,
+            "rear_rim_height": 1,
+            "front_rim_height": 1,
+            "visible_lamp_span": 23.1,
+            "windshield_lower_span": 16.7
+          },
+          "ratios": {
+            "rear_rim_height_over_near_wheelbase": 0.016,
+            "front_rim_height_over_near_wheelbase": 0.0177,
+            "visible_lamp_span_over_near_wheelbase": 0.1035,
+            "windshield_lower_span_over_near_wheelbase": 0.0777
+          }
+        }
+      },
+      "32": {
+        "pts_seconds": "4/3",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            473,
+            466,
+            2
+          ],
+          "near_front_hub": [
+            760,
+            518,
+            2
+          ],
+          "rear_rim_top": [
+            467,
+            435,
+            2
+          ],
+          "rear_rim_bottom": [
+            476,
+            495,
+            2
+          ],
+          "front_rim_top": [
+            753,
+            483,
+            2
+          ],
+          "front_rim_bottom": [
+            765,
+            550,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            825,
+            468,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            927,
+            419,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            693,
+            414,
+            5
+          ],
+          "far_windshield_lower_corner": [
+            777,
+            378,
+            5
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 291.7,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 60,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 67,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 113.2,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 91.4,
+            "placement_radius_px": 10
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.2057,
+            "placement_range": [
+              0.1894,
+              0.2225
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2297,
+            "placement_range": [
+              0.2131,
+              0.2468
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.388,
+            "placement_range": [
+              0.3557,
+              0.4212
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.3133,
+            "placement_range": [
+              0.2753,
+              0.3524
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "near_wheelbase": -18.7,
+            "rear_rim_height": 1,
+            "front_rim_height": 2,
+            "visible_lamp_span": 26.9,
+            "windshield_lower_span": 22.8
+          },
+          "ratios": {
+            "rear_rim_height_over_near_wheelbase": 0.0156,
+            "front_rim_height_over_near_wheelbase": 0.0203,
+            "visible_lamp_span_over_near_wheelbase": 0.11,
+            "windshield_lower_span_over_near_wheelbase": 0.0923
+          }
+        }
+      },
+      "40": {
+        "pts_seconds": "5/3",
+        "landmarks_xy_radius_px": {
+          "near_rear_hub": [
+            491,
+            484,
+            2
+          ],
+          "near_front_hub": [
+            803,
+            534,
+            2
+          ],
+          "rear_rim_top": [
+            484,
+            453,
+            2
+          ],
+          "rear_rim_bottom": [
+            497,
+            516,
+            2
+          ],
+          "front_rim_top": [
+            798,
+            499,
+            2
+          ],
+          "front_rim_bottom": [
+            809,
+            570,
+            2
+          ],
+          "near_lamp_upper_outer": [
+            874,
+            485,
+            3
+          ],
+          "far_lamp_upper_visible_tip": [
+            961,
+            429,
+            5
+          ],
+          "near_windshield_lower_corner": [
+            734,
+            425,
+            6
+          ],
+          "far_windshield_lower_corner": [
+            805,
+            392,
+            6
+          ]
+        },
+        "spans": {
+          "near_wheelbase": {
+            "px": 316.0,
+            "placement_radius_px": 4
+          },
+          "rear_rim_height": {
+            "px": 63,
+            "placement_radius_px": 4
+          },
+          "front_rim_height": {
+            "px": 71,
+            "placement_radius_px": 4
+          },
+          "visible_lamp_span": {
+            "px": 103.5,
+            "placement_radius_px": 8
+          },
+          "windshield_lower_span": {
+            "px": 78.3,
+            "placement_radius_px": 12
+          }
+        },
+        "ratios": {
+          "rear_rim_height_over_near_wheelbase": {
+            "value": 0.1994,
+            "placement_range": [
+              0.1844,
+              0.2148
+            ]
+          },
+          "front_rim_height_over_near_wheelbase": {
+            "value": 0.2247,
+            "placement_range": [
+              0.2094,
+              0.2404
+            ]
+          },
+          "visible_lamp_span_over_near_wheelbase": {
+            "value": 0.3274,
+            "placement_range": [
+              0.2983,
+              0.3573
+            ]
+          },
+          "windshield_lower_span_over_near_wheelbase": {
+            "value": 0.2478,
+            "placement_range": [
+              0.2072,
+              0.2894
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "near_wheelbase": -18.6,
+            "rear_rim_height": 1,
+            "front_rim_height": 1,
+            "visible_lamp_span": 24.9,
+            "windshield_lower_span": 11.6
+          },
+          "ratios": {
+            "rear_rim_height_over_near_wheelbase": 0.0141,
+            "front_rim_height_over_near_wheelbase": 0.0155,
+            "visible_lamp_span_over_near_wheelbase": 0.0925,
+            "windshield_lower_span_over_near_wheelbase": 0.0484
+          }
+        }
+      },
+      "56": {
+        "pts_seconds": "7/3",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            392,
+            203,
+            3
+          ],
+          "upper_front_hub": [
+            692,
+            220,
+            3
+          ],
+          "lower_rear_hub": [
+            453,
+            318,
+            10
+          ],
+          "lower_front_hub": [
+            728,
+            335,
+            10
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 300.5,
+            "placement_radius_px": 6
+          },
+          "lower_wheelbase": {
+            "px": 275.5,
+            "placement_radius_px": 20
+          },
+          "front_axle_span": {
+            "px": 120.5,
+            "placement_radius_px": 13
+          },
+          "rear_axle_span": {
+            "px": 130.2,
+            "placement_radius_px": 13
+          },
+          "mean_axle_span": {
+            "px": 125.3,
+            "placement_radius_px": 13.0
+          },
+          "mean_wheelbase": {
+            "px": 288.0,
+            "placement_radius_px": 13.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.4352,
+            "placement_range": [
+              0.3732,
+              0.503
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "upper_wheelbase": -2.0,
+            "lower_wheelbase": -1.2,
+            "front_axle_span": 4.4,
+            "rear_axle_span": 5.2,
+            "mean_axle_span": 4.8,
+            "mean_wheelbase": -1.6
+          },
+          "ratios": {
+            "mean_axle_span_over_mean_wheelbase": 0.0189
+          }
+        }
+      },
+      "60": {
+        "pts_seconds": "5/2",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            380,
+            161,
+            3
+          ],
+          "upper_front_hub": [
+            652,
+            194,
+            3
+          ],
+          "lower_rear_hub": [
+            421,
+            306,
+            10
+          ],
+          "lower_front_hub": [
+            682,
+            335,
+            10
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 274.0,
+            "placement_radius_px": 6
+          },
+          "lower_wheelbase": {
+            "px": 262.6,
+            "placement_radius_px": 20
+          },
+          "front_axle_span": {
+            "px": 144.2,
+            "placement_radius_px": 13
+          },
+          "rear_axle_span": {
+            "px": 150.7,
+            "placement_radius_px": 13
+          },
+          "mean_axle_span": {
+            "px": 147.4,
+            "placement_radius_px": 13.0
+          },
+          "mean_wheelbase": {
+            "px": 268.3,
+            "placement_radius_px": 13.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.5495,
+            "placement_range": [
+              0.4779,
+              0.6284
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "upper_wheelbase": -0.4,
+            "lower_wheelbase": 2.3,
+            "front_axle_span": 6.9,
+            "rear_axle_span": 7.8,
+            "mean_axle_span": 7.3,
+            "mean_wheelbase": 0.9
+          },
+          "ratios": {
+            "mean_axle_span_over_mean_wheelbase": 0.0254
+          }
+        }
+      },
+      "64": {
+        "pts_seconds": "8/3",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            394,
+            156,
+            4
+          ],
+          "upper_front_hub": [
+            632,
+            194,
+            4
+          ],
+          "lower_rear_hub": [
+            398,
+            317,
+            11
+          ],
+          "lower_front_hub": [
+            644,
+            355,
+            11
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 241.0,
+            "placement_radius_px": 8
+          },
+          "lower_wheelbase": {
+            "px": 248.9,
+            "placement_radius_px": 22
+          },
+          "front_axle_span": {
+            "px": 161.4,
+            "placement_radius_px": 15
+          },
+          "rear_axle_span": {
+            "px": 161.0,
+            "placement_radius_px": 15
+          },
+          "mean_axle_span": {
+            "px": 161.2,
+            "placement_radius_px": 15.0
+          },
+          "mean_wheelbase": {
+            "px": 245.0,
+            "placement_radius_px": 15.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.6582,
+            "placement_range": [
+              0.5626,
+              0.7664
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "upper_wheelbase": -3.5,
+            "lower_wheelbase": -1.7,
+            "front_axle_span": 6.1,
+            "rear_axle_span": 1.0,
+            "mean_axle_span": 3.5,
+            "mean_wheelbase": -2.5
+          },
+          "ratios": {
+            "mean_axle_span_over_mean_wheelbase": 0.0212
+          }
+        }
+      },
+      "72": {
+        "pts_seconds": "3",
+        "landmarks_xy_radius_px": {
+          "upper_rear_hub": [
+            402,
+            139,
+            12
+          ],
+          "upper_front_hub": [
+            595,
+            166,
+            12
+          ],
+          "lower_rear_hub": [
+            328,
+            248,
+            4
+          ],
+          "lower_front_hub": [
+            536,
+            285,
+            4
+          ]
+        },
+        "spans": {
+          "upper_wheelbase": {
+            "px": 194.9,
+            "placement_radius_px": 24
+          },
+          "lower_wheelbase": {
+            "px": 211.3,
+            "placement_radius_px": 8
+          },
+          "front_axle_span": {
+            "px": 132.8,
+            "placement_radius_px": 16
+          },
+          "rear_axle_span": {
+            "px": 131.7,
+            "placement_radius_px": 16
+          },
+          "mean_axle_span": {
+            "px": 132.3,
+            "placement_radius_px": 16.0
+          },
+          "mean_wheelbase": {
+            "px": 203.1,
+            "placement_radius_px": 16.0
+          }
+        },
+        "ratios": {
+          "mean_axle_span_over_mean_wheelbase": {
+            "value": 0.6514,
+            "placement_range": [
+              0.5308,
+              0.7927
+            ]
+          }
+        },
+        "change_from_reference": {
+          "spans": {
+            "upper_wheelbase": -3.2,
+            "lower_wheelbase": 0.7,
+            "front_axle_span": 5.3,
+            "rear_axle_span": 7.4,
+            "mean_axle_span": 6.4,
+            "mean_wheelbase": -1.3
+          },
+          "ratios": {
+            "mean_axle_span_over_mean_wheelbase": 0.0356
+          }
+        }
+      }
+    },
+    "reference_sha256": "921facbd2bcbab748972dfc2d2da07b5283c7558a643c6e09f2517f655713eaa"
+  }
+}

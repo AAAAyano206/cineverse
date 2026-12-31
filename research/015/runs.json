@@ -1,0 +1,70 @@
+[
+  {
+    "round": "015",
+    "slot": "candidate",
+    "utc": "2026-12-31T16:18:50.319672+00:00",
+    "inputs": {
+      "research/015/protocol.md": "5bb6d657e88161162746c37ebcecad75feb3ad41b526aaaf8b86a36c380f80b2",
+      "research/011/poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+      "tools/trial012.py": "0a552edbdca091f55690a242970ae1f927b158ec21bf04a6713a1cf471177f3f",
+      "tools/scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+      "tools/cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+      "tools/splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+      "tools/render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+      "research/012/metrics.json": "c2a69025e6f8b1f87038ef1d0c0593b0cf07923cb5d0c78141c3443fcc00d850",
+      "tools/field013.py": "3d813fc7ddd0a6fbca9def0e49a5cdb95db9137945fe3adc6aa28a63c23ed5ce",
+      "tools/anchors012.py": "6920fb333f5f959784146adf0b801b877e719928cc79f38d06ad5c16dc0c388b",
+      "tools/fit012.py": "3455234d5aa365918bc6f9d794d13926f3b8befb2a0d8ade107be00a82aa0651",
+      "tools/asset011.py": "08a0889a42764e9fa73724f384b0536821d66bbe1fa2056ffbe25219391ef1aa",
+      "tools/chassis014.py": "30e63ae2b6b5a1dd922f82987ad1ee769cc87bbba1249ae2069932462185c26e",
+      "tools/spill013.py": "2e7a0ee577c45a5f73521e794eb113d9690a2fafb01d267c87290ddf64c2d4cc",
+      "tools/mount014.py": "057bee24dafd810a51a9852a4c3f1aeb974d3241cf9ad9e2d4eafb9cdde8f617",
+      "tools/tires015.py": "c2d47f86906d48c5d18e1725e73538d2f089ec8675188bb42c0c72fed5229d54",
+      "camry.ply": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+    },
+    "status": "complete",
+    "artifacts": {
+      "metrics.json": "9723c16c090103cf04d32a5256fb15aeed933fe95d8665dc7d8ce2deec6f4bb2",
+      "pair-0.jpg": "fbf4599e806846599187e372bff318e707d692dfe0c1a1c0c9f5783388ae6ecf",
+      "pair-180.jpg": "e803a7ea3e2ae5e9de0a2654492e965cc4ffa55d6a4cf7cd797828dff6a86a93",
+      "pair-45.jpg": "af301ca3b2f53f7195ff50ce367015ddc5221efabe9fee27859ae65db1d3003e",
+      "pair-90.jpg": "cdec443d5e7deef5c09c994e43d020661e35243c6785e35609858e34fca72c81"
+    },
+    "wall_s": 2.6251,
+    "process_peak_mib": 506.8
+  },
+  {
+    "round": "015",
+    "slot": "replay",
+    "utc": "2026-12-31T16:18:53.171815+00:00",
+    "inputs": {
+      "research/015/protocol.md": "5bb6d657e88161162746c37ebcecad75feb3ad41b526aaaf8b86a36c380f80b2",
+      "research/011/poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+      "tools/trial012.py": "0a552edbdca091f55690a242970ae1f927b158ec21bf04a6713a1cf471177f3f",
+      "tools/scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+      "tools/cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+      "tools/splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+      "tools/render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+      "research/012/metrics.json": "c2a69025e6f8b1f87038ef1d0c0593b0cf07923cb5d0c78141c3443fcc00d850",
+      "tools/field013.py": "3d813fc7ddd0a6fbca9def0e49a5cdb95db9137945fe3adc6aa28a63c23ed5ce",
+      "tools/anchors012.py": "6920fb333f5f959784146adf0b801b877e719928cc79f38d06ad5c16dc0c388b",
+      "tools/fit012.py": "3455234d5aa365918bc6f9d794d13926f3b8befb2a0d8ade107be00a82aa0651",
+      "tools/asset011.py": "08a0889a42764e9fa73724f384b0536821d66bbe1fa2056ffbe25219391ef1aa",
+      "tools/chassis014.py": "30e63ae2b6b5a1dd922f82987ad1ee769cc87bbba1249ae2069932462185c26e",
+      "tools/spill013.py": "2e7a0ee577c45a5f73521e794eb113d9690a2fafb01d267c87290ddf64c2d4cc",
+      "tools/mount014.py": "057bee24dafd810a51a9852a4c3f1aeb974d3241cf9ad9e2d4eafb9cdde8f617",
+      "tools/tires015.py": "c2d47f86906d48c5d18e1725e73538d2f089ec8675188bb42c0c72fed5229d54",
+      "camry.ply": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+    },
+    "status": "complete",
+    "artifacts": {
+      "metrics.json": "9723c16c090103cf04d32a5256fb15aeed933fe95d8665dc7d8ce2deec6f4bb2",
+      "pair-0.jpg": "fbf4599e806846599187e372bff318e707d692dfe0c1a1c0c9f5783388ae6ecf",
+      "pair-180.jpg": "e803a7ea3e2ae5e9de0a2654492e965cc4ffa55d6a4cf7cd797828dff6a86a93",
+      "pair-45.jpg": "af301ca3b2f53f7195ff50ce367015ddc5221efabe9fee27859ae65db1d3003e",
+      "pair-90.jpg": "cdec443d5e7deef5c09c994e43d020661e35243c6785e35609858e34fca72c81"
+    },
+    "wall_s": 2.6503,
+    "process_peak_mib": 507.09
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "columns": [
+    "L7",
+    "T4"
+  ],
+  "frames": {
+    "v01.jpg": {
+      "view": "0",
+      "sha256": "f089a621bd566a456d53f3523ca1a388bf4a04e607c873d33b24841410c7d5c8"
+    },
+    "v02.jpg": {
+      "view": "45",
+      "sha256": "98d543ee3d44520392485698a5ee412b7613f72e8f36d2ad71b74c21ee7ffc06"
+    },
+    "v03.jpg": {
+      "view": "90",
+      "sha256": "bbea563c5d8f66593f0ab365fd6de317d1934a31b417b7c53a09b54d013f3c50"
+    },
+    "v04.jpg": {
+      "view": "120",
+      "sha256": "9fd67fa1ed164b457013d0e6087bceeabc09f7d972acfb55ba1c4ad6905bab03"
+    },
+    "v05.jpg": {
+      "view": "150",
+      "sha256": "8ef63a6b28551215927cd3abc1480f5c9bb7b3f305b7b1c1cdde10c1306f0e30"
+    },
+    "v06.jpg": {
+      "view": "180",
+      "sha256": "f4ae441e0741b16ad346fb295eca3d80557e8cdb8131644aaea7629e80ab76fa"
+    },
+    "v07.jpg": {
+      "view": "270",
+      "sha256": "67ca6b466eef571f2248cb72c5674789ea502466b7482d4dacbf837b40fb5fad"
+    }
+  }
+}

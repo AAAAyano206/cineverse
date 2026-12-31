@@ -1,0 +1,34 @@
+{
+  "source": "e529115665dcc9be8050fd4d303771f65ae8b72c8d0ceedd035a468eda79c3b8",
+  "quarter_speed": {
+    "sha256": "a90893ef6de868ee363f87c2c1d360ea79cfddf37d4a74a233edc52f09ff9930",
+    "archive_sha256_matches": null,
+    "status": "decoded",
+    "size": [
+      1728,
+      704
+    ],
+    "frames": 120,
+    "frame_index_range": [
+      0,
+      119
+    ],
+    "video_rate": "6",
+    "time_base": "1/12288",
+    "first_pts_seconds": "0",
+    "last_pts_seconds": "119/6",
+    "duration_seconds": "20",
+    "container_duration_seconds": "20",
+    "last_frame_duration_seconds": "1/6",
+    "nominal_frame_step_seconds": "1/6",
+    "pts_zero_based_uniform": true,
+    "pts_strictly_increasing": true,
+    "video_only": true,
+    "media_contract": true,
+    "packet_count": 120,
+    "pixel_hash_count": 120,
+    "unique_decoded_frames": 120,
+    "ordered_decoded_sha256": "aee56079eb22f4690226d05754346ca7438a26b8934330538967edd77bca2b0b",
+    "ordered_video_packets_sha256": "a65f85279c74ffb040b0b1916cd2c725742fb8cd6d75c901dcc8e596c4212bd7"
+  }
+}

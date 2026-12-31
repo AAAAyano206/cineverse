@@ -265,6 +265,9 @@ def project(frame,f,extra=None):
         ceiling = np.arange(248,dtype=np.float32)[:,None,None]
         low = cv2.GaussianBlur(region,(0,0),8.5)
         region += (low-region)*ease(217.,163.,ceiling)
+    # The far field must remain exactly static even for subpixel kernel tails.
+    field[600:] *= ease(668.,600.,np.arange(600,768,dtype=np.float32))[:,None,None]
+    field[:,1040:] *= ease(1132.,1040.,np.arange(1040,1344,dtype=np.float32))[None,:,None]
     y,x = np.mgrid[:768,:1344].astype(np.float32)
     changed = np.sum(np.abs(field),axis=2)>.015
     loc = np.nonzero(changed)

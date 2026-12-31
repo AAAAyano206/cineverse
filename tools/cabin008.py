@@ -25,6 +25,13 @@ TRACK = {
     93:[326,211,365,229,401,245, 341,245,370,261,389,269],
     95:[325,208,362,225,393,240, 339,241,366,257,384,263],
 }
+# Residuals from the narrow highlight along the original and settled belt.
+# Around F79-83 the plate itself dips relative to the sparse track. The
+# whole aperture follows this motion without dragging its hinge along x.
+ORIGINAL_Y = (0, 4.3, 4.25, 3.2, 1.45, .25, -.25, .25, 1., 3., 3.75, .75,
+              -2.75,-5.,-4.,-1.5,.75,1.,2.,2.5,3.,2.5,2.,1.25,.5,.25,0.)
+SETTLED_Y = (0,4.3,4.25,3.2,1.4,.25,-.25,.25,1.,1.75,2.25,0.,
+             -3.,-5.,-4.25,-2.,.25,.25,.5,.75,1.,.5,.25,0.,-.25,0.,-.25)
 
 
 def project(f):
@@ -38,6 +45,8 @@ def project(f):
     flat = np.stack((foot,knee,roof),axis=1)
     sides, crown, dy, log = pose(f)
     joints = flat + (sides[0]-REST[0]) @ axes + [0.,dy]
+    flat[:,:,1] += ORIGINAL_Y[f-69]
+    joints[:,:,1] += SETTLED_Y[f-69]
     return flat, joints, axes
 
 
@@ -163,8 +172,11 @@ def tint(plate, lowered, f):
     ink *= 1.-(fill[:,:,None].astype(np.float32)/255.)*(.60*p)
     stroke(score,2.1,[14,10,7],.67*p)
     stroke(score,.72,metal,.39*p,(.15,-.8))
-    stroke(nodes[:,0],1.9,[12,9,6],.61)
-    stroke(nodes[:,0],.85,[132,122,109],.76,(0.,-.48))
+    # Leave the actual bright belt untouched. A second analytic highlight,
+    # even if close to it, would double the chrome during the relative dip.
+    distance_to_belt = (coords-nodes[1,0])@(up/s)/s
+    preserve = np.clip((1.9-np.abs(distance_to_belt))/1.2,0.,1.)
+    ink += (back-ink)*preserve[:,:,None]
     # Estimate atmospheric attenuation from the original leading edge of spray.
     normal = up/s
     dist = (coords-nodes[1,2])@normal/s

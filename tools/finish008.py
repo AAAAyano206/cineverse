@@ -88,6 +88,7 @@ def writer(dst, detail, src):
     cmd = io.FF+['-n','-filter_threads','1','-f','rawvideo',*opts,'-i','pipe:0',*audio,
          '-vf',vf,'-c:v','libx264','-threads','2','-crf','11','-preset','slow',
          '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv',
+         '-x264-params','colorprim=bt709:transfer=bt709:colormatrix=bt709',
          '-fps_mode','passthrough','-map_metadata','-1','-metadata','title=Cineverse | 雨线 · 008',
          '-movflags','+faststart',str(dst)]
     with subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:

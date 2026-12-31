@@ -1,0 +1,36 @@
+{
+  "columns": [
+    "M7",
+    "J2"
+  ],
+  "frames": {
+    "R1.png": {
+      "angle": 0,
+      "sha256": "3080a7dd10767f033d0a8a7a3b7cb673fc528060c8d6478009d59df43b356e0c"
+    },
+    "R2.png": {
+      "angle": 45,
+      "sha256": "4bb9fb4a4d851ca30b05b8679efbf3cf73fb362ae23a923766da5b32e7ea7ec3"
+    },
+    "R3.png": {
+      "angle": 90,
+      "sha256": "a158b9f6d0f2ca6c7c1b8c98ff995fd9463b9db85d4f86f2b06754a363c1e406"
+    },
+    "R4.png": {
+      "angle": 120,
+      "sha256": "3cf7c5e8cdee108e33aaa800359befee531c8d200a1dd98b8210c432e305f379"
+    },
+    "R5.png": {
+      "angle": 150,
+      "sha256": "7149974309621b83698abf3b7bc768056656dc8d7975a6227821338ef0e3a289"
+    },
+    "R6.png": {
+      "angle": 180,
+      "sha256": "9a0316ea80d3a2385704ed003f2f8e157d212c48dcad50169c393e07e2c02456"
+    },
+    "R7.png": {
+      "angle": 270,
+      "sha256": "5e8111a1650647a4a7d0c6d96ca2e66702e86135e16c68ca307ca303d68a8139"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "frame": 0,
+      "sky_delta": 0,
+      "road_delta": 5.548211050724638,
+      "corner_error": 4.577566798522238e-15,
+      "all_corners_ahead": false
+    },
+    {
+      "frame": 24,
+      "sky_delta": 0,
+      "road_delta": 6.182492640398551,
+      "corner_error": 1.8318679906315083e-15,
+      "all_corners_ahead": true
+    },
+    {
+      "frame": 28,
+      "sky_delta": 0,
+      "road_delta": 7.95883152173913,
+      "corner_error": 1.7208456881689926e-15,
+      "all_corners_ahead": true
+    },
+    {
+      "frame": 56,
+      "sky_delta": 0,
+      "road_delta": 7.414838088768116,
+      "corner_error": 7.672597021355807e-15,
+      "all_corners_ahead": true
+    },
+    {
+      "frame": 120,
+      "sky_delta": 0,
+      "road_delta": 5.770807857789855,
+      "corner_error": 7.31421298727422e-15,
+      "all_corners_ahead": true
+    }
+  ],
+  "gate": true,
+  "finding": "路面角点最大回投误差 7.7e-15 m，地平线上最大差 0，下方纹理平均差最小为 5.55。"
+}

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>翻覆试验 · Cineverse 036</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10171d;color:#e5eaf0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1300px;padding:25px 4vw 30px;margin:auto}
+header,nav,footer,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header,.bar,footer{justify-content:space-between}
+header{font:550 13px ui-monospace,monospace;color:#85e3cb;letter-spacing:.07em}
+header span{padding:5px 10px;background:#362922;color:#ffbd82;border-radius:4px}
+h1{font-size:clamp(23px,3vw,34px);margin:18px 0 12px}
+article{display:grid;grid-template-columns:minmax(0,1fr) 276px;gap:22px}
+video{display:block;width:100%;aspect-ratio:16/9;background:black;border-radius:6px}
+button{font:inherit;line-height:1.5;cursor:pointer;border-radius:5px;padding:7px 12px;border:1px solid #384750;background:#1c2730;color:#e4e9ea}
+button:hover,button:focus-visible{border-color:#83d9c4}
+button[aria-pressed=true]{background:#91e0cb;color:#142e2b;border-color:#91e0cb}
+input{margin:15px 0;width:100%;accent-color:#80ddca;cursor:pointer}
+aside{background:#1b252d;border-radius:7px;padding:16px 18px}
+small,p,footer{color:#aebfc8;font-size:13px}
+b{font-weight:500;font-variant-numeric:tabular-nums}
+#read{color:#8de3d1;font:600 17px ui-monospace,monospace}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+dt{font-size:13px;color:#adbec8}dd{margin:2px 0;color:#f0f4f7;font:500 24px ui-monospace,monospace}dd span{font-size:12px;color:#9baeb8}
+svg{display:block;width:100%;margin:15px 0 10px;background:#111b23;border-radius:4px}
+#note{border-top:1px solid #354550;padding-top:12px;color:#e4ebec;font-size:15px;margin:12px 0 0}
+#marks{margin:18px 0 8px}#marks button{font-size:14px}strong{color:#ffbc77;font-weight:600}
+footer{border-top:1px solid #2c3942;padding-top:13px;margin-top:20px}a{color:#91e0cb}
+@media(max-width:850px){article{grid-template-columns:minmax(0,1fr);gap:10px}main{padding:16px 12px}button{padding:6px 8px;font-size:13px}
+dl{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}dd{font-size:18px}dd span{display:block}dt{font-size:12px}svg{height:85px}header{font-size:11px}}
+</style>
+<main>
+<header><b>CINEVERSE　 /　 SEQUENCE 036</b><span>预演 · 整镜未通过</span></header>
+<h1>从单侧上坡到倒扣停稳</h1>
+<article>
+<section>
+<video id="movie" preload="auto" controls playsinline poster="data:image/jpeg;base64,STILL_BYTES"></video>
+<input id="seek" type="range" min="0" max="167" value="0" aria-label="选择视频帧">
+<div class="bar">
+<nav><button id="back" aria-label="上一帧">← 上一帧</button><button id="next">下一帧 →</button></nav>
+<nav><button data-rate=".25">¼ 倍</button><button data-rate=".5">½ 倍</button><button data-rate="1" aria-pressed="true">原速</button></nav>
+</div>
+<nav id="marks" aria-label="争议时刻"></nav>
+<small>点选节点暂停检查。左右键每次移动一帧。播放器自带声音，建议原速听审。</small>
+</section>
+<aside>
+<div id="read">F000　0.000 s</div>
+<dl>
+<div><dt>水平速度</dt><dd><b id="speed"></b> <span>km/h</span></dd></div>
+<div><dt>横滚角</dt><dd><b id="roll"></b><span>°</span></dd></div>
+<div><dt>永久压溃</dt><dd><b id="crush"></b> <span>mm</span></dd></div>
+<div><dt>弹性压缩</dt><dd><b id="flex"></b> <span>mm</span></dd></div>
+</dl>
+<small><span style="color:#8de3d1">速度</span> 与 <strong>永久压溃</strong>　各自按峰值归一</small>
+<svg id="plot" viewBox="0 0 250 92" preserveAspectRatio="none" role="img" aria-label="随时间变化的水平速度和永久压溃"><polyline id="vline" stroke="#8de3d1" stroke-width="2" fill="none"/><polyline id="cline" stroke="#ffbc77" stroke-width="2" fill="none"/><path id="time" stroke="white" stroke-width="1.4"/></svg>
+<p>数值来自 960 Hz 简化接触求解器，按每秒 24 帧抽取。均为模型估算，没有实车标定。</p>
+<p id="note"></p>
+</aside>
+</article>
+<footer><span>改编自 Neel Gajera 的 <a href="https://huggingface.co/neelgajera09/beta-splatting-showcase-models">Camry 扫描</a>，采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。新增轮胎、底盘、形变、道路和原创拟音。</span><a href="https://github.com/AAAAyano206/cineverse/tree/main/research/036">查看原判与复现记录</a></footer>
+</main>
+<script>
+const frames=/*TRACK*/
+const marks=[
+[0,'起步段','先看银灰车漆、车门反光和轮胎。驾驶室较暗，无法确认车内细节。'],
+[28,'单侧楔坡','单侧车轮沿试验楔坡升起。坡面和轮胎交界被遮挡，不能凭这一帧确认贴合。'],
+[33,'车尾彩边','盲审指出的第一处明确硬伤。看画面右侧后保险杠与底板之间的紫蓝色带。'],
+[39,'侧面触地','车辆越过 90°，车底和四轮可见。此时还没有车顶永久压溃。'],
+[51,'顶肩初触','2.096 秒车顶外肩先接触地面。弹性压缩已发生，永久压溃还没有出现。'],
+[55,'短暂回弹','接触解记录一次短暂离地。检查车顶和地面之间的缝隙。'],
+[63,'永久变形','首个能读到永久量的输出帧。它比顶肩初触晚约 0.53 秒，未通过时序门槛。'],
+[70,'火星与滑行','火星向车后散开。留意车顶、车窗和立柱的损伤是否与撞击力度相称。'],
+[145,'停稳','6.010 秒触发数值停车。车体位置固定，观察摄影机运动与车身微动的区别。']]
+const el=id=>document.getElementById(id),v=el('movie'),seek=el('seek')
+const bytes=Uint8Array.from(atob('MOVIE_BYTES'),s=>s.charCodeAt(0))
+const source=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}))
+v.src=source
+v.load()
+let index=0
+function show(n){
+ index=Math.min(167,Math.max(0,n))
+ const f=frames[index]
+ seek.value=index
+ el('read').textContent='F'+String(index).padStart(3,'0')+'　'+(index/24).toFixed(3)+' s'
+ ;['speed','roll','crush','flex'].forEach((x,i)=>el(x).textContent=f[i].toFixed(1))
+ const current=marks.filter(x=>x[0]<=index).pop()
+ el('note').textContent=current[2]
+ el('time').setAttribute('d','M'+(3+244*index/167)+' 3v86')
+ for(const b of el('marks').children)b.setAttribute('aria-pressed',Number(b.dataset.frame)===current[0])
+}
+function jump(n){v.pause();show(n);v.currentTime=(index+.12)/24}
+for(const [i,s] of marks){
+ const b=document.createElement('button')
+ b.textContent=s;b.dataset.frame=i;b.onclick=()=>jump(i);el('marks').append(b)
+}
+for(const [k,id] of [[0,'vline'],[2,'cline']]){
+ const m=Math.max(...frames.map(q=>q[k]))
+ el(id).setAttribute('points',frames.map((q,i)=>[3+244*i/167,85-78*q[k]/m].join(',')).join(' '))
+}
+el('back').onclick=()=>jump(index-1)
+el('next').onclick=()=>jump(index+1)
+seek.oninput=()=>jump(Number(seek.value))
+for(const b of document.querySelectorAll('[data-rate]'))b.onclick=()=>{v.playbackRate=Number(b.dataset.rate)}
+v.onratechange=()=>{for(const b of document.querySelectorAll('[data-rate]'))b.setAttribute('aria-pressed',Number(b.dataset.rate)===v.playbackRate)}
+document.addEventListener('keydown',e=>{
+ if(e.target===v||e.target===seek)return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();jump(index+(e.key==='ArrowLeft'?-1:1))}
+})
+function tick(){if(!v.paused)show(Math.floor(24*v.currentTime+1e-6));requestAnimationFrame(tick)}
+v.onseeked=()=>show(Math.floor(24*v.currentTime+1e-6))
+v.onended=()=>show(167)
+show(0);tick()
+</script>
+</html>

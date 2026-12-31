@@ -1,0 +1,43 @@
+{
+  "key": "d058deaf21d3621b47fc9f6047c6635c26d1195cfed32c10dc3afa62e2ffa985",
+  "master": "1a9e0e444316065007e62316e09e55f410c1c5caea7a89c4757994ba0224fa5f",
+  "order": [
+    [
+      40,
+      58,
+      66
+    ],
+    [
+      72,
+      83,
+      91
+    ],
+    [
+      95,
+      99
+    ],
+    [
+      123,
+      147,
+      173
+    ],
+    [
+      194,
+      207
+    ]
+  ],
+  "script": "089443d96629cc6f590f981fb8657930d0043192045cb893270329014390c596",
+  "sha256": {
+    "C1.png": "2bf2182e63d31b6c41eea4119fac45375c9dd1ad19f8d87d4d67709df9651bc4",
+    "C2.png": "5de50d8d9544ac1c29b0d9095a9e2ca7d3aa0abf9f650810d88c5c0730e25865",
+    "C3.png": "1ebddae9a936c16043bb0f163e589621cf20ba1bd82c5f8d7ec4458945288ec8",
+    "C4.png": "cc4a9853881a0a99bb472078206cf340f83159d59e5203f20d82462c47740f1c",
+    "C5.png": "5c6292e45fa791abd2dce70245628355e274a83344c40acad529add226d61368",
+    "W1.png": "2b390e29e758a60b7667889ca3a8e93ca4bc703bc40326e9b22317b28f791a58",
+    "W2.png": "704ab28cc0a120dafe0ef939769d876c95275b70e3213838f2165ed42357ab85",
+    "W3.png": "7768441172123a8610cd42d16ff6d97b484d836e5d459ffcba0fbd23a05ca7de",
+    "W4.png": "739684e366f4cda6dcf5e782ed4e636eabe74295ec484cd18d7eaf63a8a7bda2",
+    "W5.png": "74e5b12188a66a3c08f44cf02de200b864f55631e11c804c719f66218a7ae248"
+  },
+  "source": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40"
+}

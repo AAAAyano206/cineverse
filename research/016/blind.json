@@ -1,0 +1,68 @@
+{
+  "columns": [
+    "L7",
+    "P8"
+  ],
+  "frames": {
+    "v01.jpg": {
+      "view": "0",
+      "sha256": "db550d8f85125376a61ec7addf5961d1c887c0fa2140a7846fd3d19e1c6a228f"
+    },
+    "v02.jpg": {
+      "view": "45",
+      "sha256": "d23a8405eade42e88293a7a202029adc5fe5b5c23b7c8ed8bec5f1738a6a436f"
+    },
+    "v03.jpg": {
+      "view": "90",
+      "sha256": "8cdf700d5a864683329a831f22530e075e123e1bda12e8c3c7b27afe15550046"
+    },
+    "v04.jpg": {
+      "view": "120",
+      "sha256": "d54c186c8fe712ece5d8e5cf28d730e59b4cfab618e26ec2869ec2e7d1ede74a"
+    },
+    "v05.jpg": {
+      "view": "150",
+      "sha256": "4171f5ac9aba2730a2426d519cba9036e98dbb3a7d0effdd9350f4c4eae768be"
+    },
+    "v06.jpg": {
+      "view": "180",
+      "sha256": "97e103ea2d90bafba664c84f371386456cfe420d561db2be7e324860c0e06430"
+    },
+    "v07.jpg": {
+      "view": "270",
+      "sha256": "125c383a7245bf10325a83e8557797f9b72c473fbd852615692695cfab1e9981"
+    },
+    "v08.jpg": {
+      "view": "B-0",
+      "sha256": "b09420bb7e4de7afa5b928776d5776f96cd5e34205860bff9fa2ed4b8318706f"
+    },
+    "v09.jpg": {
+      "view": "B-90",
+      "sha256": "e149bfab34917998e1701dbeb7f481da89035da359c85bd9efa6022cfba222ec"
+    },
+    "v10.jpg": {
+      "view": "B-120",
+      "sha256": "a779db3ba3af0ce13688e75fcb9cceb5e21cbb37a944d483805e1b95d7baa79b"
+    },
+    "v11.jpg": {
+      "view": "B-180",
+      "sha256": "b0d295dd690306771d24b3f8c28c91ed13599b2e4468646e6fb28b3e70335eb5"
+    },
+    "v12.jpg": {
+      "view": "C-0",
+      "sha256": "d8403233b0d82cb6694c15a5e5181023f812338c2a47c1acb8f0523d40b36296"
+    },
+    "v13.jpg": {
+      "view": "C-270",
+      "sha256": "eff0ce94610a3e599d3df0ed1648e15df877b12342c3cee47ece6aaeefccf0f0"
+    },
+    "v14.jpg": {
+      "view": "C-300",
+      "sha256": "4fee9328f140072d940b97d5c3b902ce8fade4b06995f0ac1e5d75f37d1b3d3a"
+    },
+    "v15.jpg": {
+      "view": "C-180",
+      "sha256": "13aebe39732d10c0ebf934fc8c14516e7ace41ae34e3ccb5de5da9c6e42a5581"
+    }
+  }
+}

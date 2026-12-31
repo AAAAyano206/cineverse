@@ -1,0 +1,1413 @@
+{
+  "baseline_006_vs_007B": {
+    "73": {
+      "source_landmarks": [
+        [
+          374,
+          275
+        ],
+        [
+          390,
+          290
+        ],
+        [
+          435,
+          288
+        ],
+        [
+          460,
+          310
+        ],
+        [
+          494,
+          302
+        ],
+        [
+          476,
+          317
+        ]
+      ],
+      "source_chord": [
+        [
+          374,
+          275
+        ],
+        [
+          494,
+          302
+        ]
+      ],
+      "old_chord": [
+        [
+          375,
+          284
+        ],
+        [
+          492,
+          308
+        ]
+      ],
+      "source": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 1.6,
+        "two_ridge_coverage": 0.169,
+        "two_ridge_median_separation_px": 9.0,
+        "longest_two_ridge_run_px": 4.8,
+        "longest_two_ridge_run_u": [
+          0.672,
+          0.703
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.091,
+          0.234
+        ]
+      },
+      "old": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 9.0,
+        "two_ridge_coverage": 0.87,
+        "two_ridge_median_separation_px": 6.5,
+        "longest_two_ridge_run_px": 30.79,
+        "longest_two_ridge_run_u": [
+          0.344,
+          0.594
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.779,
+          0.974
+        ]
+      }
+    },
+    "76": {
+      "source_landmarks": [
+        [
+          356,
+          259
+        ],
+        [
+          375,
+          284
+        ],
+        [
+          417,
+          273
+        ],
+        [
+          438,
+          302
+        ],
+        [
+          468,
+          285
+        ],
+        [
+          450,
+          306
+        ]
+      ],
+      "source_chord": [
+        [
+          356,
+          259
+        ],
+        [
+          468,
+          285
+        ]
+      ],
+      "old_chord": [
+        [
+          355,
+          266
+        ],
+        [
+          466,
+          291
+        ]
+      ],
+      "source": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 1.25,
+        "two_ridge_coverage": 0.195,
+        "two_ridge_median_separation_px": 9.75,
+        "longest_two_ridge_run_px": 8.98,
+        "longest_two_ridge_run_u": [
+          0.516,
+          0.586
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.052,
+          0.195
+        ]
+      },
+      "old": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 7.5,
+        "two_ridge_coverage": 0.935,
+        "two_ridge_median_separation_px": 5.88,
+        "longest_two_ridge_run_px": 45.33,
+        "longest_two_ridge_run_u": [
+          0.219,
+          0.609
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.844,
+          0.961
+        ]
+      }
+    },
+    "80": {
+      "source_landmarks": [
+        [
+          341,
+          244
+        ],
+        [
+          355,
+          270
+        ],
+        [
+          395,
+          259
+        ],
+        [
+          404,
+          292
+        ],
+        [
+          445,
+          272
+        ],
+        [
+          417,
+          293
+        ]
+      ],
+      "source_chord": [
+        [
+          341,
+          244
+        ],
+        [
+          445,
+          272
+        ]
+      ],
+      "old_chord": [
+        [
+          338,
+          250
+        ],
+        [
+          442,
+          281
+        ]
+      ],
+      "source": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 1.0,
+        "two_ridge_coverage": 0.039,
+        "two_ridge_median_separation_px": 10.25,
+        "longest_two_ridge_run_px": 2.52,
+        "longest_two_ridge_run_u": [
+          0.523,
+          0.539
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.0,
+          0.13
+        ]
+      },
+      "old": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 3.0,
+        "two_ridge_coverage": 0.688,
+        "two_ridge_median_separation_px": 6.5,
+        "longest_two_ridge_run_px": 19.5,
+        "longest_two_ridge_run_u": [
+          0.25,
+          0.422
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.481,
+          0.779
+        ]
+      }
+    },
+    "85": {
+      "source_landmarks": [
+        [
+          331,
+          219
+        ],
+        [
+          344,
+          254
+        ],
+        [
+          379,
+          238
+        ],
+        [
+          388,
+          272
+        ],
+        [
+          422,
+          254
+        ],
+        [
+          398,
+          274
+        ]
+      ],
+      "source_chord": [
+        [
+          331,
+          219
+        ],
+        [
+          422,
+          254
+        ]
+      ],
+      "old_chord": [
+        [
+          325,
+          227
+        ],
+        [
+          415,
+          259
+        ]
+      ],
+      "source": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 1.25,
+        "two_ridge_coverage": 0.104,
+        "two_ridge_median_separation_px": 10.75,
+        "longest_two_ridge_run_px": 6.09,
+        "longest_two_ridge_run_u": [
+          0.5,
+          0.555
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.0,
+          0.143
+        ]
+      },
+      "old": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 5.9,
+        "two_ridge_coverage": 0.779,
+        "two_ridge_median_separation_px": 7.5,
+        "longest_two_ridge_run_px": 44.77,
+        "longest_two_ridge_run_u": [
+          0.219,
+          0.68
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.753,
+          0.883
+        ]
+      }
+    },
+    "90": {
+      "source_landmarks": [
+        [
+          329,
+          218
+        ],
+        [
+          338,
+          245
+        ],
+        [
+          371,
+          236
+        ],
+        [
+          381,
+          265
+        ],
+        [
+          405,
+          249
+        ],
+        [
+          387,
+          268
+        ]
+      ],
+      "source_chord": [
+        [
+          329,
+          218
+        ],
+        [
+          405,
+          249
+        ]
+      ],
+      "old_chord": [
+        [
+          325,
+          225
+        ],
+        [
+          400,
+          255
+        ]
+      ],
+      "source": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 1.0,
+        "two_ridge_coverage": 0.13,
+        "two_ridge_median_separation_px": 10.75,
+        "longest_two_ridge_run_px": 6.41,
+        "longest_two_ridge_run_u": [
+          0.477,
+          0.547
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.0,
+          0.143
+        ]
+      },
+      "old": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 3.5,
+        "two_ridge_coverage": 0.545,
+        "two_ridge_median_separation_px": 6.25,
+        "longest_two_ridge_run_px": 17.04,
+        "longest_two_ridge_run_u": [
+          0.203,
+          0.406
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.416,
+          0.74
+        ]
+      }
+    },
+    "95": {
+      "source_landmarks": [
+        [
+          325,
+          206
+        ],
+        [
+          336,
+          230
+        ],
+        [
+          362,
+          225
+        ],
+        [
+          367,
+          254
+        ],
+        [
+          392,
+          240
+        ],
+        [
+          376,
+          258
+        ]
+      ],
+      "source_chord": [
+        [
+          325,
+          206
+        ],
+        [
+          392,
+          240
+        ]
+      ],
+      "old_chord": [
+        [
+          319,
+          215
+        ],
+        [
+          386,
+          246
+        ]
+      ],
+      "source": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 1.0,
+        "two_ridge_coverage": 0.182,
+        "two_ridge_median_separation_px": 10.0,
+        "longest_two_ridge_run_px": 7.04,
+        "longest_two_ridge_run_u": [
+          0.469,
+          0.555
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.013,
+          0.195
+        ]
+      },
+      "old": {
+        "primary_coverage": 1.0,
+        "primary_abs_offset_p90_px": 7.6,
+        "two_ridge_coverage": 0.857,
+        "two_ridge_median_separation_px": 6.5,
+        "longest_two_ridge_run_px": 20.19,
+        "longest_two_ridge_run_u": [
+          0.203,
+          0.469
+        ],
+        "two_ridge_coverage_anchor_sensitivity": [
+          0.805,
+          0.87
+        ]
+      }
+    }
+  },
+  "blind_pair_unblinded_A1": {
+    "frame_basis": "Original zero-based 24 fps raster",
+    "raster_wh": [
+      1344,
+      768
+    ],
+    "coordinates": "Native px; x right, y down. Chords from rear to front.",
+    "detector": "Frozen luminance ridge detector, middle 60% of the manually set belt chord.",
+    "visual_review": {
+      "crush": "Visible in matched crops with clear glass opening loss in F76–85.",
+      "belt_ripple": "No clear 007B-like continuous duplicate belt observed. In F73/F76 the high raw dual-ridge coverage includes adjacent roof/glazing boundaries; the detector cannot identify them by component.",
+      "residual_shape": "Flattened side glass outline and B-pillar bend remain visible at F95.",
+      "issue": "Sharp roof/glass outlines remain, and spray obscures portions of the contour. Source contact start and rebound cannot be resolved confidently from these stills.",
+      "paired_crop_alignment": "Foreground translations from both wheel patches agree at integer precision. Vehicle-aligned crops also shift the road and spray in the comparison."
+    },
+    "frames": {
+      "73": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 2.75,
+          "two_ridge_coverage": 0.208,
+          "two_ridge_median_separation_px": 8.0,
+          "longest_two_ridge_run_px": 6.82,
+          "longest_two_ridge_run_u": [
+            0.469,
+            0.516
+          ],
+          "belt_chord_xy": [
+            [
+              375,
+              279
+            ],
+            [
+              497,
+              305
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.169,
+            0.377
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 7.0,
+          "two_ridge_coverage": 0.701,
+          "two_ridge_median_separation_px": 6.5,
+          "longest_two_ridge_run_px": 38.01,
+          "longest_two_ridge_run_u": [
+            0.203,
+            0.5
+          ],
+          "belt_chord_xy": [
+            [
+              375,
+              290
+            ],
+            [
+              497,
+              316
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.506,
+            0.831
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              323,
+              228
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              10
+            ],
+            "normalized_correlation": 0.9929
+          },
+          {
+            "control_center_xy": [
+              551,
+              266
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              10
+            ],
+            "normalized_correlation": 0.996
+          }
+        ],
+        "wheel_matches_agree": true,
+        "manual_review": "饰条偏暗并在B柱一带断续。附加亮脊多跟随更靠路侧的后窗弧边和顶框。局部有两条细描边混在一起，遮挡处的单条亮脊归属较弱。前窗靠车顶一侧已变浅，接触开端的后窗变形较难读。"
+      },
+      "76": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 1.25,
+          "two_ridge_coverage": 0.156,
+          "two_ridge_median_separation_px": 8.75,
+          "longest_two_ridge_run_px": 6.35,
+          "longest_two_ridge_run_u": [
+            0.508,
+            0.555
+          ],
+          "belt_chord_xy": [
+            [
+              356,
+              260
+            ],
+            [
+              469,
+              287
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.065,
+            0.208
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 8.0,
+          "two_ridge_coverage": 0.766,
+          "two_ridge_median_separation_px": 7.75,
+          "longest_two_ridge_run_px": 19.02,
+          "longest_two_ridge_run_u": [
+            0.297,
+            0.453
+          ],
+          "belt_chord_xy": [
+            [
+              356,
+              273
+            ],
+            [
+              469,
+              299
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.623,
+            0.805
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              320,
+              208
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              13
+            ],
+            "normalized_correlation": 0.9939
+          },
+          {
+            "control_center_xy": [
+              508,
+              246
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              13
+            ],
+            "normalized_correlation": 0.9916
+          }
+        ],
+        "wheel_matches_agree": true,
+        "manual_review": "门腰亮线与较靠路面的收窄窗缘可分开追踪，部分窗缘靠得很近。与对照按车轮配准后，后窗斜边、折弯的B柱和近侧窗缩窄仍然可辨。"
+      },
+      "80": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.5,
+          "two_ridge_coverage": 0.0,
+          "two_ridge_median_separation_px": null,
+          "longest_two_ridge_run_px": 0.0,
+          "longest_two_ridge_run_u": null,
+          "belt_chord_xy": [
+            [
+              341,
+              244
+            ],
+            [
+              445,
+              273
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.117
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 1.1,
+          "two_ridge_coverage": 0.221,
+          "two_ridge_median_separation_px": 8.25,
+          "longest_two_ridge_run_px": 4.22,
+          "longest_two_ridge_run_u": [
+            0.766,
+            0.797
+          ],
+          "belt_chord_xy": [
+            [
+              341,
+              256
+            ],
+            [
+              445,
+              285
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.104,
+            0.61
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              319,
+              190
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9961
+          },
+          {
+            "control_center_xy": [
+              490,
+              226
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9951
+          }
+        ],
+        "wheel_matches_agree": true,
+        "manual_review": "门腰主线连续。短次脊出现在后窗斜边、窗框折弯邻近处或镜座一侧。两窗在B柱附近明显变浅，靠顶侧轮廓收束成一条低矮的边。"
+      },
+      "85": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.75,
+          "two_ridge_coverage": 0.026,
+          "two_ridge_median_separation_px": 10.25,
+          "longest_two_ridge_run_px": 1.52,
+          "longest_two_ridge_run_u": [
+            0.508,
+            0.516
+          ],
+          "belt_chord_xy": [
+            [
+              331,
+              220
+            ],
+            [
+              422,
+              254
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.143
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.25,
+          "two_ridge_coverage": 0.182,
+          "two_ridge_median_separation_px": 5.88,
+          "longest_two_ridge_run_px": 7.59,
+          "longest_two_ridge_run_u": [
+            0.5,
+            0.57
+          ],
+          "belt_chord_xy": [
+            [
+              331,
+              232
+            ],
+            [
+              422,
+              266
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.156,
+            0.208
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              313,
+              169
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9941
+          },
+          {
+            "control_center_xy": [
+              467,
+              217
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9916
+          }
+        ],
+        "wheel_matches_agree": true,
+        "manual_review": "门腰亮线基本平顺，B柱附近有短小次峰。玻璃开口仍偏浅，B柱弯折有清晰但显得偏锐的描边。"
+      },
+      "90": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.75,
+          "two_ridge_coverage": 0.0,
+          "two_ridge_median_separation_px": null,
+          "longest_two_ridge_run_px": 0.0,
+          "longest_two_ridge_run_u": null,
+          "belt_chord_xy": [
+            [
+              329,
+              220
+            ],
+            [
+              405,
+              250
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.143
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 2.5,
+          "two_ridge_coverage": 0.117,
+          "two_ridge_median_separation_px": 11.0,
+          "longest_two_ridge_run_px": 3.21,
+          "longest_two_ridge_run_u": [
+            0.281,
+            0.312
+          ],
+          "belt_chord_xy": [
+            [
+              329,
+              231
+            ],
+            [
+              405,
+              262
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.104,
+            0.636
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              310,
+              165
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9937
+          },
+          {
+            "control_center_xy": [
+              445,
+              211
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9917
+          }
+        ],
+        "wheel_matches_agree": true,
+        "manual_review": "可见连续门腰主线与下侧的折形窗框，未见长段并行饰条。B柱折弯和较浅窗形仍可见，水雾部分覆盖车顶。"
+      },
+      "95": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 1.25,
+          "two_ridge_coverage": 0.143,
+          "two_ridge_median_separation_px": 9.25,
+          "longest_two_ridge_run_px": 6.34,
+          "longest_two_ridge_run_u": [
+            0.469,
+            0.547
+          ],
+          "belt_chord_xy": [
+            [
+              325,
+              209
+            ],
+            [
+              392,
+              240
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.039,
+            0.169
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 4.25,
+          "two_ridge_coverage": 0.351,
+          "two_ridge_median_separation_px": 8.5,
+          "longest_two_ridge_run_px": 7.5,
+          "longest_two_ridge_run_u": [
+            0.469,
+            0.562
+          ],
+          "belt_chord_xy": [
+            [
+              325,
+              220
+            ],
+            [
+              392,
+              251
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.182,
+            0.494
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              309,
+              155
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9888
+          },
+          {
+            "control_center_xy": [
+              425,
+              201
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9898
+          }
+        ],
+        "wheel_matches_agree": true,
+        "manual_review": "门腰主线连续，局部高亮来自门板反射和相邻窗框。末帧水雾中仍可见变浅窗形和B柱折弯，末端真实轮廓部分被遮挡。"
+      }
+    }
+  },
+  "post_review_008R_reusing_008_anchors": {
+    "frame_basis": "Original zero-based 24 fps raster",
+    "raster_wh": [
+      1344,
+      768
+    ],
+    "coordinates": "Native px; x right, y down. Chords from rear to front.",
+    "detector": "Frozen luminance ridge detector, middle 60% of the manually set belt chord.",
+    "frames": {
+      "73": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 2.75,
+          "two_ridge_coverage": 0.208,
+          "two_ridge_median_separation_px": 8.0,
+          "longest_two_ridge_run_px": 6.82,
+          "longest_two_ridge_run_u": [
+            0.469,
+            0.516
+          ],
+          "belt_chord_xy": [
+            [
+              375,
+              279
+            ],
+            [
+              497,
+              305
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.169,
+            0.377
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 4.0,
+          "two_ridge_coverage": 0.649,
+          "two_ridge_median_separation_px": 7.12,
+          "longest_two_ridge_run_px": 15.59,
+          "longest_two_ridge_run_u": [
+            0.32,
+            0.438
+          ],
+          "belt_chord_xy": [
+            [
+              375,
+              290
+            ],
+            [
+              497,
+              316
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.597,
+            0.74
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              323,
+              228
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              10
+            ],
+            "normalized_correlation": 0.9927
+          },
+          {
+            "control_center_xy": [
+              551,
+              266
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              10
+            ],
+            "normalized_correlation": 0.9958
+          }
+        ],
+        "wheel_matches_agree": true
+      },
+      "76": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 1.25,
+          "two_ridge_coverage": 0.156,
+          "two_ridge_median_separation_px": 8.75,
+          "longest_two_ridge_run_px": 6.35,
+          "longest_two_ridge_run_u": [
+            0.508,
+            0.555
+          ],
+          "belt_chord_xy": [
+            [
+              356,
+              260
+            ],
+            [
+              469,
+              287
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.065,
+            0.208
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.5,
+          "two_ridge_coverage": 0.273,
+          "two_ridge_median_separation_px": 8.75,
+          "longest_two_ridge_run_px": 9.06,
+          "longest_two_ridge_run_u": [
+            0.508,
+            0.578
+          ],
+          "belt_chord_xy": [
+            [
+              356,
+              273
+            ],
+            [
+              469,
+              299
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.195,
+            0.39
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              320,
+              208
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              13
+            ],
+            "normalized_correlation": 0.9941
+          },
+          {
+            "control_center_xy": [
+              508,
+              246
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              13
+            ],
+            "normalized_correlation": 0.9916
+          }
+        ],
+        "wheel_matches_agree": true
+      },
+      "80": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.5,
+          "two_ridge_coverage": 0.0,
+          "two_ridge_median_separation_px": null,
+          "longest_two_ridge_run_px": 0.0,
+          "longest_two_ridge_run_u": null,
+          "belt_chord_xy": [
+            [
+              341,
+              244
+            ],
+            [
+              445,
+              273
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.117
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 1.1,
+          "two_ridge_coverage": 0.0,
+          "two_ridge_median_separation_px": null,
+          "longest_two_ridge_run_px": 0.0,
+          "longest_two_ridge_run_u": null,
+          "belt_chord_xy": [
+            [
+              341,
+              256
+            ],
+            [
+              445,
+              285
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.117
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              319,
+              190
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9963
+          },
+          {
+            "control_center_xy": [
+              490,
+              226
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9951
+          }
+        ],
+        "wheel_matches_agree": true
+      },
+      "85": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.75,
+          "two_ridge_coverage": 0.026,
+          "two_ridge_median_separation_px": 10.25,
+          "longest_two_ridge_run_px": 1.52,
+          "longest_two_ridge_run_u": [
+            0.508,
+            0.516
+          ],
+          "belt_chord_xy": [
+            [
+              331,
+              220
+            ],
+            [
+              422,
+              254
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.143
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.25,
+          "two_ridge_coverage": 0.026,
+          "two_ridge_median_separation_px": 9.75,
+          "longest_two_ridge_run_px": 1.52,
+          "longest_two_ridge_run_u": [
+            0.508,
+            0.516
+          ],
+          "belt_chord_xy": [
+            [
+              331,
+              232
+            ],
+            [
+              422,
+              266
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.182
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              313,
+              169
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.994
+          },
+          {
+            "control_center_xy": [
+              467,
+              217
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9917
+          }
+        ],
+        "wheel_matches_agree": true
+      },
+      "90": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.75,
+          "two_ridge_coverage": 0.0,
+          "two_ridge_median_separation_px": null,
+          "longest_two_ridge_run_px": 0.0,
+          "longest_two_ridge_run_u": null,
+          "belt_chord_xy": [
+            [
+              329,
+              220
+            ],
+            [
+              405,
+              250
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.143
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 2.5,
+          "two_ridge_coverage": 0.0,
+          "two_ridge_median_separation_px": null,
+          "longest_two_ridge_run_px": 0.0,
+          "longest_two_ridge_run_u": null,
+          "belt_chord_xy": [
+            [
+              329,
+              231
+            ],
+            [
+              405,
+              262
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.0,
+            0.156
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              310,
+              165
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9939
+          },
+          {
+            "control_center_xy": [
+              445,
+              211
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9921
+          }
+        ],
+        "wheel_matches_agree": true
+      },
+      "95": {
+        "control": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 1.25,
+          "two_ridge_coverage": 0.143,
+          "two_ridge_median_separation_px": 9.25,
+          "longest_two_ridge_run_px": 6.34,
+          "longest_two_ridge_run_u": [
+            0.469,
+            0.547
+          ],
+          "belt_chord_xy": [
+            [
+              325,
+              209
+            ],
+            [
+              392,
+              240
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.039,
+            0.169
+          ]
+        },
+        "candidate": {
+          "primary_coverage": 1.0,
+          "primary_abs_offset_p90_px": 0.75,
+          "two_ridge_coverage": 0.247,
+          "two_ridge_median_separation_px": 9.5,
+          "longest_two_ridge_run_px": 6.92,
+          "longest_two_ridge_run_u": [
+            0.469,
+            0.555
+          ],
+          "belt_chord_xy": [
+            [
+              325,
+              220
+            ],
+            [
+              392,
+              251
+            ]
+          ],
+          "two_ridge_coverage_anchor_sensitivity": [
+            0.026,
+            0.273
+          ]
+        },
+        "wheel_matches_rear_then_front": [
+          {
+            "control_center_xy": [
+              309,
+              155
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9889
+          },
+          {
+            "control_center_xy": [
+              425,
+              201
+            ],
+            "candidate_minus_control_dx_dy_px": [
+              0,
+              12
+            ],
+            "normalized_correlation": 0.9898
+          }
+        ],
+        "wheel_matches_agree": true
+      }
+    }
+  }
+}

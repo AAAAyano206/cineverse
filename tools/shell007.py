@@ -233,7 +233,9 @@ def project(frame,f,extra=None):
         x = np.arange(1344,dtype=np.float32)
         y = np.arange(364,dtype=np.float32)[:,None]
         top = r[1]+np.clip((x-r[0])/(b[0]-r[0]),0,1)*(b[1]-r[1])
-        field[:364] *= ease(top-34.,top+15.,y)[...,None]
+        # Move the wheel rim and tread together. Fade in before the axle,
+        # rather than stretching the tire down toward the sill on landing.
+        field[:364] *= ease(top-40.,top+6.,y)[...,None]
     # Protect the long yellow divider where it passes close behind the car.
     # Erode along the lane so occlusion boundaries can still follow the car.
     if f>=44:
@@ -248,8 +250,9 @@ def project(frame,f,extra=None):
                 r,b,q,c = observed(AXLES,f)
                 yy,xx = np.mgrid[0:374,0:1344]
                 top = r[1]+np.clip((xx-r[0])/(b[0]-r[0]),0,1)*(b[1]-r[1])
-                bright[(yy>top-35.)&(xx>r[0]-66.)&(xx<b[0]+65.)] = False
-                bright[165:,:] = False
+                horizon = np.interp(f,[68,72,76,80,85,90,95],[116,118,120,125,131,136,142])
+                lane = (abs(yy-horizon-.033*(xx-325))<5)&(xx<r[0]-14.)
+                bright &= (yy<top-35.) | lane | ((xx<r[0]-92.)&(yy<194)) | ((xx>b[0]+65.)&(yy<165))
             else:
                 bright[int(edge):,302:939] = False
             yellow |= bright.astype(np.uint8)
@@ -265,6 +268,22 @@ def project(frame,f,extra=None):
         ceiling = np.arange(248,dtype=np.float32)[:,None,None]
         low = cv2.GaussianBlur(region,(0,0),8.5)
         region += (low-region)*ease(217.,163.,ceiling)
+        # The input stripe can vanish behind an expanding silhouette.
+        # Extend reliable runs to the occlusion edge and let texture travel
+        # only along the road tangent there, even after smoothing the rims.
+        margin = cv2.dilate(runs,np.ones((25,61),np.uint8))
+        pin = cv2.GaussianBlur(margin.astype(np.float32),(0,0),sigmaX=6,sigmaY=9)
+        # In dense spray the chroma detector loses the last centimeters of
+        # the yellow stripe. Pin its left approach up to the rear body edge.
+        side = np.interp(f,[68,70,72,74,77,81,85,90,95],[304,291,277,273,276,282,306,326,363])
+        marker = np.interp(f,[68,72,76,80,85,90,95],[211,215,221,227,237,248,259])
+        taper = ease(side+33,side-4,xx)*ease(33,5,abs(yy-marker-.047*(xx-273)))
+        pin = np.maximum(pin,taper)
+        dy = field[:374,:,1]
+        dy += np.minimum(1.,1.20*pin)*(.047*field[:374,:,0]-dy)
+        # As the camera comes round, the receding rear tire crosses a
+        # white stripe. Keep its outline independent of stripe visibility.
+        dy *= 1.-.82*ease(73,80,f)*ease(482,342,xx)*ease(237,152,yy)
     # The far field must remain exactly static even for subpixel kernel tails.
     field[600:] *= ease(668.,600.,np.arange(600,768,dtype=np.float32))[:,None,None]
     field[:,1040:] *= ease(1132.,1040.,np.arange(1040,1344,dtype=np.float32))[None,:,None]

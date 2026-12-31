@@ -1,0 +1,38 @@
+{
+  "01.jpg": {
+    "view": "D-0",
+    "sha256": "6cac1bfb8e2ee06232e13b580d73cf3003b4b2fd869e70a4e681c34faac121d4"
+  },
+  "02.jpg": {
+    "view": "D-90",
+    "sha256": "1afe44cccda313b1bde2891ed0a850a92d185d1dcab31ef44ad3b43719c0c591"
+  },
+  "03.jpg": {
+    "view": "D-120",
+    "sha256": "a250b0f0386a874410a87d5c5175ab16a66fafe444d012c1e48ad663a55adf62"
+  },
+  "04.jpg": {
+    "view": "E-0",
+    "sha256": "2a7305e185dd71494875fd0b851ede5c8aafc79c81fc32da2ecd95ff9cd8b3ff"
+  },
+  "05.jpg": {
+    "view": "E-270",
+    "sha256": "4f571c2315726cf75766dce145777d9aafaaa787a32614cc4d1ec9528ae08a23"
+  },
+  "06.jpg": {
+    "view": "E-300",
+    "sha256": "982e3d5ef7deb06bf709a500bd2d4892ed71c779a747b9e9691990fb1e3d5e05"
+  },
+  "07.jpg": {
+    "view": "F-0",
+    "sha256": "34e1480c42274df128933a25a5b8e599cbb48a159294b2458757a142b456c583"
+  },
+  "08.jpg": {
+    "view": "F-90",
+    "sha256": "1eecbc1b08b86369eafd600a083270f23cfb9c8d7d0f58b4345cedef17b35a7d"
+  },
+  "09.jpg": {
+    "view": "F-120",
+    "sha256": "9990b0752ed80b48af5a9bbdcef82c421981003b4de0706821c83a7958d916bd"
+  }
+}

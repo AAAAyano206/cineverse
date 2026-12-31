@@ -1,0 +1,60 @@
+[
+  {
+    "round": "030",
+    "slot": "candidate",
+    "utc": "2026-12-31T17:00:10.637870+00:00",
+    "inputs": {
+      "research/030/protocol.md": "d9983e044690d62e5d9e11e9e50d675b00a7eb668f023931e3a6ebd30f2e7f2b",
+      "research/011/poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+      "tools/trial012.py": "0a552edbdca091f55690a242970ae1f927b158ec21bf04a6713a1cf471177f3f",
+      "tools/scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+      "tools/cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+      "tools/splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+      "tools/render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+      "research/016/metrics.json": "fa3aa620b7a16414aeda2131831fc69879ce6eb20af49746a48e6a7be7945b58",
+      "research/016/trace.json": "da37c71061995c31e599193222599d34f09f130404b8a36b648a0e400d022f43",
+      "research/017/plan.md": "ce9f33558c2d51bfbb746642b5baa5a16117c751d8e72036cdbdc270eedc7783",
+      "tools/batch017.py": "170ed66d6331db36a19ccbb57651f3afcb968f923e8ea9dafe44191adf66011a",
+      "tools/finish016.py": "bbe3d46d4a504c36f1828bd6677c8fed7cec6464bb72bb9dfc7d1c56b173261b",
+      "tools/motion029.py": "223f948af1a984cf40f9c5ba3de407c8a048a2f39e71b3bd8fe78aace5b03e77",
+      "tools/roll029.py": "45d6c9b96c4fb85948557e662ca5026b56507323ef7e1524aec9ff6e3d78e4a2",
+      "camry.ply": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+    },
+    "status": "complete",
+    "artifacts": {
+      "compression.json": "a5f572885179518f953a6f0aaf36454f7291962b6528a14808bd0e339958650d",
+      "metrics.json": "88a7c535e43f1e1fd4a861c16fb4000fc14b17b337361155d7772a55396a631d"
+    },
+    "wall_s": 0.4484,
+    "process_peak_mib": 82.58
+  },
+  {
+    "round": "030",
+    "slot": "replay",
+    "utc": "2026-12-31T17:00:11.277284+00:00",
+    "inputs": {
+      "research/030/protocol.md": "d9983e044690d62e5d9e11e9e50d675b00a7eb668f023931e3a6ebd30f2e7f2b",
+      "research/011/poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+      "tools/trial012.py": "0a552edbdca091f55690a242970ae1f927b158ec21bf04a6713a1cf471177f3f",
+      "tools/scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+      "tools/cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+      "tools/splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+      "tools/render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+      "research/016/metrics.json": "fa3aa620b7a16414aeda2131831fc69879ce6eb20af49746a48e6a7be7945b58",
+      "research/016/trace.json": "da37c71061995c31e599193222599d34f09f130404b8a36b648a0e400d022f43",
+      "research/017/plan.md": "ce9f33558c2d51bfbb746642b5baa5a16117c751d8e72036cdbdc270eedc7783",
+      "tools/batch017.py": "170ed66d6331db36a19ccbb57651f3afcb968f923e8ea9dafe44191adf66011a",
+      "tools/finish016.py": "bbe3d46d4a504c36f1828bd6677c8fed7cec6464bb72bb9dfc7d1c56b173261b",
+      "tools/motion029.py": "223f948af1a984cf40f9c5ba3de407c8a048a2f39e71b3bd8fe78aace5b03e77",
+      "tools/roll029.py": "45d6c9b96c4fb85948557e662ca5026b56507323ef7e1524aec9ff6e3d78e4a2",
+      "camry.ply": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+    },
+    "status": "complete",
+    "artifacts": {
+      "compression.json": "a5f572885179518f953a6f0aaf36454f7291962b6528a14808bd0e339958650d",
+      "metrics.json": "88a7c535e43f1e1fd4a861c16fb4000fc14b17b337361155d7772a55396a631d"
+    },
+    "wall_s": 0.4447,
+    "process_peak_mib": 82.92
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "baseline": {
+    "events": {
+      "trip": 1.1333333333333333,
+      "side_contact": 1.5677083333333333,
+      "roof_impact": 2.095833333333333,
+      "rebound": 2.236458333333333,
+      "roof_settle": 2.339583333333333,
+      "roof_crown_impact": 2.5854166666666667,
+      "crush_start": null,
+      "crush_last": null,
+      "slide": 2.5854166666666667,
+      "stop": 6.101041666666666,
+      "roll_90": 1.546875,
+      "roll_180": 2.5885416666666665
+    },
+    "hz": 960,
+    "diagnostics": {
+      "peak_roll_deg": 185.09967099311896,
+      "peak_ground_load_n": 3066713.986769953,
+      "peak_trip_load_n": 971526.2770150712,
+      "peak_roof_load_n": 81619.67691655458,
+      "raw_ground_penetration_m": 9.869731812783833e-05,
+      "ground_position_correction_m": 0.0017504570130527175,
+      "ramp_normal_impulse_ns": 4181.124071139811,
+      "raw_ramp_penetration_m": 0.00019419731360628863,
+      "peak_roof_flex_m": 0.09221067912697507,
+      "roof_plastic_work_j": 0.0,
+      "peak_roof_clearance_after_impact_m": 0.036162403938832854
+    },
+    "last": [
+      58.97397687641173,
+      -0.37968240868090525,
+      0.752259262391354,
+      0.0,
+      3.117975928258957,
+      0.0
+    ],
+    "phase": "stopped"
+  },
+  "control_max": 0.0,
+  "nominal": {
+    "events": {
+      "trip": 1.1333333333333333,
+      "side_contact": 1.5677083333333333,
+      "roof_impact": 2.095833333333333,
+      "rebound": 2.236458333333333,
+      "roof_settle": 2.339583333333333,
+      "roof_crown_impact": 2.5854166666666667,
+      "crush_start": 2.60625,
+      "crush_last": 2.892708333333333,
+      "slide": 2.5854166666666667,
+      "stop": 6.010416666666667,
+      "roll_90": 1.546875,
+      "roll_180": 2.5885416666666665
+    },
+    "hz": 960,
+    "diagnostics": {
+      "peak_roll_deg": 187.20712043089196,
+      "peak_ground_load_n": 3066713.986769953,
+      "peak_trip_load_n": 971526.2770150712,
+      "peak_roof_load_n": 45825.541169554184,
+      "raw_ground_penetration_m": 9.869731812783833e-05,
+      "ground_position_correction_m": 0.0017504570130527175,
+      "ramp_normal_impulse_ns": 4181.124071139811,
+      "raw_ramp_penetration_m": 0.00019419731360628863,
+      "peak_roof_flex_m": 0.03977189539995361,
+      "roof_plastic_work_j": 4197.002151557514,
+      "peak_roof_clearance_after_impact_m": 0.015554105234238391
+    },
+    "last": [
+      58.99969088303704,
+      -0.3159122504780494,
+      0.6337588483585921,
+      0.0,
+      3.17174586156385,
+      0.11991434718735751
+    ],
+    "phase": "stopped"
+  },
+  "onset": 2.625,
+  "delay": 0.5291666666666668,
+  "permanent": 0.11991434718735751,
+  "peak_flex": 0.039770821089278374,
+  "last_flex": 0.019038583443928232,
+  "gate": false,
+  "finding": "顶肩初触 2.096 s，永久量首见 2.625 s，时差 0.529 s。残余 119.9 mm，瞬态峰值 39.8 mm。"
+}

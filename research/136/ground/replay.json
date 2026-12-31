@@ -1,0 +1,22 @@
+{
+  "group": "ground",
+  "inputs": {
+    "Cineverse-Rainline-010.mp4": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+    "research/136/ground/protocol.md": "da2e2276cd0ba08dd277660e5718eccce1f369e6d2ca57f7a40cf809ef125069",
+    "research/136/plan.md": "4d263d9b3171c9aed9c3740a2a0b0b8fe545afb3ba1846d78a6d37564b0f6943",
+    "tools/body009.py": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+    "tools/ground097.py": "8f9b6c9d1b9932176841f6ea16e63d95c482578cf319224c6a253b18187f92f9",
+    "tools/impact007.py": "71a368cf77d307312e511aa098c17ed7b1128616afca9b9bccfc768f3d4ca15e",
+    "tools/lab136.py": "1ada35ac36c4afb03683b1f8c015a29e6586ba9da48bed864e4255da7279ab9b",
+    "tools/matte008.py": "62d829c72a2a44de69ce28acedeb65b2733045701963c942dd68d21c40ac3e01",
+    "tools/shell007.py": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+    "tools/slide009.py": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820"
+  },
+  "mode": "replay",
+  "parent_MiB": 209.22,
+  "requests": 0,
+  "result": "832b7d9d21ab9a7da6d9f5d94a12ebb8281b54014cf6afd4b591afaa964927ef",
+  "start": "2026-12-31T17:47:31+00:00",
+  "stop": "2026-12-31T17:47:33+00:00",
+  "wall_s": 1.7854
+}

@@ -1,0 +1,141 @@
+{
+  "allowed": false,
+  "mist": true,
+  "tests": {
+    "100": {
+      "observed": [
+        7.703011,
+        11.101671
+      ],
+      "supported": true
+    },
+    "101": {
+      "observed": [
+        0.679816,
+        0.677017
+      ],
+      "supported": true
+    },
+    "102": {
+      "observed": [
+        1.624892,
+        0.28487
+      ],
+      "supported": false
+    },
+    "103": {
+      "observed": [
+        0.527596
+      ],
+      "supported": false
+    },
+    "104": {
+      "observed": [
+        0.527596,
+        0.359883
+      ],
+      "supported": true
+    },
+    "105": {
+      "observed": [
+        0.465769,
+        0.359883
+      ],
+      "supported": false
+    },
+    "106": {
+      "observed": [
+        1.165765
+      ],
+      "supported": true
+    },
+    "107": {
+      "observed": [
+        0.0
+      ],
+      "supported": true
+    },
+    "108": {
+      "observed": [
+        20878.0,
+        0.0,
+        18.0
+      ],
+      "supported": true
+    },
+    "109": {
+      "observed": [
+        28.0,
+        0.0
+      ],
+      "supported": true
+    },
+    "110": {
+      "observed": [
+        28.0
+      ],
+      "supported": true
+    },
+    "111": {
+      "observed": [
+        1.008231,
+        1.006739
+      ],
+      "supported": true
+    },
+    "112": {
+      "observed": [
+        0.303925,
+        1.902512
+      ],
+      "supported": true
+    },
+    "113": {
+      "observed": [
+        0.0,
+        29.0,
+        0.0
+      ],
+      "supported": true
+    },
+    "114": {
+      "observed": [
+        13.762712
+      ],
+      "supported": true
+    },
+    "115": {
+      "observed": [
+        2.0
+      ],
+      "supported": false
+    },
+    "116": {
+      "observed": [
+        0.0
+      ],
+      "supported": true
+    },
+    "97": {
+      "observed": [
+        7.703011,
+        7.112168
+      ],
+      "supported": false
+    },
+    "98": {
+      "observed": [
+        7.928786,
+        8.217033
+      ],
+      "supported": true
+    },
+    "99": {
+      "observed": [
+        23.941982,
+        7.703011
+      ],
+      "supported": false
+    }
+  }
+}

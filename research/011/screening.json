@@ -1,0 +1,1608 @@
+{
+  "columns": {
+    "M7": "full",
+    "J2": "limited"
+  },
+  "attempts": [
+    {
+      "slot": "candidate",
+      "reserved_utc": "2026-12-31T06:44:34.943447+00:00",
+      "inputs": {
+        "scripts": {
+          "asset011.py": "08a0889a42764e9fa73724f384b0536821d66bbe1fa2056ffbe25219391ef1aa",
+          "scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+          "cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+          "splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+          "render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+          "pose011.py": "0b34cf07618a3219f77de86ae2916aaa9ae26b5575dcc94eda1f3dd120a505d0",
+          "audit.py": "fc53e2c7f974bade8c2526002f412acc2670cb9d689ade85861f4623f0730977"
+        },
+        "poses": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+        "protocol": "6ede62a7a29efd02092595fd1424cd332167057abbe47fd02f1f914c9565e93c",
+        "supplement": "c16810d99db032789d0717f5a47a057c9358c150cbb8ab80dd2cb62074507515",
+        "source_scan": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+      },
+      "status": "complete",
+      "wall_s": 33.6449,
+      "process_cpu_s": 30.3412,
+      "peak_mib": 262.36,
+      "result_hash": "9c54c62f7481ab4dffc61f0a9b07720635afa7055abfa330b220fdb94df3bc10"
+    },
+    {
+      "slot": "replay",
+      "reserved_utc": "2026-12-31T06:45:14.459495+00:00",
+      "inputs": {
+        "scripts": {
+          "asset011.py": "08a0889a42764e9fa73724f384b0536821d66bbe1fa2056ffbe25219391ef1aa",
+          "scan011.py": "c197cecbf0cbb34e244a39bf8de3ac7ec2403897bf7c2826848c4008c3723681",
+          "cloud011.py": "619a8c7fdd2fcaaade550814d5d93354c30851d44b1081d6b91556d468656bcb",
+          "splat011.cpp": "19cb9aef1e6da8aa26ed93808c90d8a2b9556e1a5764b899df247c647551b8ca",
+          "render011.py": "773081714fba0560df66dff7cc78609df6f37c15654843cb4659843ccc5048af",
+          "pose011.py": "0b34cf07618a3219f77de86ae2916aaa9ae26b5575dcc94eda1f3dd120a505d0",
+          "audit.py": "fc53e2c7f974bade8c2526002f412acc2670cb9d689ade85861f4623f0730977"
+        },
+        "poses": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+        "protocol": "6ede62a7a29efd02092595fd1424cd332167057abbe47fd02f1f914c9565e93c",
+        "supplement": "c16810d99db032789d0717f5a47a057c9358c150cbb8ab80dd2cb62074507515",
+        "source_scan": "be79985176cc736a14228db9c367c30bffd133dde17b3ae50be4ef240c4a5b84"
+      },
+      "status": "complete",
+      "wall_s": 34.0088,
+      "process_cpu_s": 30.7241,
+      "peak_mib": 260.09,
+      "result_hash": "9c54c62f7481ab4dffc61f0a9b07720635afa7055abfa330b220fdb94df3bc10"
+    }
+  ],
+  "documents": {
+    "protocol.md": "6ede62a7a29efd02092595fd1424cd332167057abbe47fd02f1f914c9565e93c",
+    "scan.md": "c16810d99db032789d0717f5a47a057c9358c150cbb8ab80dd2cb62074507515",
+    "color-probe.md": "981c2c0a5c942864f73b8cf33d9e611a6334e4e8a66fa7bdb3d8ebc26cb1d170",
+    "poses.json": "5a836b1d87d020a0b59591929f2ea62e2b8a48b0942cd8a61d1b5c3b15961efe",
+    "blind.json": "3f531e6d1e2810ad86c0a27eeb0203180f0e513d812343b54cdafdbbcd812271",
+    "sealed.md": "1949c59cd4c3dff8658fe5803144600a973833674a93e6ac8eabed4256e1c983",
+    "color.json": "0b4338f12872aaa4c2acbb16148e196ab9fd41c6d65f3b254856bfc84eff921f"
+  },
+  "prints": {
+    "full-0.png": "ab38e8fd204c01d6b7283c5e862e8b9ad28337e1b972cc32ed514c2eb91d4207",
+    "full-120.png": "243660203e333a031005af0e4c2ae092caab3b9d04023259ff4c5cbb3fe12da8",
+    "full-150.png": "8e3846e96e561c594c0b382797b6261337f0efac84e8dc99488c3362233bbd4b",
+    "full-180.png": "fe088ad8734fad45ceba2bd0edcadfd78569966e85345da1b6e44cf73ff0f428",
+    "full-270.png": "8a0a9ac0a2c2b50ea57eadfa688afbd329910e91b9c14ace5d4384cdf3e69a6e",
+    "full-45.png": "7e3d745fe4ad2c0db513404da761c16852cd0b9e78beaafb3bd7d91c851c4e4f",
+    "full-90.png": "d517e4737269e08a63b4590fe6c03bd1f729b8895dfa714fc4b11cd64c0cd13d",
+    "limited-0.png": "e5743bfdd1b95b403a7a2ed5c89252c5ac0791f564e760e600f0c26cad8e5c8a",
+    "limited-120.png": "43229e4fbc6822b2115806c585dac75c7166fb1ccdf858c2b31e900f4268a84f",
+    "limited-150.png": "fbeb0779be260e4813154cde10f584799541ab1e6de03a81e5114aacee86f342",
+    "limited-180.png": "3e4102102b97398ca607aefc5b4d257a9aa19fc6a70b6a88eca97894d2d7c756",
+    "limited-270.png": "7e5e8a230ea549880bc2820feaa8f5bf1ef36405556fa89f56eee959bd763078",
+    "limited-45.png": "b598704eebc5008fad21c7d1bd30f5586a6e8e58240371f466c26f71af1524ed",
+    "limited-90.png": "3b0a2567461e26bdad52731b03998e6b0bbb3463b3ee507c6d4e38825b042ed9",
+    "scan-0.png": "20b8210b9828aac9996aa93cf1c285ce0705ad4d504af1f6486cc472635074f0",
+    "scan-120.png": "c3b552f176f14aa08fae152a03cda79478e95b03b4939080f33be8b62da403f6",
+    "scan-150.png": "8a158f4724e8d3af80c858451b91bf740545bdf42fb214338d6c0957b6bb2d84",
+    "scan-180.png": "234abe6a804d30ea83d2611dc2186a910c0561d1cfa4f26636bb130efbffa5cf",
+    "scan-270.png": "1229fcbf97ce27062ac038ce00e9156c7304d4c52d8b1923b0e58e49f0f5c843",
+    "scan-45.png": "f5edee2d7ce3afd98c49722ad32fc95584b1a094c5add075d5aa001108c3861b",
+    "scan-90.png": "94e6227f431b505d9d7a3a6d01feac1c130db144e3fa67fbb195b18b158dbc57"
+  },
+  "independent_stills": "J2 lacks continuous floor and connected piping",
+  "joint_acceptance": false,
+  "result": {
+    "cloud_sha256": "b53663c49e3198a8d4800550fae6ef28f1b314ae954f8f10dd6174e554dc1e58",
+    "visibility_sha256": "cd327097aa58150006e4118e23d7681ac9fa3b5b451e99e4691b6fc023ba3bc5",
+    "samples": 240257,
+    "kept": 172597,
+    "parts_total_kept": {
+      "1": [
+        55978,
+        11612
+      ],
+      "2": [
+        81972,
+        64732
+      ],
+      "3": [
+        12660,
+        12658
+      ],
+      "4": [
+        59742,
+        59479
+      ],
+      "5": [
+        26601,
+        20812
+      ],
+      "6": [
+        3304,
+        3304
+      ]
+    },
+    "bounds_m": [
+      [
+        -2.336989641189575,
+        -1.0483582019805908,
+        -0.730942964553833
+      ],
+      [
+        2.3539927005767822,
+        1.0483582019805908,
+        0.7599915266036987
+      ]
+    ],
+    "binding": {
+      "native": {
+        "inverse_xyz_m": 1.021405182655144e-14,
+        "inverse_cov_m2": 2.3852447794681098e-18,
+        "inverse_normal": 1.9984014443252818e-15
+      },
+      "sweep": {
+        "max_reference_m": 1.0429598422709816e-15,
+        "max_reference_deg": 2.091309789151873e-06,
+        "inverse_xyz_m": 1.7763568394002505e-15,
+        "inverse_cov_m2": 1.0842021724855044e-18,
+        "inverse_normal": 9.992007221626409e-16
+      },
+      "unrotated_covariance_error_m2": 0.0005930023133942086,
+      "unrotated_position_error_m": 1.6153364738101355,
+      "samples_per_pose": 2048
+    },
+    "closure_mae_8bit": [
+      0.0,
+      0.0
+    ],
+    "sweep": {
+      "sha256": "f344c8eca5bde8afad0e635cc534421b2efe6a46b25b0866dc0cdcc9978e155a",
+      "archive_sha256_matches": null,
+      "status": "decoded",
+      "size": [
+        1728,
+        704
+      ],
+      "frames": 120,
+      "frame_index_range": [
+        0,
+        119
+      ],
+      "video_rate": "24",
+      "time_base": "1/12288",
+      "first_pts_seconds": "0",
+      "last_pts_seconds": "119/24",
+      "duration_seconds": "5",
+      "container_duration_seconds": "5",
+      "last_frame_duration_seconds": "1/24",
+      "nominal_frame_step_seconds": "1/24",
+      "pts_zero_based_uniform": true,
+      "pts_strictly_increasing": true,
+      "video_only": true,
+      "media_contract": true,
+      "packet_count": 120,
+      "pixel_hash_count": 120,
+      "unique_decoded_frames": 120,
+      "ordered_decoded_sha256": "07e2b794feaae4b560e1c72f515e0c9e6215386a60b2c94d7d62dbf2dacc8fe8",
+      "ordered_video_packets_sha256": "3f79911033b838980a862bfa743d65b4a5f57e4e6e36361938f7a383ca521186",
+      "raw_sha256": "e1ccb4e6222ec3a1cd33017ef10a7b0f111272d98b3b96bc56f3a83f4c77bf2c"
+    },
+    "measurements": [
+      {
+        "deg": 0,
+        "opaque": 126580,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 126580,
+        "bottom": 780,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 3,
+        "opaque": 122170,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 122170,
+        "bottom": 701,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 6,
+        "opaque": 118058,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 118058,
+        "bottom": 678,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 9,
+        "opaque": 115026,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 3,
+        "common": 115023,
+        "bottom": 938,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 12,
+        "opaque": 113401,
+        "holes": 4,
+        "hole_pct": 0.0035273057556811666,
+        "wrong_part": 29,
+        "common": 113367,
+        "bottom": 2264,
+        "bottom_missing_or_other": 8,
+        "clipped_edge": false
+      },
+      {
+        "deg": 15,
+        "opaque": 112945,
+        "holes": 4,
+        "hole_pct": 0.003541546770552039,
+        "wrong_part": 66,
+        "common": 112833,
+        "bottom": 4641,
+        "bottom_missing_or_other": 47,
+        "clipped_edge": false
+      },
+      {
+        "deg": 18,
+        "opaque": 113606,
+        "holes": 31,
+        "hole_pct": 0.027287291164199076,
+        "wrong_part": 248,
+        "common": 113323,
+        "bottom": 7661,
+        "bottom_missing_or_other": 143,
+        "clipped_edge": false
+      },
+      {
+        "deg": 21,
+        "opaque": 115242,
+        "holes": 2,
+        "hole_pct": 0.0017354783846167197,
+        "wrong_part": 1014,
+        "common": 115189,
+        "bottom": 11408,
+        "bottom_missing_or_other": 799,
+        "clipped_edge": false
+      },
+      {
+        "deg": 24,
+        "opaque": 117725,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 3200,
+        "common": 117708,
+        "bottom": 15853,
+        "bottom_missing_or_other": 2889,
+        "clipped_edge": false
+      },
+      {
+        "deg": 27,
+        "opaque": 121085,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 5533,
+        "common": 121077,
+        "bottom": 21143,
+        "bottom_missing_or_other": 5136,
+        "clipped_edge": false
+      },
+      {
+        "deg": 30,
+        "opaque": 125135,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 8373,
+        "common": 125134,
+        "bottom": 26937,
+        "bottom_missing_or_other": 7894,
+        "clipped_edge": false
+      },
+      {
+        "deg": 33,
+        "opaque": 129593,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 11348,
+        "common": 129593,
+        "bottom": 33057,
+        "bottom_missing_or_other": 10795,
+        "clipped_edge": false
+      },
+      {
+        "deg": 36,
+        "opaque": 134151,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 14663,
+        "common": 134151,
+        "bottom": 39452,
+        "bottom_missing_or_other": 14047,
+        "clipped_edge": false
+      },
+      {
+        "deg": 39,
+        "opaque": 138654,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 18556,
+        "common": 138650,
+        "bottom": 45970,
+        "bottom_missing_or_other": 17893,
+        "clipped_edge": false
+      },
+      {
+        "deg": 42,
+        "opaque": 142929,
+        "holes": 2,
+        "hole_pct": 0.0013992961540345208,
+        "wrong_part": 22483,
+        "common": 142919,
+        "bottom": 52481,
+        "bottom_missing_or_other": 21801,
+        "clipped_edge": false
+      },
+      {
+        "deg": 45,
+        "opaque": 146984,
+        "holes": 1,
+        "hole_pct": 0.0006803461601262722,
+        "wrong_part": 26525,
+        "common": 146977,
+        "bottom": 59044,
+        "bottom_missing_or_other": 25848,
+        "clipped_edge": false
+      },
+      {
+        "deg": 48,
+        "opaque": 150740,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 30751,
+        "common": 150740,
+        "bottom": 65464,
+        "bottom_missing_or_other": 30050,
+        "clipped_edge": false
+      },
+      {
+        "deg": 51,
+        "opaque": 154305,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 34791,
+        "common": 154305,
+        "bottom": 71853,
+        "bottom_missing_or_other": 34110,
+        "clipped_edge": false
+      },
+      {
+        "deg": 54,
+        "opaque": 157587,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 38997,
+        "common": 157585,
+        "bottom": 78133,
+        "bottom_missing_or_other": 38347,
+        "clipped_edge": false
+      },
+      {
+        "deg": 57,
+        "opaque": 160492,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 43133,
+        "common": 160490,
+        "bottom": 84208,
+        "bottom_missing_or_other": 42514,
+        "clipped_edge": false
+      },
+      {
+        "deg": 60,
+        "opaque": 163102,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 47276,
+        "common": 163101,
+        "bottom": 90106,
+        "bottom_missing_or_other": 46697,
+        "clipped_edge": false
+      },
+      {
+        "deg": 63,
+        "opaque": 165351,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 51098,
+        "common": 165350,
+        "bottom": 95716,
+        "bottom_missing_or_other": 50561,
+        "clipped_edge": false
+      },
+      {
+        "deg": 66,
+        "opaque": 167277,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 54802,
+        "common": 167275,
+        "bottom": 101103,
+        "bottom_missing_or_other": 54289,
+        "clipped_edge": false
+      },
+      {
+        "deg": 69,
+        "opaque": 168890,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 58326,
+        "common": 168890,
+        "bottom": 106186,
+        "bottom_missing_or_other": 57837,
+        "clipped_edge": false
+      },
+      {
+        "deg": 72,
+        "opaque": 170220,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 61752,
+        "common": 170220,
+        "bottom": 110959,
+        "bottom_missing_or_other": 61260,
+        "clipped_edge": false
+      },
+      {
+        "deg": 75,
+        "opaque": 171440,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 64821,
+        "common": 171440,
+        "bottom": 115417,
+        "bottom_missing_or_other": 64339,
+        "clipped_edge": false
+      },
+      {
+        "deg": 78,
+        "opaque": 172660,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 67613,
+        "common": 172660,
+        "bottom": 119568,
+        "bottom_missing_or_other": 67142,
+        "clipped_edge": false
+      },
+      {
+        "deg": 81,
+        "opaque": 173495,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 70170,
+        "common": 173495,
+        "bottom": 123306,
+        "bottom_missing_or_other": 69701,
+        "clipped_edge": false
+      },
+      {
+        "deg": 84,
+        "opaque": 173977,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 72448,
+        "common": 173977,
+        "bottom": 126661,
+        "bottom_missing_or_other": 72004,
+        "clipped_edge": false
+      },
+      {
+        "deg": 87,
+        "opaque": 174099,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 74423,
+        "common": 174099,
+        "bottom": 129670,
+        "bottom_missing_or_other": 74027,
+        "clipped_edge": false
+      },
+      {
+        "deg": 90,
+        "opaque": 173863,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 76086,
+        "common": 173863,
+        "bottom": 132305,
+        "bottom_missing_or_other": 75695,
+        "clipped_edge": false
+      },
+      {
+        "deg": 93,
+        "opaque": 173365,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 77513,
+        "common": 173365,
+        "bottom": 134240,
+        "bottom_missing_or_other": 77062,
+        "clipped_edge": false
+      },
+      {
+        "deg": 96,
+        "opaque": 172509,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 78672,
+        "common": 172508,
+        "bottom": 135775,
+        "bottom_missing_or_other": 78177,
+        "clipped_edge": false
+      },
+      {
+        "deg": 99,
+        "opaque": 171493,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 79633,
+        "common": 171493,
+        "bottom": 136710,
+        "bottom_missing_or_other": 79013,
+        "clipped_edge": false
+      },
+      {
+        "deg": 102,
+        "opaque": 170747,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 80126,
+        "common": 170746,
+        "bottom": 137249,
+        "bottom_missing_or_other": 79431,
+        "clipped_edge": false
+      },
+      {
+        "deg": 105,
+        "opaque": 170633,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 80270,
+        "common": 170633,
+        "bottom": 137351,
+        "bottom_missing_or_other": 79549,
+        "clipped_edge": false
+      },
+      {
+        "deg": 108,
+        "opaque": 171026,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 79901,
+        "common": 171025,
+        "bottom": 137077,
+        "bottom_missing_or_other": 79262,
+        "clipped_edge": false
+      },
+      {
+        "deg": 111,
+        "opaque": 172051,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 79185,
+        "common": 172051,
+        "bottom": 136304,
+        "bottom_missing_or_other": 78624,
+        "clipped_edge": false
+      },
+      {
+        "deg": 114,
+        "opaque": 172987,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 78133,
+        "common": 172987,
+        "bottom": 134962,
+        "bottom_missing_or_other": 77689,
+        "clipped_edge": false
+      },
+      {
+        "deg": 117,
+        "opaque": 173660,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 76869,
+        "common": 173660,
+        "bottom": 133379,
+        "bottom_missing_or_other": 76446,
+        "clipped_edge": false
+      },
+      {
+        "deg": 120,
+        "opaque": 174060,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 75318,
+        "common": 174060,
+        "bottom": 130976,
+        "bottom_missing_or_other": 74937,
+        "clipped_edge": false
+      },
+      {
+        "deg": 123,
+        "opaque": 174092,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 73370,
+        "common": 174092,
+        "bottom": 128168,
+        "bottom_missing_or_other": 72951,
+        "clipped_edge": false
+      },
+      {
+        "deg": 126,
+        "opaque": 173780,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 71311,
+        "common": 173780,
+        "bottom": 125003,
+        "bottom_missing_or_other": 70879,
+        "clipped_edge": false
+      },
+      {
+        "deg": 129,
+        "opaque": 173111,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 68958,
+        "common": 173111,
+        "bottom": 121396,
+        "bottom_missing_or_other": 68486,
+        "clipped_edge": false
+      },
+      {
+        "deg": 132,
+        "opaque": 172063,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 66290,
+        "common": 172062,
+        "bottom": 117441,
+        "bottom_missing_or_other": 65800,
+        "clipped_edge": false
+      },
+      {
+        "deg": 135,
+        "opaque": 170780,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 63282,
+        "common": 170780,
+        "bottom": 113142,
+        "bottom_missing_or_other": 62783,
+        "clipped_edge": false
+      },
+      {
+        "deg": 138,
+        "opaque": 169554,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 60037,
+        "common": 169554,
+        "bottom": 108559,
+        "bottom_missing_or_other": 59550,
+        "clipped_edge": false
+      },
+      {
+        "deg": 141,
+        "opaque": 168082,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 56559,
+        "common": 168080,
+        "bottom": 103604,
+        "bottom_missing_or_other": 56066,
+        "clipped_edge": false
+      },
+      {
+        "deg": 144,
+        "opaque": 166307,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 52957,
+        "common": 166304,
+        "bottom": 98337,
+        "bottom_missing_or_other": 52433,
+        "clipped_edge": false
+      },
+      {
+        "deg": 147,
+        "opaque": 164234,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 49130,
+        "common": 164232,
+        "bottom": 92821,
+        "bottom_missing_or_other": 48577,
+        "clipped_edge": false
+      },
+      {
+        "deg": 150,
+        "opaque": 161808,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 45129,
+        "common": 161807,
+        "bottom": 87070,
+        "bottom_missing_or_other": 44542,
+        "clipped_edge": false
+      },
+      {
+        "deg": 153,
+        "opaque": 159031,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 41024,
+        "common": 159030,
+        "bottom": 81083,
+        "bottom_missing_or_other": 40389,
+        "clipped_edge": false
+      },
+      {
+        "deg": 156,
+        "opaque": 155907,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 36885,
+        "common": 155907,
+        "bottom": 74877,
+        "bottom_missing_or_other": 36207,
+        "clipped_edge": false
+      },
+      {
+        "deg": 159,
+        "opaque": 152476,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 32706,
+        "common": 152476,
+        "bottom": 68520,
+        "bottom_missing_or_other": 32017,
+        "clipped_edge": false
+      },
+      {
+        "deg": 162,
+        "opaque": 148809,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 28577,
+        "common": 148802,
+        "bottom": 62188,
+        "bottom_missing_or_other": 27879,
+        "clipped_edge": false
+      },
+      {
+        "deg": 165,
+        "opaque": 144908,
+        "holes": 2,
+        "hole_pct": 0.001380186049079416,
+        "wrong_part": 24420,
+        "common": 144900,
+        "bottom": 55663,
+        "bottom_missing_or_other": 23733,
+        "clipped_edge": false
+      },
+      {
+        "deg": 168,
+        "opaque": 140765,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 20390,
+        "common": 140760,
+        "bottom": 49140,
+        "bottom_missing_or_other": 19711,
+        "clipped_edge": false
+      },
+      {
+        "deg": 171,
+        "opaque": 136355,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 16429,
+        "common": 136355,
+        "bottom": 42573,
+        "bottom_missing_or_other": 15807,
+        "clipped_edge": false
+      },
+      {
+        "deg": 174,
+        "opaque": 131777,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 12894,
+        "common": 131777,
+        "bottom": 36127,
+        "bottom_missing_or_other": 12303,
+        "clipped_edge": false
+      },
+      {
+        "deg": 177,
+        "opaque": 127263,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 9752,
+        "common": 127263,
+        "bottom": 29858,
+        "bottom_missing_or_other": 9230,
+        "clipped_edge": false
+      },
+      {
+        "deg": 180,
+        "opaque": 122955,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 6840,
+        "common": 122948,
+        "bottom": 23859,
+        "bottom_missing_or_other": 6407,
+        "clipped_edge": false
+      },
+      {
+        "deg": 183,
+        "opaque": 119257,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 4289,
+        "common": 119247,
+        "bottom": 18336,
+        "bottom_missing_or_other": 3951,
+        "clipped_edge": false
+      },
+      {
+        "deg": 186,
+        "opaque": 116313,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 2042,
+        "common": 116281,
+        "bottom": 13420,
+        "bottom_missing_or_other": 1766,
+        "clipped_edge": false
+      },
+      {
+        "deg": 189,
+        "opaque": 114285,
+        "holes": 14,
+        "hole_pct": 0.012250076562978518,
+        "wrong_part": 382,
+        "common": 114182,
+        "bottom": 9415,
+        "bottom_missing_or_other": 235,
+        "clipped_edge": false
+      },
+      {
+        "deg": 192,
+        "opaque": 113098,
+        "holes": 110,
+        "hole_pct": 0.09726078268404392,
+        "wrong_part": 153,
+        "common": 112718,
+        "bottom": 5962,
+        "bottom_missing_or_other": 171,
+        "clipped_edge": false
+      },
+      {
+        "deg": 195,
+        "opaque": 113071,
+        "holes": 7,
+        "hole_pct": 0.006190800470500836,
+        "wrong_part": 42,
+        "common": 113026,
+        "bottom": 3269,
+        "bottom_missing_or_other": 12,
+        "clipped_edge": false
+      },
+      {
+        "deg": 198,
+        "opaque": 114083,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 5,
+        "common": 114079,
+        "bottom": 1448,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 201,
+        "opaque": 116398,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 116398,
+        "bottom": 710,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 204,
+        "opaque": 120127,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 120127,
+        "bottom": 675,
+        "bottom_missing_or_other": 1,
+        "clipped_edge": false
+      },
+      {
+        "deg": 207,
+        "opaque": 124442,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 3,
+        "common": 124442,
+        "bottom": 750,
+        "bottom_missing_or_other": 1,
+        "clipped_edge": false
+      },
+      {
+        "deg": 210,
+        "opaque": 128931,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 3,
+        "common": 128931,
+        "bottom": 770,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 213,
+        "opaque": 133464,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 3,
+        "common": 133463,
+        "bottom": 799,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 216,
+        "opaque": 137916,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 3,
+        "common": 137915,
+        "bottom": 800,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 219,
+        "opaque": 142246,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 142244,
+        "bottom": 797,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 222,
+        "opaque": 146334,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 2,
+        "common": 146333,
+        "bottom": 803,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 225,
+        "opaque": 150178,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 150175,
+        "bottom": 788,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 228,
+        "opaque": 153724,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 153724,
+        "bottom": 793,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 231,
+        "opaque": 156931,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 156929,
+        "bottom": 778,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 234,
+        "opaque": 159747,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 159743,
+        "bottom": 764,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 237,
+        "opaque": 162254,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 162252,
+        "bottom": 743,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 240,
+        "opaque": 164336,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 164336,
+        "bottom": 710,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 243,
+        "opaque": 166079,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 166077,
+        "bottom": 654,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 246,
+        "opaque": 167468,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 167466,
+        "bottom": 538,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 249,
+        "opaque": 168500,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 168499,
+        "bottom": 409,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 252,
+        "opaque": 169241,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169241,
+        "bottom": 302,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 255,
+        "opaque": 169759,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169759,
+        "bottom": 244,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 258,
+        "opaque": 169993,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169993,
+        "bottom": 219,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 261,
+        "opaque": 170007,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170007,
+        "bottom": 192,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 264,
+        "opaque": 170033,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170033,
+        "bottom": 203,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 267,
+        "opaque": 170162,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 170162,
+        "bottom": 195,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 270,
+        "opaque": 170189,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170189,
+        "bottom": 194,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 273,
+        "opaque": 170020,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170020,
+        "bottom": 193,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 276,
+        "opaque": 169689,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169689,
+        "bottom": 191,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 279,
+        "opaque": 169612,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 2,
+        "common": 169611,
+        "bottom": 191,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 282,
+        "opaque": 169720,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 169720,
+        "bottom": 196,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 285,
+        "opaque": 169731,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169730,
+        "bottom": 191,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 288,
+        "opaque": 169653,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 169652,
+        "bottom": 190,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 291,
+        "opaque": 169562,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169562,
+        "bottom": 187,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 294,
+        "opaque": 169855,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169855,
+        "bottom": 194,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 297,
+        "opaque": 170138,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170138,
+        "bottom": 195,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 300,
+        "opaque": 170185,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170185,
+        "bottom": 194,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 303,
+        "opaque": 170088,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170088,
+        "bottom": 201,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 306,
+        "opaque": 170014,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 170014,
+        "bottom": 204,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 309,
+        "opaque": 170037,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 170037,
+        "bottom": 205,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 312,
+        "opaque": 169904,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169904,
+        "bottom": 229,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 315,
+        "opaque": 169534,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 169534,
+        "bottom": 294,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 318,
+        "opaque": 168878,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 168878,
+        "bottom": 340,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 321,
+        "opaque": 167977,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 2,
+        "common": 167977,
+        "bottom": 463,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 324,
+        "opaque": 166786,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 166786,
+        "bottom": 600,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 327,
+        "opaque": 165228,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 165227,
+        "bottom": 694,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 330,
+        "opaque": 163284,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 163284,
+        "bottom": 727,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 333,
+        "opaque": 160971,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 160970,
+        "bottom": 743,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 336,
+        "opaque": 158331,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 158329,
+        "bottom": 776,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 339,
+        "opaque": 155322,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 155321,
+        "bottom": 776,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 342,
+        "opaque": 151936,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 151936,
+        "bottom": 799,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 345,
+        "opaque": 148210,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 0,
+        "common": 148207,
+        "bottom": 781,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 348,
+        "opaque": 144237,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 144237,
+        "bottom": 798,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 351,
+        "opaque": 140016,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 2,
+        "common": 140016,
+        "bottom": 790,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 354,
+        "opaque": 135616,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 135612,
+        "bottom": 794,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      },
+      {
+        "deg": 357,
+        "opaque": 131128,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 3,
+        "common": 131128,
+        "bottom": 788,
+        "bottom_missing_or_other": 2,
+        "clipped_edge": false
+      },
+      {
+        "deg": 360,
+        "opaque": 126580,
+        "holes": 0,
+        "hole_pct": 0.0,
+        "wrong_part": 1,
+        "common": 126580,
+        "bottom": 780,
+        "bottom_missing_or_other": 0,
+        "clipped_edge": false
+      }
+    ],
+    "scan_binding": {
+      "native": {
+        "inverse_xyz_m": 1.021405182655144e-14,
+        "inverse_cov_m2": 8.881784197001252e-16,
+        "inverse_normal": 1.9984014443252818e-15
+      },
+      "sweep": {
+        "max_reference_m": 9.751059499069721e-16,
+        "max_reference_deg": 2.091309789151873e-06,
+        "inverse_xyz_m": 1.7763568394002505e-15,
+        "inverse_cov_m2": 2.220446049250313e-16,
+        "inverse_normal": 9.992007221626409e-16
+      },
+      "unrotated_covariance_error_m2": 0.1529226583013331,
+      "unrotated_position_error_m": 1.5998056246020773,
+      "samples_per_pose": 2048
+    },
+    "scan_points": 62029,
+    "scan_xyz_cov_sha256": "815a404a10470ccd263b8f9a9a878b397498cd5a11e1bdadf621667774c20baa",
+    "native": {
+      "sha256": "01074d2600dbd8114b764a005f0916f5352c9dcb0f2053aef2cdd712591a8898",
+      "archive_sha256_matches": null,
+      "status": "decoded",
+      "size": [
+        1280,
+        704
+      ],
+      "frames": 41,
+      "frame_index_range": [
+        0,
+        40
+      ],
+      "video_rate": "10",
+      "time_base": "1/10240",
+      "first_pts_seconds": "0",
+      "last_pts_seconds": "4",
+      "duration_seconds": "41/10",
+      "container_duration_seconds": "41/10",
+      "last_frame_duration_seconds": "1/10",
+      "nominal_frame_step_seconds": "1/10",
+      "pts_zero_based_uniform": true,
+      "pts_strictly_increasing": true,
+      "video_only": true,
+      "media_contract": true,
+      "packet_count": 41,
+      "pixel_hash_count": 41,
+      "unique_decoded_frames": 41,
+      "ordered_decoded_sha256": "261a8b5a5ff30cb06ab3ad0877e91a2d893d68e12754dfefa42ff323d5cd4cb2",
+      "ordered_video_packets_sha256": "27aa8957c9c8b4ca7f783321299d7c216e69781d037daed03b6638e4cb9d9960",
+      "raw_sha256": "e4a390bba9160046780e6cf496949fb2571ad895a27eee5fbd4837b8bcfbfe9e"
+    },
+    "scan_closure_mae_8bit": 0.0,
+    "scan": {
+      "sha256": "ccc135e0f58eabc21a255b6b99f0f9f1ede38aedf2f24548102298c506660348",
+      "archive_sha256_matches": null,
+      "status": "decoded",
+      "size": [
+        864,
+        704
+      ],
+      "frames": 120,
+      "frame_index_range": [
+        0,
+        119
+      ],
+      "video_rate": "24",
+      "time_base": "1/12288",
+      "first_pts_seconds": "0",
+      "last_pts_seconds": "119/24",
+      "duration_seconds": "5",
+      "container_duration_seconds": "5",
+      "last_frame_duration_seconds": "1/24",
+      "nominal_frame_step_seconds": "1/24",
+      "pts_zero_based_uniform": true,
+      "pts_strictly_increasing": true,
+      "video_only": true,
+      "media_contract": true,
+      "packet_count": 120,
+      "pixel_hash_count": 120,
+      "unique_decoded_frames": 120,
+      "ordered_decoded_sha256": "cb1b45242021b9890bfa156940f7a9a1c0c758bc8413b1458fa9b2fb2dd41bbc",
+      "ordered_video_packets_sha256": "eaa6e06afa0902ac9baa0f7c7d35b832f3e211eec18138443ec1ebceeb8259bd",
+      "raw_sha256": "6ccd7e85ff1f5e2a84fc9772b4ef121c8fd5c64ea4920fae651843c3d82f7c01"
+    }
+  },
+  "tools": {
+    "blind011.py": "aacb69e8011f0ce220b9285246b9594b9bf5018cffd51e944871e2641d7d6a36",
+    "color011.py": "cff5fbfdf9b3c9a2ddc906da92d2045ab5875124f4b43a2772e27b0d9d115d5a"
+  }
+}

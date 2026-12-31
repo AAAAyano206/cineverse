@@ -1,0 +1,70 @@
+{
+  "views": [
+    {
+      "deg": 0,
+      "opaque": 126689,
+      "chroma_over_90_sh3_sh0": [
+        0,
+        18
+      ],
+      "alpha_sha256": "62da31e3d183bec8fe7cc9bdea2d2a50e08ba87d18562f04ce2f8432898ca982",
+      "winner_sha256": "77488d4d324ea7919740051f803f46c98be640b4c4625dd4ae3084395a418b8e",
+      "sheet": "aaa9224321027d44656da9ba54929c2fd813e80a3c8f7c273a34b62f50121e79",
+      "rgb_matches_candidate": true,
+      "identical_alpha_and_winner": true
+    },
+    {
+      "deg": 45,
+      "opaque": 139077,
+      "chroma_over_90_sh3_sh0": [
+        416,
+        14
+      ],
+      "alpha_sha256": "03a27fd765dc2fb3d5c795c1bc849ed4490b9a5ecd170ac519d789e564fc4d4a",
+      "winner_sha256": "3f1ecb6e956d67497ed0f1c2826e9022f226380fa05bc800eeb5e286ee14ca5e",
+      "sheet": "1722b0d637f8130dcd5e110c10bbca4219bedf88c315fd20ea26718991b54990",
+      "rgb_matches_candidate": true,
+      "identical_alpha_and_winner": true
+    },
+    {
+      "deg": 90,
+      "opaque": 164608,
+      "chroma_over_90_sh3_sh0": [
+        160,
+        18
+      ],
+      "alpha_sha256": "eb6cc0703e2f07024693d2bb0b4e277aad786051a8b5affe3dfddf22ef616bb7",
+      "winner_sha256": "5941164ff91e82090f9a36ab29b0ae109bc839c1b222132269c3da08e217ac04",
+      "sheet": "1626224689fb71c7a4d9acfeb0509412bb50f0d8c9bbf8b6f0fa8a7e032ed87c",
+      "rgb_matches_candidate": true,
+      "identical_alpha_and_winner": true
+    },
+    {
+      "deg": 120,
+      "opaque": 164425,
+      "chroma_over_90_sh3_sh0": [
+        218,
+        15
+      ],
+      "alpha_sha256": "d8c5e4d841c414667fc8a3084bd7cc7ad382317d35bcff5adfb5a0da463ed19a",
+      "winner_sha256": "13b0dd7bb1127d6b1886677196c41649b0a9e7f31be42a8ff1d2226c3310bdaf",
+      "sheet": "602864b8811189c2081406aec498e89f6d0d24352daf5f38ff10b5c97a14b4f3",
+      "rgb_matches_candidate": true,
+      "identical_alpha_and_winner": true
+    },
+    {
+      "deg": 180,
+      "opaque": 118668,
+      "chroma_over_90_sh3_sh0": [
+        654,
+        173
+      ],
+      "alpha_sha256": "5d83fc1fd1f361f898e38e8303c1a19bac75ca1f5bb719fd7446d3d75e7a3b7c",
+      "winner_sha256": "9ac87fdf17c29264e899e92a890f1e0d6c95d4c82a74f90d7411ee0913d903db",
+      "sheet": "60c6f3b49c22ae0752aba8177c64cf7b66117d9c8dcf8400efe97abab941b865",
+      "rgb_matches_candidate": true,
+      "identical_alpha_and_winner": true
+    }
+  ],
+  "wall_s": 1.708
+}

@@ -1,0 +1,141 @@
+{
+  "vehicle_improved": false,
+  "joint_acceptance": false,
+  "stills_only": true,
+  "columns": {
+    "K4": "009C",
+    "D8": "010"
+  },
+  "scene_preference": "D8",
+  "documents": {
+    "protocol.md": "59161a1a37daa30f5b79481bbb2966a5a89f74221363630d57b0fe2d13183dc8",
+    "blind.json": "2593b995b8bd29210a69e2aea22f02d0bf25adf74478ddad3a51d00743f1f821",
+    "sealed.md": "988cb1541406a01c249655bade7b2ea5c0fd9a9c179047fdd58bb328e7a2393f",
+    "motion.json": "8d09a810197fe48d7f6f8a244b76a1d5f82e475c82c24a96567cb49c4e54ac2c",
+    "appearance.json": "e882511bf94ff8c1bb191dd0ee725ee9b625926246e6d9e28ab2d9843d11f1f8"
+  },
+  "attempts": [
+    {
+      "reservation": {
+        "mode": "candidate",
+        "scripts": {
+          "finish010": "d7216e77b839177857cea294ad820272dae52050c8fdbd322704766910bdb7dc",
+          "optics010": "b5957da4dead248940d07791d0e3f6e22d43711615ead338a0a5994ce78b33c1",
+          "surface010": "44776babb0f3e102bdf6b7d0026de97ef038f527941322ada573e2d7eb666b27",
+          "street010": "6db31527d51d4efcc0cf2a13863705f795ea5357d5b3db54da53349312d7ec90",
+          "finish007": "2abe94492c69db6be1fd85f16edce0a21302b204a49124bb9b51e7c89a5cf09b",
+          "finish009": "fc42682c6f9156182f9eb3442d6b75961149cfd4900876bc066c8319b4eb9059",
+          "cabin008": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+          "cage008": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+          "shell007": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+          "body009": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+          "slide009": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+          "road009": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+          "rain009": "ab7b26abc326e75597f9b06914d1c5b1233e3f17cdac689e2ddaa5d85ee2eab6",
+          "joint009": "33ce1a2edb9453b12157fb5f62227dcafa073ff7cf440802a1af43878eb9b208"
+        },
+        "source": "4d140ddafbf9c131d72b4aec97d604c86c1a0aeeaf9bb2ca77010814569701c9",
+        "audio_source": "963f80528c2cce8140b1170507480b8ab516e2455b650381981d0b8fa1f15d27",
+        "attempt": 1,
+        "utc": "2026-12-31T04:20:12+00:00"
+      },
+      "finished": "2026-12-31T04:20:35+00:00",
+      "wall_s": 22.2656,
+      "peak_parent_mib": 1086.09,
+      "ordered_input_sha256": "2e2f15351b9ff5e4b6a8a356b22eb0753da5b67314fdd3e8afed146eee9b9a6f",
+      "video": {
+        "sha256": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 216,
+        "frame_index_range": [
+          0,
+          215
+        ],
+        "video_rate": "24",
+        "time_base": "1/12288",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "215/24",
+        "duration_seconds": "9",
+        "container_duration_seconds": "9",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": false,
+        "packet_count": 216,
+        "pixel_hash_count": 216,
+        "unique_decoded_frames": 216,
+        "ordered_decoded_sha256": "e37f9e1edf6b3c2714c4045aa758f89fb5cc608d1e8f97fd0cabba294e931898",
+        "ordered_video_packets_sha256": "5b5613c80cb4cfe2b9b217c58db613ecef89240102cce0af1bdd996fa71df721"
+      },
+      "audio_packet_clock_sha256": "fd8d32b695b7a2eb2d728acac732d0f91e688e97621bff53d4304e3072cd1ce3",
+      "samples_per_channel": 432000
+    },
+    {
+      "reservation": {
+        "mode": "replay",
+        "scripts": {
+          "finish010": "d7216e77b839177857cea294ad820272dae52050c8fdbd322704766910bdb7dc",
+          "optics010": "b5957da4dead248940d07791d0e3f6e22d43711615ead338a0a5994ce78b33c1",
+          "surface010": "44776babb0f3e102bdf6b7d0026de97ef038f527941322ada573e2d7eb666b27",
+          "street010": "6db31527d51d4efcc0cf2a13863705f795ea5357d5b3db54da53349312d7ec90",
+          "finish007": "2abe94492c69db6be1fd85f16edce0a21302b204a49124bb9b51e7c89a5cf09b",
+          "finish009": "fc42682c6f9156182f9eb3442d6b75961149cfd4900876bc066c8319b4eb9059",
+          "cabin008": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+          "cage008": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+          "shell007": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+          "body009": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+          "slide009": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+          "road009": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+          "rain009": "ab7b26abc326e75597f9b06914d1c5b1233e3f17cdac689e2ddaa5d85ee2eab6",
+          "joint009": "33ce1a2edb9453b12157fb5f62227dcafa073ff7cf440802a1af43878eb9b208"
+        },
+        "source": "4d140ddafbf9c131d72b4aec97d604c86c1a0aeeaf9bb2ca77010814569701c9",
+        "audio_source": "963f80528c2cce8140b1170507480b8ab516e2455b650381981d0b8fa1f15d27",
+        "attempt": 2,
+        "utc": "2026-12-31T04:21:16+00:00"
+      },
+      "finished": "2026-12-31T04:21:38+00:00",
+      "wall_s": 22.2108,
+      "peak_parent_mib": 1162.42,
+      "ordered_input_sha256": "2e2f15351b9ff5e4b6a8a356b22eb0753da5b67314fdd3e8afed146eee9b9a6f",
+      "video": {
+        "sha256": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+        "archive_sha256_matches": null,
+        "status": "decoded",
+        "size": [
+          1344,
+          768
+        ],
+        "frames": 216,
+        "frame_index_range": [
+          0,
+          215
+        ],
+        "video_rate": "24",
+        "time_base": "1/12288",
+        "first_pts_seconds": "0",
+        "last_pts_seconds": "215/24",
+        "duration_seconds": "9",
+        "container_duration_seconds": "9",
+        "last_frame_duration_seconds": "1/24",
+        "nominal_frame_step_seconds": "1/24",
+        "pts_zero_based_uniform": true,
+        "pts_strictly_increasing": true,
+        "video_only": false,
+        "packet_count": 216,
+        "pixel_hash_count": 216,
+        "unique_decoded_frames": 216,
+        "ordered_decoded_sha256": "e37f9e1edf6b3c2714c4045aa758f89fb5cc608d1e8f97fd0cabba294e931898",
+        "ordered_video_packets_sha256": "5b5613c80cb4cfe2b9b217c58db613ecef89240102cce0af1bdd996fa71df721"
+      },
+      "audio_packet_clock_sha256": "fd8d32b695b7a2eb2d728acac732d0f91e688e97621bff53d4304e3072cd1ce3",
+      "samples_per_channel": 432000
+    }
+  ]
+}

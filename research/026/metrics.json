@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "fixed_samples": 179125,
+    "changed_samples": 177781,
+    "groups": {
+      "floor": 56100,
+      "shield": 14375,
+      "pans": 25156,
+      "exhaust": 21322,
+      "frame": 47656,
+      "arches": 14516
+    },
+    "color_mean_abs": 0.030247073468683036,
+    "roughness_mean_abs": 0.030310596573496572
+  },
+  "rows": [
+    {
+      "angle": 90,
+      "pixels": 94191,
+      "range": [
+        51.0,
+        59.0
+      ]
+    },
+    {
+      "angle": 270,
+      "pixels": 103656,
+      "range": [
+        48.0,
+        52.0
+      ]
+    }
+  ],
+  "unchanged": true,
+  "gate": true,
+  "finding": "B、C 底板灰度跨度分别为 51.0 → 59.0、48.0 → 52.0。"
+}

@@ -1,0 +1,200 @@
+{
+  "light": [
+    {
+      "active": 1576,
+      "f": 74,
+      "range": 36
+    },
+    {
+      "active": 2680,
+      "f": 79,
+      "range": 36
+    },
+    {
+      "active": 2384,
+      "f": 88,
+      "range": 36
+    },
+    {
+      "active": 1433,
+      "f": 95,
+      "range": 36
+    },
+    {
+      "active": 1368,
+      "f": 96,
+      "range": 36
+    },
+    {
+      "active": 950,
+      "f": 110,
+      "range": 28
+    },
+    {
+      "active": 1064,
+      "f": 128,
+      "range": 36
+    },
+    {
+      "active": 1481,
+      "f": 150,
+      "range": 36
+    },
+    {
+      "active": 1790,
+      "f": 168,
+      "range": 36
+    },
+    {
+      "active": 1995,
+      "f": 186,
+      "range": 36
+    },
+    {
+      "active": 1999,
+      "f": 215,
+      "range": 36
+    }
+  ],
+  "taper": {
+    "allowed": true,
+    "mist": true,
+    "tests": {
+      "100": {
+        "observed": [
+          7.703011,
+          11.101671
+        ],
+        "supported": true
+      },
+      "101": {
+        "observed": [
+          0.679816,
+          0.677017
+        ],
+        "supported": true
+      },
+      "102": {
+        "observed": [
+          1.624892,
+          0.28487
+        ],
+        "supported": false
+      },
+      "103": {
+        "observed": [
+          0.527596
+        ],
+        "supported": false
+      },
+      "104": {
+        "observed": [
+          0.527596,
+          0.359801
+        ],
+        "supported": true
+      },
+      "105": {
+        "observed": [
+          0.465596,
+          0.359801
+        ],
+        "supported": false
+      },
+      "106": {
+        "observed": [
+          1.166517
+        ],
+        "supported": true
+      },
+      "107": {
+        "observed": [
+          0.0
+        ],
+        "supported": true
+      },
+      "108": {
+        "observed": [
+          20878.0,
+          0.0,
+          18.0
+        ],
+        "supported": true
+      },
+      "109": {
+        "observed": [
+          28.0,
+          0.0
+        ],
+        "supported": true
+      },
+      "110": {
+        "observed": [
+          28.0
+        ],
+        "supported": true
+      },
+      "111": {
+        "observed": [
+          1.008653,
+          1.007063
+        ],
+        "supported": true
+      },
+      "112": {
+        "observed": [
+          0.303925,
+          1.902512
+        ],
+        "supported": true
+      },
+      "113": {
+        "observed": [
+          0.0,
+          29.0,
+          0.0
+        ],
+        "supported": true
+      },
+      "114": {
+        "observed": [
+          13.762712
+        ],
+        "supported": true
+      },
+      "115": {
+        "observed": [
+          0.0
+        ],
+        "supported": true
+      },
+      "116": {
+        "observed": [
+          0.0
+        ],
+        "supported": true
+      },
+      "97": {
+        "observed": [
+          7.703011,
+          7.112168
+        ],
+        "supported": false
+      },
+      "98": {
+        "observed": [
+          7.928786,
+          8.217033
+        ],
+        "supported": true
+      },
+      "99": {
+        "observed": [
+          23.941982,
+          7.703011
+        ],
+        "supported": false
+      }
+    }
+  }
+}

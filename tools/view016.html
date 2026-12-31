@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cineverse 016 · 正立外观逐轮对照</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#121a1f;color:#eef4f4;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{max-width:1200px;margin:auto;padding:28px 4vw}header,nav,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}header{letter-spacing:.16em;color:#87dec6;font-size:13px}
+h1{font-size:clamp(24px,3vw,36px);margin:22px 0 0;letter-spacing:.02em}p{color:#b1c1c7;margin:8px 0 20px}
+nav{gap:7px;justify-content:start;margin-bottom:12px}
+button{font:inherit;cursor:pointer;background:#24323c;color:#e0e8eb;border:1px solid #35444d;border-radius:6px;padding:7px 12px}
+button[aria-pressed=true]{background:#8bdfc4;color:#11241f;border-color:#8bdfc4;font-weight:600}
+button:hover{border-color:#8bdfc4}a{color:#8bdfc4}small,footer{color:#a2b5be;font-size:13px}
+section{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(235px,1fr);gap:24px}
+#stage{position:relative;aspect-ratio:864/552;overflow:hidden;border-radius:6px;background:#dae3e6;cursor:ew-resize;touch-action:pan-y}
+img{width:100%;height:100%;position:absolute;top:0;left:0;user-select:none;pointer-events:none}
+#stage b{position:absolute;top:13px;padding:4px 10px;background:#152329e6;font-size:13px;border-radius:4px;color:white}
+#left{left:13px}#right{right:13px}#line{position:absolute;top:0;height:100%;width:2px;background:#fff;box-shadow:0 0 4px #14253288}
+input{width:100%;accent-color:#87dec6;cursor:ew-resize;margin:16px 0}
+aside{border-top:1px solid #55707a}h2{font-size:21px;margin:12px 0}aside p{min-height:4.8em}
+dl{margin:15px 0}dt{color:#cedbdf}dd{font:500 32px/1.3 ui-monospace,monospace;color:#ffbf76;margin:0 0 16px}
+footer{border-top:1px solid #35454e;margin-top:22px;padding:15px 0}footer a{white-space:nowrap}
+@media(max-width:780px){main{padding:20px 14px}section{grid-template-columns:1fr;gap:14px}button{font-size:13px;padding:6px 8px}
+aside p{min-height:0}dl{display:grid;grid-template-columns:1fr 1fr}dd{grid-row:2;font-size:26px}#stage b{font-size:11px;top:6px}header{font-size:11px}}
+</style>
+<main>
+<header><strong>CINEVERSE　/　016</strong><span>固定机位 A　·　正立 0°</span></header>
+<h1>补上底盘，机盖为什么变暗？</h1>
+<p>从 013 切换到 014，留意左前轮上方的机盖。再把分界线拖过车门下缘，检查原来的漆面反光。</p>
+<nav id="steps" aria-label="选择观察版本"></nav>
+<section>
+<div>
+<div id="stage">
+<img id="after" alt="选中轮次"><img id="before" alt="上一版或原始扫描">
+<div id="line"></div><b id="left"></b><b id="right"></b>
+</div>
+<input type="range" id="wipe" aria-label="左图所占百分比" min="0" max="100" value="50">
+<div class="line"><nav id="source" aria-label="左图来源"><button id="previous">对照上一版</button><button id="origin">对照 011</button></nav>
+<nav aria-label="切换视图"><button data-at="100">只看左图</button><button data-at="50">对半</button><button data-at="0">只看右图</button></nav></div>
+</div>
+<aside aria-live="polite">
+<h2 id="heading"></h2><p id="note"></p>
+<small>左右原图的局部平均通道差，单位为 8 位码值</small>
+<dl><dt>机盖</dt><dd id="hood"></dd><dt>前门下部</dt><dd id="door"></dd></dl>
+<small>两个区域在盲审后选定，仅用于追查退化。012 只测轮心，沿用 011 画面。两版车身均未通过整车验收。</small>
+</aside>
+</section>
+<footer>实车扫描源自 Neel Gajera 的 <a href="https://huggingface.co/neelgajera09/beta-splatting-showcase-models">Beta Splatting Showcase Models</a>，采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。Cineverse 重新投影、裁切扫描并加入原创三维部件。<a href="https://github.com/AAAAyano206/cineverse/tree/main/research/016">实验记录与原速、慢放视频</a></footer>
+</main>
+<script>
+const frames=/*PLATES*/
+const el=id=>document.getElementById(id)
+const labels=['原始扫描','清理拖影','装入底盘','补入轮胎','清理重叠']
+const notes=['','轮下拖影淡了。门板下部的亮度已经改变。','机盖首次出现大块暗斑。正立上车身整体平均变化很小，掩盖了这处局部退化。','四个轮区换用胎面和内侧结构，实拍轮毂仍保留。机盖暗斑延续。','中央底板的彩斑减少。正立时的机盖暗斑、门板条纹仍在，车门局部又有变化。']
+let current=2, baseline=false
+const wipe=el('wipe'), stage=el('stage')
+function split(x){
+  wipe.value=x
+  const t=Number(wipe.value)
+  el('before').style.clipPath='inset(0 '+(100-t)+'% 0 0)'
+  el('line').style.left=t+'%'
+  el('left').hidden=t<20
+  el('right').hidden=t>80
+}
+function refresh(){
+  const l=frames[baseline?0:current-1],r=frames[current]
+  el('before').src=l.uri
+  el('after').src=r.uri
+  el('left').textContent=l.stage
+  el('right').textContent=r.stage
+  el('heading').textContent=l.stage+' → '+r.stage
+  el('note').textContent=notes[current]
+  for(const k of ['hood','door'])el(k).textContent=r.regions[k][baseline?'mae_from_011':'mae_from_previous'].toFixed(2)
+  for(const b of el('steps').children)b.setAttribute('aria-pressed',Number(b.dataset.n)===current)
+  el('origin').setAttribute('aria-pressed',baseline)
+  el('previous').setAttribute('aria-pressed',!baseline)
+  split(wipe.value)
+}
+for(let i=1;i<frames.length;i++){
+  const b=document.createElement('button')
+  b.textContent=frames[i].stage+'  '+labels[i]
+  b.dataset.n=i
+  b.onclick=()=>{current=i;refresh()}
+  el('steps').appendChild(b)
+}
+el('origin').onclick=()=>{baseline=true;refresh()}
+el('previous').onclick=()=>{baseline=false;refresh()}
+document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>split(b.dataset.at))
+wipe.oninput=()=>split(wipe.value)
+function point(e){
+  const box=stage.getBoundingClientRect()
+  split(100*(e.clientX-box.left)/box.width)
+}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);point(e)}
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))point(e)}
+refresh()
+</script>
+</html>

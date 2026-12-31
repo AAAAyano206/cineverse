@@ -1,0 +1,100 @@
+{
+  "posthoc": true,
+  "acceptance_metric": false,
+  "boxes_xyxy_exclusive": {
+    "hood": [
+      155,
+      292,
+      228,
+      317
+    ],
+    "door": [
+      408,
+      336,
+      506,
+      369
+    ]
+  },
+  "stages": [
+    {
+      "stage": "011",
+      "sha256": "20b8210b9828aac9996aa93cf1c285ce0705ad4d504af1f6486cc472635074f0",
+      "regions": {
+        "hood": {
+          "mean": 188.80986301369862,
+          "mae_from_previous": 0.0,
+          "mae_from_011": 0.0
+        },
+        "door": {
+          "mean": 68.03102453102453,
+          "mae_from_previous": 0.0,
+          "mae_from_011": 0.0
+        }
+      }
+    },
+    {
+      "stage": "013",
+      "sha256": "4f619225d0b4b6d83123ce28fabfa7164367235032a64e724b22971487793f32",
+      "regions": {
+        "hood": {
+          "mean": 189.35123287671232,
+          "mae_from_previous": 0.5421004566210046,
+          "mae_from_011": 0.5421004566210046
+        },
+        "door": {
+          "mean": 89.65182436611008,
+          "mae_from_previous": 21.6273964131107,
+          "mae_from_011": 21.6273964131107
+        }
+      }
+    },
+    {
+      "stage": "014",
+      "sha256": "b4b9d0ceb4ce1d9eeaeab0c5911d62c6b022609be09a36a279ac2bb2a02e7fd6",
+      "regions": {
+        "hood": {
+          "mean": 151.60986301369863,
+          "mae_from_previous": 37.7413698630137,
+          "mae_from_011": 37.221187214611874
+        },
+        "door": {
+          "mean": 59.791177076891366,
+          "mae_from_previous": 29.86064728921872,
+          "mae_from_011": 9.020305091733663
+        }
+      }
+    },
+    {
+      "stage": "015",
+      "sha256": "b3ee4217c02e8ac5d0d6040fee960b66bc05abe61cffedf8ba7bdb264ea014e4",
+      "regions": {
+        "hood": {
+          "mean": 150.20584474885845,
+          "mae_from_previous": 1.4164383561643836,
+          "mae_from_011": 38.625936073059364
+        },
+        "door": {
+          "mean": 59.791177076891366,
+          "mae_from_previous": 0.0,
+          "mae_from_011": 9.020305091733663
+        }
+      }
+    },
+    {
+      "stage": "016",
+      "sha256": "0519fb37e28a00c7d74682478c940f7d228c86198257a5c7bc6113fa4d68405d",
+      "regions": {
+        "hood": {
+          "mean": 150.0566210045662,
+          "mae_from_previous": 0.15031963470319634,
+          "mae_from_011": 38.7751598173516
+        },
+        "door": {
+          "mean": 52.80715316429602,
+          "mae_from_previous": 8.353844568130283,
+          "mae_from_011": 17.28509585652443
+        }
+      }
+    }
+  ]
+}

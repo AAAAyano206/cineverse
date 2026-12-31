@@ -1,0 +1,118 @@
+{
+  "C4800": {
+    "first_load": 339,
+    "first_full_suffix": 371,
+    "stable_suffix": 449,
+    "travel_from_340_m": 22.314298700147486,
+    "stable_m": 4.667562133376513,
+    "tilt_below_175_after_full": [
+      [
+        371,
+        449
+      ]
+    ],
+    "min_full_tilt_deg": 167.88147557452587,
+    "min_full_tilt_P": 380,
+    "steps": 1496464,
+    "steps_below": 0,
+    "below_s": 0.0,
+    "min_end_mm": -3.488320743372242e-09,
+    "min_frame_mm": -1.286859507843019e-09,
+    "frames_below": 0,
+    "peak_kN": 203.75644774425894,
+    "peak_P": 342,
+    "max_set_mm": 97.34540890198457,
+    "door_mm": 9.943907053125676,
+    "total_impulse_Ns": 16171.609586851473,
+    "impulse_339_351_Ns": 8148.490000802021,
+    "max_iterations": 5,
+    "max_velocity_diff": 9.981560561254947e-10,
+    "min_backing_end_mm": -3.4561242756581123e-10,
+    "backing_steps": 166228,
+    "peak_stored_J": 1768.0166400447843,
+    "layer_work_J": 156.3049015170033,
+    "peak_s": 2.855,
+    "infeasible": 0,
+    "max_inner_change_m": 9.949246396363798e-12,
+    "max_constitutive_error_m": 2.0816681711721685e-16,
+    "max_loaded_gap_m": 3.488320743372242e-12,
+    "peak_ratio": 1.1866194534474632,
+    "stable_delta_m": -17.648845934176105,
+    "zero_load_after_340": [
+      [
+        355,
+        370
+      ]
+    ],
+    "low_angle_after_340": [
+      [
+        353,
+        449
+      ]
+    ],
+    "max_after_340_gap_mm": 14.218916449470154,
+    "work_minus_stored_J": 137.4220026779863,
+    "vetoes": [
+      "peak",
+      "slide"
+    ]
+  },
+  "C9600": {
+    "first_load": 339,
+    "first_full_suffix": 371,
+    "stable_suffix": 449,
+    "travel_from_340_m": 22.314012243990668,
+    "stable_m": 4.66747381904034,
+    "tilt_below_175_after_full": [
+      [
+        371,
+        449
+      ]
+    ],
+    "min_full_tilt_deg": 167.8739356949933,
+    "min_full_tilt_P": 380,
+    "steps": 2992928,
+    "steps_below": 0,
+    "below_s": 0.0,
+    "min_end_mm": -3.1608049511078207e-10,
+    "min_frame_mm": -2.403632848313464e-10,
+    "frames_below": 0,
+    "peak_kN": 203.59842162842324,
+    "peak_P": 342,
+    "max_set_mm": 97.55935987492667,
+    "door_mm": 9.94414459665383,
+    "total_impulse_Ns": 16164.473664320827,
+    "impulse_339_351_Ns": 8146.0479426217935,
+    "max_iterations": 4,
+    "max_velocity_diff": 9.995673501093614e-10,
+    "min_backing_end_mm": -4.618527782440651e-11,
+    "backing_steps": 332490,
+    "peak_stored_J": 1762.6221034078262,
+    "layer_work_J": 94.28956324223385,
+    "peak_s": 2.855,
+    "infeasible": 0,
+    "max_inner_change_m": 9.99718732276611e-12,
+    "max_constitutive_error_m": 6.591949208711867e-17,
+    "max_loaded_gap_m": 9.444667270486207e-13,
+    "peak_ratio": 1.1869711730867694,
+    "stable_delta_m": -17.64864424195386,
+    "zero_load_after_340": [
+      [
+        355,
+        370
+      ]
+    ],
+    "low_angle_after_340": [
+      [
+        353,
+        449
+      ]
+    ],
+    "max_after_340_gap_mm": 14.888541992296943,
+    "work_minus_stored_J": 75.5135998081608,
+    "vetoes": [
+      "peak",
+      "slide"
+    ]
+  }
+}

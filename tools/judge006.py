@@ -162,6 +162,12 @@ def evaluate(tag, data, detail, baseline):
         veto.append("inner_solve")
     if max(high("constitutive_error_m"),high("loaded_gap_m")) > 1e-6:
         veto.append("contact_law")
+    # Count complete load losses separately from tilt-only interruptions.
+    active = range(340,480)
+    summary.update(zero_load_after_340=old.spans(i for i in active if not data[i]["roof_ticks"]),
+                   low_angle_after_340=old.spans(i for i in active if data[i]["tilt_deg"] < 175.),
+                   max_after_340_gap_mm=max(data[i]["start_mm"] for i in active),
+                   work_minus_stored_J=summary["layer_work_J"]-detail["final_stored_J"])
     summary["vetoes"] = veto
     return summary
 

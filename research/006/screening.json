@@ -1,0 +1,68 @@
+{
+  "candidate": "M7",
+  "archive": "001 Full / normal",
+  "blind_sha256": "2aa677ce127ca3aaa7362f0ef2d1189dd418be8bd7a72a71f02d65d7c16fe642",
+  "sealed_sha256": "c14c9d6d112cb2bb3e33c42df8cb32399eaea8cdf567bf3eaa1f95d90610cf2f",
+  "source_sha256": "2d2774debe4bb434b309cb1747e600d233908a65c6c16984a8ddb8353cac33b5",
+  "solver_driven": false,
+  "sound_sha256": "1434284a8bf0132865f1bd42c8ad9c961ff6daec3ae4f5ff8de447bb9d68c005",
+  "picture_sha256": "c1b20c2504579d2a9d9e55b9d78c127c75e9dd48b7cced899afadbcffb7d0db7",
+  "final": {
+    "sha256": "921facbd2bcbab748972dfc2d2da07b5283c7558a643c6e09f2517f655713eaa",
+    "archive_sha256_matches": null,
+    "status": "decoded",
+    "size": [
+      1344,
+      768
+    ],
+    "frames": 96,
+    "frame_index_range": [
+      0,
+      95
+    ],
+    "video_rate": "24",
+    "time_base": "1/12288",
+    "first_pts_seconds": "0",
+    "last_pts_seconds": "95/24",
+    "duration_seconds": "4",
+    "container_duration_seconds": "4",
+    "last_frame_duration_seconds": "1/24",
+    "nominal_frame_step_seconds": "1/24",
+    "pts_zero_based_uniform": true,
+    "pts_strictly_increasing": true,
+    "video_only": false,
+    "packet_count": 96,
+    "pixel_hash_count": 96,
+    "unique_decoded_frames": 96,
+    "ordered_decoded_sha256": "ed8b10c3b8455584ea002d298558eed74f7111f6b932ce86b03eed7ab8d6dfdc",
+    "ordered_video_packets_sha256": "51a27f5d37371edd67d9547ea670d2c228667f8b9076066d80691e00f1437c59"
+  },
+  "mux_preserves_video": true,
+  "codec": "H.264 / AAC-LC",
+  "audio_hz": 48000,
+  "channels": 2,
+  "samples_per_channel": 192000,
+  "ffmpeg": "9.1",
+  "grade_check": {
+    "resolution": [
+      168,
+      96
+    ],
+    "matching_luma_argmax": 96,
+    "min_aligned_correlation": 0.997233
+  },
+  "sound_check": {
+    "loudness_LUFS": -16.6,
+    "true_peak_dBTP": -2.0,
+    "decoded_samples_per_channel": 192000,
+    "peak_correlation_lag_samples": 0,
+    "search_either_side_samples": 120,
+    "master_correlation": 0.996248,
+    "foley_frame_cues": [
+      42.8,
+      45.1,
+      63,
+      73
+    ]
+  }
+}

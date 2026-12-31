@@ -1,0 +1,249 @@
+{
+  "columns": [
+    "X3",
+    "M6"
+  ],
+  "single": "K7",
+  "fps": 24,
+  "sheets": {
+    "L1.jpg": {
+      "frames": [
+        0,
+        40,
+        45,
+        64,
+        69,
+        73
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        1344,
+        768,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "88702b9071934e8610caaa2cca27c03741e606dc5cd8baddbd7922abd945deba"
+    },
+    "L2.jpg": {
+      "frames": [
+        75,
+        85,
+        91,
+        93,
+        94,
+        95
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        1344,
+        768,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "3f4bf93c75c5167b3a9643ccc91c0d99d205751dbe7f593f4c4ce1f4abb83716"
+    },
+    "L3.jpg": {
+      "frames": [
+        96,
+        97,
+        98,
+        102,
+        110,
+        119
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        1344,
+        768,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "97ad0fc7716ffa4959f51a32ad6e92ad62b95c8ecc6cc553d0cb4a8cea666fde"
+    },
+    "L4.jpg": {
+      "frames": [
+        124,
+        128,
+        133,
+        140,
+        145,
+        152
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        1344,
+        768,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "1248f6e7bbcb5f13a0091bcae0209ec8cb3f263478e8876d251a9bd1f02f7560"
+    },
+    "L5.jpg": {
+      "frames": [
+        158,
+        163,
+        168,
+        173,
+        178,
+        182
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        1344,
+        768,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "73a943179355cf56524b991e5f823b83eb520169f1f430dc33e4e8407ae58221"
+    },
+    "L6.jpg": {
+      "frames": [
+        184,
+        186,
+        190,
+        196,
+        203,
+        215
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        1344,
+        768,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "5d9629607b2b4dc42cb963a9fab39cd2ca31141d263ae03a60df44f79050c830"
+    },
+    "L7.jpg": {
+      "frames": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        720,
+        260,
+        0,
+        91
+      ],
+      "scale": 1,
+      "sha256": "88f293b0ba67146bbab1312c11971e999c61a3105a1ab6d396fb3935443be786"
+    },
+    "L8.jpg": {
+      "frames": [
+        95,
+        96,
+        100,
+        110
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        710,
+        400,
+        0,
+        355
+      ],
+      "scale": 1,
+      "sha256": "1d9feba39e95f774e8f1e203025b2ab0ef8faef34cef2f3c2caf1e097593ec66"
+    },
+    "L9.jpg": {
+      "frames": [
+        152,
+        168,
+        180,
+        185,
+        186,
+        193,
+        206,
+        215
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        660,
+        345,
+        307,
+        188
+      ],
+      "scale": 1,
+      "sha256": "55a462af872fe8a05c017cf20a76f9ca87d1aba06bb6f070d3ca1d631ee95e21"
+    },
+    "L10.jpg": {
+      "frames": [
+        154,
+        171,
+        183,
+        186,
+        198,
+        215
+      ],
+      "paired": false,
+      "cols": 2,
+      "crop_whxy": [
+        294,
+        135,
+        421,
+        296
+      ],
+      "scale": 2,
+      "sha256": "d87ba32dfba09fe7707e6bcd6fec50a7e6e0d3f85f79a96e0a4905c09867c0a8"
+    },
+    "T1.jpg": {
+      "frames": [
+        70,
+        73,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "paired": true,
+      "cols": 2,
+      "crop_whxy": [
+        252,
+        91,
+        292,
+        232
+      ],
+      "scale": 2,
+      "sha256": "d44eebdd1b1807117a9532dd50dc082f527d8dd8c52a7b1a61ac1f2a092327ff"
+    },
+    "T2.jpg": {
+      "frames": [
+        80,
+        85,
+        90,
+        95
+      ],
+      "paired": true,
+      "cols": 2,
+      "crop_whxy": [
+        242,
+        104,
+        277,
+        195
+      ],
+      "scale": 3,
+      "sha256": "78473364103a0a2751770547f634d7a4dd133525091369b041cc7e370ba22fde"
+    }
+  }
+}

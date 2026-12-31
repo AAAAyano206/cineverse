@@ -1,0 +1,192 @@
+{
+  "columns": [
+    "P4",
+    "U9"
+  ],
+  "fps": 24,
+  "zero_based": true,
+  "sheets": {
+    "Q1.jpg": {
+      "frames": [
+        42,
+        52,
+        64,
+        68
+      ],
+      "crop_whxy": [
+        751,
+        396,
+        219,
+        135
+      ],
+      "scale": 1,
+      "sha256": "ffbb45110cca2e11866e8f08a7f97b7c2e0bec853dfea5c96714d1adb6d0b482"
+    },
+    "Q2.jpg": {
+      "frames": [
+        69,
+        70,
+        71,
+        72
+      ],
+      "crop_whxy": [
+        566,
+        301,
+        190,
+        87
+      ],
+      "scale": 1,
+      "sha256": "976176269e7a93cd7de8b55d6ef8f8b0cf038d7861874f3fef518e1ce69dbe33"
+    },
+    "Q3.jpg": {
+      "frames": [
+        73,
+        74,
+        75,
+        76
+      ],
+      "crop_whxy": [
+        566,
+        301,
+        190,
+        75
+      ],
+      "scale": 1,
+      "sha256": "041c3605756c38e844431d56d26ad45223a0f7f7da0a616b1a6ba58dc7eebb92"
+    },
+    "Q4.jpg": {
+      "frames": [
+        77,
+        79,
+        81,
+        83
+      ],
+      "crop_whxy": [
+        566,
+        295,
+        190,
+        69
+      ],
+      "scale": 1,
+      "sha256": "f2fa0a13b5f5066a788e45090b9a732b4e7722d635845b302badf3ff385d4161"
+    },
+    "Q5.jpg": {
+      "frames": [
+        85,
+        88,
+        91,
+        95
+      ],
+      "crop_whxy": [
+        566,
+        282,
+        190,
+        65
+      ],
+      "scale": 1,
+      "sha256": "40ad697466192ca7a1eb115c9aa2f1c5fb05ce9767c62003b78f5a520c2df8e3"
+    },
+    "Q6.jpg": {
+      "frames": [
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "crop_whxy": [
+        251,
+        98,
+        316,
+        256
+      ],
+      "scale": 2,
+      "sha256": "4b0029ae7ebcdd9b4a749a83132c518c21346546f1977968297124c9f821db1e"
+    },
+    "Q7.jpg": {
+      "frames": [
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "crop_whxy": [
+        251,
+        98,
+        300,
+        237
+      ],
+      "scale": 2,
+      "sha256": "46d50cf63c34507d9fe0e612bf9438522b701bbafb4a0f0debe7470112ce96cf"
+    },
+    "Q8.jpg": {
+      "frames": [
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "crop_whxy": [
+        251,
+        98,
+        286,
+        221
+      ],
+      "scale": 2,
+      "sha256": "464980bbe74e7bec36bb84adbdf49c4dc952f30610ecd917ad4a0f39e694690a"
+    },
+    "Q9.jpg": {
+      "frames": [
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "crop_whxy": [
+        251,
+        98,
+        272,
+        200
+      ],
+      "scale": 2,
+      "sha256": "067ae333638bfd912ebb171c411b704d024f73f076ac7e01eb0de1b305600a21"
+    },
+    "Q10.jpg": {
+      "frames": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "crop_whxy": [
+        251,
+        98,
+        267,
+        189
+      ],
+      "scale": 2,
+      "sha256": "1a31c658cc513358d8fbafd6e9c5a3382c3e5ad65de3bd4496b6044b758dd4f3"
+    },
+    "Q11.jpg": {
+      "frames": [
+        10,
+        45,
+        75,
+        88
+      ],
+      "crop_whxy": [
+        1344,
+        768,
+        0,
+        0
+      ],
+      "scale": 0.5,
+      "sha256": "abc6816011ae7023027f200e48274f64674ec9afebcef6ba392897cbe4232012"
+    }
+  }
+}

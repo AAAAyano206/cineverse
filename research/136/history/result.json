@@ -1,0 +1,63 @@
+{
+  "assets": {
+    "37": "49b85a682a769379c7b9c9cd88cce6744f97f7cc07b12ae8895518e1d23b11c1",
+    "38": "ef95e0d3312f56b49b934290adc0daea893c852ad12b831821195bd5036eb9b2",
+    "39": "367fbe3aba6e397e41e8b23e8542b199de4d8ee9d71f9b34eeeab4e8a6e3c999",
+    "40": "bbf4943facf0eb83c2c937781ccf4d16f02c90911aa0531971d73ebe9002bc2e",
+    "41": "dc1fee5f930a6b22b60a8e07e4dae8d12932daaca064485993946def22c51057",
+    "42": "6de7c505da47732832ae565fd1be17b22dd30cf03dccdaa40a88ddcae82aa2d3",
+    "43": "47ebf4ec5510263d7e122bd813127c5209a9fd734da6587862ee386876f5f676",
+    "44": "c3eeeb48124c440e7d0eafaf9a6354009739c6c96bd5248f85dd93e58e03eb3f",
+    "45": "4c36dd3ec1c946bb70c60fcfaef7110e97fd8b77f1d0e5ef8bd536f3acd2ba31",
+    "46": "ec0fd00068e1c603652848861498b30ed251ebfed290905e87d1600e34dd35f5"
+  },
+  "mapping": "fda3f0c1af2746de1834f338231763767c316d267de6ddcc34937bb83374779c",
+  "tests": {
+    "47": {
+      "supported": false,
+      "value": 1.210724
+    },
+    "48": {
+      "supported": false,
+      "value": 36.345564
+    },
+    "49": {
+      "supported": false,
+      "value": 0.085683
+    },
+    "50": {
+      "supported": false,
+      "value": 5.881
+    },
+    "51": {
+      "supported": false,
+      "value": 5.939
+    },
+    "52": {
+      "supported": false,
+      "value": 0.718282
+    },
+    "53": {
+      "plate": 0.99912,
+      "supported": true,
+      "value": 0.999408
+    },
+    "54": {
+      "supported": false,
+      "value": 1.220011
+    },
+    "55": {
+      "min_match": 0.7626,
+      "supported": false,
+      "value": 20.426167
+    },
+    "56": {
+      "door_road": [
+        1.3413764238357544,
+        1.3326239585876465
+      ],
+      "supported": true,
+      "value": 1.006568
+    }
+  }
+}

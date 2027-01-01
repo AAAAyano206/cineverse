@@ -1,0 +1,22 @@
+{
+ "frozen": {
+  "research/336/split.json": "4739e80e296897e023f6b2d8e5e4ba4396f74dde4efd3e24f3017cb582019884",
+  "research/336/rebuild/protocol.md": "3d9b6850022bde3168076a368ecda27e04e32cec106e921ce256c51e88496e4b",
+  "tools/rgbd187.py": "ad05bc3469b39091ab799d4c16cb5a377955ab2228b3e40011821bbca0938741",
+  "tools/rebuild237.py": "03586548f5d511ff6944b2159f9cfb769fbcd468930071988cc69124f249091d",
+  "tools/questions336.py": "8cb5c6d6b6264546fd3d0c58c255c5310f3541439b525da60f9c0123b2ea2ff3"
+ },
+ "sha256": "884e217f6b9fde45471cfbd4b58dba5459bedd31b8c7a4e852fdd5c45486318e",
+ "attempts": [
+  {
+   "run": "trial",
+   "s": 4.471,
+   "ok": true
+  },
+  {
+   "run": "replay",
+   "s": 4.462,
+   "ok": true
+  }
+ ]
+}

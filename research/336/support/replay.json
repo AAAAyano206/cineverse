@@ -1,0 +1,25 @@
+{
+ "frozen": {
+  "research/336/split.json": "4739e80e296897e023f6b2d8e5e4ba4396f74dde4efd3e24f3017cb582019884",
+  "research/336/support/protocol.md": "539c7f149f6f94e42e6895d4b42d20b7b0870f16252029d95d104ddc9335b6e0",
+  "tools/rgbd187.py": "ad05bc3469b39091ab799d4c16cb5a377955ab2228b3e40011821bbca0938741",
+  "tools/support287.py": "d5958bfb18cc56350e962448ac041437b95ec3955a97b28d8f683a6e9346a4e7",
+  "tools/questions336.py": "8cb5c6d6b6264546fd3d0c58c255c5310f3541439b525da60f9c0123b2ea2ff3",
+  "research/336/pose/views.json": "dba007ae6215e7e2338b78af34da5b1d7e65a5f6c8142a41c2bb835d3ecb0004",
+  "research/336/calibration/results.json": "cec7d387e12eeb873d811e95cd4739e97a1417d90d7cf52b63c771a26d6cf382",
+  "research/336/rebuild/results.json": "884e217f6b9fde45471cfbd4b58dba5459bedd31b8c7a4e852fdd5c45486318e"
+ },
+ "sha256": "bca04916007b5e29540998599b4a2e9e003133459346462f5b6715ae765ad2ef",
+ "attempts": [
+  {
+   "run": "trial",
+   "s": 0.009,
+   "ok": true
+  },
+  {
+   "run": "replay",
+   "s": 0.009,
+   "ok": true
+  }
+ ]
+}

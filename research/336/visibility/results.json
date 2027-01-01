@@ -1,0 +1,1319 @@
+{
+ "rounds": {
+  "212": {
+   "question": "投影落入画面能直接授予可见性吗？",
+   "criterion": "I 对 A，未获支持占 I 超过 1% 则拒绝。分列缺测、O、F。",
+   "measured": {
+    "入画未支持": {
+     "n": 3157722,
+     "total": 3662506,
+     "share": 0.862175243
+    },
+    "支持": 504784,
+    "前方遮挡": 2094243,
+    "自由空间冲突": 1063479,
+    "入画缺测": 0
+   },
+   "decision": "入画后仍须核对深度"
+  },
+  "213": {
+   "question": "仅排掉前方遮挡足够吗？",
+   "criterion": "M 去 O 对双向深度门，余下 F 超过 1% 则保留自由空间检验。",
+   "measured": {
+    "前无遮挡仍然冲突": {
+     "n": 1063479,
+     "total": 1568263,
+     "share": 0.678125416
+    },
+    "双向通过": 504784
+   },
+   "decision": "保留自由空间检验"
+  },
+  "214": {
+   "question": "两端最高置信能替代跨机位深度核对吗？",
+   "criterion": "M 中 T、S 皆为 2，对照其余 M；高置信冲突超过 1% 则否。",
+   "measured": {
+    "两端最高置信冲突": {
+     "n": 49422,
+     "total": 171946,
+     "share": 0.287427448
+    },
+    "其余可测点冲突": {
+     "n": 3108300,
+     "total": 3490560,
+     "share": 0.890487486
+    }
+   },
+   "decision": "高置信仍须跨机位核对"
+  },
+  "215": {
+   "question": "两端都落在车身范围能证明同一层吗？",
+   "criterion": "M 内按 S 读数是否也在 B 分组，体内冲突超过 1% 则拒绝按归属放行。",
+   "measured": {
+    "两端车身范围内冲突": {
+     "n": 2772072,
+     "total": 3267418,
+     "share": 0.848398338
+    },
+    "其余可测点冲突": {
+     "n": 385650,
+     "total": 395088,
+     "share": 0.976111651
+    }
+   },
+   "decision": "同属车身范围仍可能跨层"
+  },
+  "216": {
+   "question": "朝向供体的局部表面能排除被挡吗？",
+   "criterion": "有效 T 法向与 P 到 S 方向点积为正对照非正，朝向组 O 超过 M 中该组的 1% 则仍查遮挡。",
+   "measured": {
+    "朝向供体受挡": {
+     "n": 710629,
+     "total": 1686583,
+     "share": 0.421342442
+    },
+    "背向或相切受挡": {
+     "n": 849623,
+     "total": 980767,
+     "share": 0.866284245
+    }
+   },
+   "decision": "表面朝向供体仍会被挡"
+  },
+  "217": {
+   "question": "像素往返闭合能替代深度检验吗？",
+   "criterion": "M 中回到 T 原中心 1.5 px 内对照其余点；闭合组深度冲突超过 1% 则拒绝。",
+   "measured": {
+    "往返闭合冲突": {
+     "n": 255344,
+     "total": 704853,
+     "share": 0.362265607
+    },
+    "其余可测点冲突": {
+     "n": 2902378,
+     "total": 2957653,
+     "share": 0.981311195
+    }
+   },
+   "decision": "往返闭合仍须查深度"
+  },
+  "218": {
+   "question": "深度支持足以沿用局部面方向吗？",
+   "criterion": "A 中两端法向均有效时，夹角超过 30° 占比超过 5% 则需另验朝向；另报缺法向。",
+   "measured": {
+    "已支持但法向分歧": {
+     "n": 57598,
+     "total": 366322,
+     "share": 0.157233254
+    },
+    "已支持但缺法向": 138462
+   },
+   "decision": "另验局部表面朝向"
+  },
+  "219": {
+   "question": "一个被重复匹配的供体像素可视为同一薄层吗？",
+   "criterion": "同一对机位内把 A 按 S 像素分箱，重复箱中投影 Z 跨度超过 6 cm 的箱占比超过 1% 则拒绝合层。",
+   "measured": {
+    "重复箱跨度超限": {
+     "n": 6397,
+     "total": 61306,
+     "share": 0.104345415
+    }
+   },
+   "decision": "拒绝把重复像素合成单层"
+  },
+  "220": {
+   "question": "最近像素支持能代表整个双线性足迹吗？",
+   "criterion": "A 的完整足迹中，任一角点与预测 Z 冲突的比例超过 1% 则必须分层筛选。另报不完整足迹。",
+   "measured": {
+    "足迹含冲突": {
+     "n": 156625,
+     "total": 504739,
+     "share": 0.310308892
+    },
+    "支持但足迹不完整": 45
+   },
+   "decision": "需逐角点筛选深度层"
+  },
+  "221": {
+   "question": "双线性深度能否凭空产生支持？",
+   "criterion": "完整足迹中插值通过、四个角点全部不通过为反例。出现一处即不接受插值作独立证据，另报跨 15 cm 的反例。",
+   "measured": {
+    "无角点支持": {
+     "n": 5417,
+     "total": 505366,
+     "share": 0.010718964
+    },
+    "跨越十五厘米": 5393
+   },
+   "decision": "检出无角点支持的插值，拒作独立证据"
+  },
+  "222": {
+   "question": "窗口内寻找最接近深度可以安全补回缺口吗？",
+   "criterion": "原为 O 或 F、改用 3×3 任意一格命中 A 的补回中，原 O 超过 1% 则拒绝跨过近遮挡取样。",
+   "measured": {
+    "补回中原受挡": {
+     "n": 145302,
+     "total": 306319,
+     "share": 0.474348637
+    },
+    "原冲突补回": {
+     "n": 306319,
+     "total": 3157722,
+     "share": 0.097006323
+    }
+   },
+   "decision": "拒绝跨过近遮挡取样"
+  },
+  "223": {
+   "question": "两个端点均有支持就可以在轮廓连面吗？",
+   "criterion": "T 水平或垂直相邻 B 点均为 A，三维中点投至 S，跳变 >15 cm 的边与 ≤3 cm 控制边对照。跳变边中点缺支持超过 1% 则拒绝连面。",
+   "measured": {
+    "跳变边中点缺支持": {
+     "n": 530,
+     "total": 2380,
+     "share": 0.222689076
+    },
+    "连续边中点缺支持": {
+     "n": 12129,
+     "total": 700760,
+     "share": 0.017308351
+    }
+   },
+   "decision": "拒绝跨深度跳变直接连面"
+  },
+  "224": {
+   "question": "轮廓近沿和远沿可以共用同一遮挡风险估计吗？",
+   "criterion": "仅邻接更深跳变为近沿，仅邻接更浅跳变为远沿，双侧跳变排除。二者在 M 中的 O 率绝对差超过 5 个百分点则分开处理。",
+   "measured": {
+    "近沿受挡": {
+     "n": 68765,
+     "total": 141485,
+     "share": 0.486023253
+    },
+    "远沿受挡": {
+     "n": 18698,
+     "total": 28004,
+     "share": 0.66769033
+    },
+    "遮挡率绝对差": 0.181667077
+   },
+   "decision": "分开处理近沿和远沿"
+  },
+  "225": {
+   "question": "删除目标轮廓带能否低代价清除主要冲突？",
+   "criterion": "T 去 E 对全域，须保留至少 95% 的 A 并去除至少一半 M 中冲突，否则单靠删边无效。",
+   "measured": {
+    "保留支持": {
+     "n": 487054,
+     "total": 504784,
+     "share": 0.964876066
+    },
+    "清除冲突": {
+     "n": 258982,
+     "total": 3157722,
+     "share": 0.082015453
+    }
+   },
+   "decision": "单靠删除轮廓带未达到取舍条件"
+  },
+  "226": {
+   "question": "多机位仍未支持的目标点只是零星空洞吗？",
+   "criterion": "以任一 S 支持的并集为对照，对其 B 内补集做 8 连通分析，任一机位最大块超过 20 个原生深度像素则拒绝零星缺口假设。",
+   "measured": {
+    "未支持目标点": {
+     "n": 329967,
+     "total": 687659,
+     "share": 0.479841026
+    },
+    "最大块像素": 9297,
+    "最大块机位": "01262",
+    "超限块数": 557,
+    "总块数": 2873
+   },
+   "decision": "存在成片未支持区"
+  },
+  "227": {
+   "question": "反向查到支持就能保证正向投影也采到吗？",
+   "criterion": "S 全部有效点投到 T，最近格记录是否有点到达。A 在 T 无投点占比超过 1% 则反向可见不能保证覆盖。",
+   "measured": {
+    "反查通过但无正投": {
+     "n": 67806,
+     "total": 504784,
+     "share": 0.134326762
+    }
+   },
+   "decision": "反查支持不能保证正投覆盖"
+  },
+  "228": {
+   "question": "正向深度冲突时取最近层是否总能保留已有的正确证据？",
+   "criterion": "S 投到 T 同格多点中有任一点与 T 深度相符为对照，取最前层后不符比例超过 1% 则需保留竞争层。",
+   "measured": {
+    "最近层丢失已有支持": {
+     "n": 20906,
+     "total": 111344,
+     "share": 0.187760454
+    }
+   },
+   "decision": "保留同格竞争层"
+  },
+  "229": {
+   "question": "正投前裁掉供体车身外点会错误露出内层吗？",
+   "criterion": "全源最前层与只投 S 的 B 对照。裁后通过、裁前近层比 T 更近超过 6 cm 为反例；出现即保留外围遮挡。",
+   "measured": {
+    "裁剪后通过但原有近遮挡": {
+     "n": 58,
+     "total": 391889,
+     "share": 0.000148001
+    }
+   },
+   "decision": "保留供体车身外围遮挡"
+  },
+  "230": {
+   "question": "相邻前后机位对覆盖是否有互补价值？",
+   "criterion": "有两侧邻居的 T，±1 支持并集对逐目标较强单侧，像素加权增益至少 1 个百分点才保留双侧采样。",
+   "measured": {
+    "较强单侧": {
+     "n": 233030,
+     "total": 674862,
+     "share": 0.345300224
+    },
+    "两侧并集": {
+     "n": 304946,
+     "total": 674862,
+     "share": 0.451864233
+    },
+    "覆盖增量": {
+     "n": 71916,
+     "total": 674862,
+     "share": 0.106564009
+    }
+   },
+   "decision": "保留双侧采样"
+  },
+  "231": {
+   "question": "非邻接机位能补回相邻机位均不支持的点吗？",
+   "criterion": "有两侧邻居的 T，±1 均未支持者中，±6 或 ±18 提供支持至少 10% 才保留远处回查。",
+   "measured": {
+    "相邻均未支持后补回": {
+     "n": 49373,
+     "total": 369916,
+     "share": 0.133470842
+    }
+   },
+   "decision": "保留非邻接机位回查"
+  },
+  "232": {
+   "question": "两个以上支持能代替方向多样性要求吗？",
+   "criterion": "至少两个 A 的点中，任意两个支持供体从 P 看最大夹角不足 10° 的比例超过 5% 则拒按计数代替视差。",
+   "measured": {
+    "多次支持但视向集中": {
+     "n": 1454,
+     "total": 130852,
+     "share": 0.01111179
+    }
+   },
+   "decision": "支持次数近似方向多样性达到门限"
+  },
+  "233": {
+   "question": "低置信目标能由独立方向的强读数普遍补证吗？",
+   "criterion": "T 置信小于 2 时，至少两处 S 置信 2 的 A，视向相隔 ≥10° 且两处实测世界点相距 ≤6 cm。覆盖至少 90% 才可普遍补证，另报单处强支持。",
+   "measured": {
+    "两强读数交叉补证": {
+     "n": 3677,
+     "total": 561531,
+     "share": 0.006548169
+    },
+    "至少一个强读数": {
+     "n": 46054,
+     "total": 561531,
+     "share": 0.082015062
+    }
+   },
+   "decision": "低置信目标不能普遍补证"
+  },
+  "234": {
+   "question": "相邻可见关系可以传递吗？",
+   "criterion": "沿 dev 正反两个方向走 T→S→U，每步一格且支持，第二步使用 S 的实测点。原 P 直接投 U 无支持超过链路的 1% 则拒绝传递。",
+   "measured": {
+    "链路通过但直接失败": {
+     "n": 31031,
+     "total": 175455,
+     "share": 0.176860164
+    },
+    "直接受挡": 15184,
+    "直接自由空间冲突": 15847,
+    "直接出界或缺测": 0
+   },
+   "decision": "逐机位重新核对可见性"
+  },
+  "235": {
+   "question": "多视角车身范围交集能排除车前虚面吗？",
+   "criterion": "P 沿射线向 T 移 20 cm 为负例（距离 T 须 >20 cm）。真实点和负例均至少两处投到 S 的 B，分别统计通过率，并以两处 A 为深度对照。负例通过范围门超过 1% 则拒绝用交集作实面。",
+   "measured": {
+    "前移点通过范围门": {
+     "n": 667434,
+     "total": 687659,
+     "share": 0.97058862
+    },
+    "前移点通过深度门": {
+     "n": 26794,
+     "total": 687659,
+     "share": 0.03896408
+    },
+    "原点通过范围门": {
+     "n": 675022,
+     "total": 687659,
+     "share": 0.981623159
+    },
+    "原点通过深度门": {
+     "n": 130852,
+     "total": 687659,
+     "share": 0.190286174
+    }
+   },
+   "decision": "拒绝将车身范围交集当作实测表面"
+  },
+  "236": {
+   "question": "联合约束后能覆盖各机位的大部分车身范围吗？",
+   "criterion": "T 与 S 置信均 2、A、足迹四角均支持、法向夹角 ≤30°、回投 ≤1.5 px，且至少两处合格 S 视向相隔 ≥10°。各 T 覆盖均须达 B 的 60%，否则保留未知，另报轮廓及非轮廓覆盖。",
+   "measured": {
+    "全体联合": {
+     "n": 24043,
+     "total": 687659,
+     "share": 0.03496355
+    },
+    "轮廓联合": {
+     "n": 0,
+     "total": 51764,
+     "share": 0.0
+    },
+    "非轮廓联合": {
+     "n": 24043,
+     "total": 635895,
+     "share": 0.037809701
+    },
+    "最低机位": "00000",
+    "最低机位联合": {
+     "n": 0,
+     "total": 7528,
+     "share": 0.0
+    },
+    "达标机位数": 0
+   },
+   "decision": "联合覆盖不足，保留未知"
+  }
+ },
+ "capture": "2024_07_05_16_24_36",
+ "dev_count": 81,
+ "test_records_loaded": 0,
+ "pairs": 436,
+ "offsets": [
+  -18,
+  -6,
+  -1,
+  1,
+  6,
+  18
+ ],
+ "proxy_center_m": [
+  0.017771987320385017,
+  -0.19186075505527966,
+  0.011103889549355482
+ ],
+ "estimated_ground_y_m": -0.6539555115844544,
+ "views": [
+  {
+   "key": "00000",
+   "pairs": 3,
+   "body": 7528,
+   "edge": 422,
+   "supported": 2681,
+   "largest_hole": 3514,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00014",
+   "pairs": 4,
+   "body": 7651,
+   "edge": 857,
+   "supported": 4065,
+   "largest_hole": 2976,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00041",
+   "pairs": 4,
+   "body": 8322,
+   "edge": 782,
+   "supported": 4469,
+   "largest_hole": 2141,
+   "joint": 47,
+   "joint_edge": 0,
+   "joint_share": 0.00564768
+  },
+  {
+   "key": "00053",
+   "pairs": 4,
+   "body": 7333,
+   "edge": 498,
+   "supported": 3065,
+   "largest_hole": 4027,
+   "joint": 128,
+   "joint_edge": 0,
+   "joint_share": 0.01745534
+  },
+  {
+   "key": "00066",
+   "pairs": 4,
+   "body": 8471,
+   "edge": 590,
+   "supported": 3699,
+   "largest_hole": 1957,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00091",
+   "pairs": 4,
+   "body": 10653,
+   "edge": 590,
+   "supported": 6059,
+   "largest_hole": 2534,
+   "joint": 43,
+   "joint_edge": 0,
+   "joint_share": 0.00403642
+  },
+  {
+   "key": "00105",
+   "pairs": 5,
+   "body": 9894,
+   "edge": 925,
+   "supported": 5663,
+   "largest_hole": 2575,
+   "joint": 353,
+   "joint_edge": 0,
+   "joint_share": 0.03567819
+  },
+  {
+   "key": "00119",
+   "pairs": 5,
+   "body": 9065,
+   "edge": 528,
+   "supported": 3888,
+   "largest_hole": 4117,
+   "joint": 297,
+   "joint_edge": 0,
+   "joint_share": 0.03276338
+  },
+  {
+   "key": "00144",
+   "pairs": 5,
+   "body": 8776,
+   "edge": 653,
+   "supported": 5948,
+   "largest_hole": 2038,
+   "joint": 479,
+   "joint_edge": 0,
+   "joint_share": 0.05458067
+  },
+  {
+   "key": "00157",
+   "pairs": 5,
+   "body": 8469,
+   "edge": 623,
+   "supported": 6261,
+   "largest_hole": 1727,
+   "joint": 124,
+   "joint_edge": 0,
+   "joint_share": 0.01464163
+  },
+  {
+   "key": "00170",
+   "pairs": 5,
+   "body": 8298,
+   "edge": 568,
+   "supported": 4491,
+   "largest_hole": 2667,
+   "joint": 287,
+   "joint_edge": 0,
+   "joint_share": 0.03458665
+  },
+  {
+   "key": "00195",
+   "pairs": 5,
+   "body": 7919,
+   "edge": 513,
+   "supported": 4932,
+   "largest_hole": 1320,
+   "joint": 267,
+   "joint_edge": 0,
+   "joint_share": 0.03371638
+  },
+  {
+   "key": "00209",
+   "pairs": 5,
+   "body": 8590,
+   "edge": 578,
+   "supported": 5406,
+   "largest_hole": 1970,
+   "joint": 176,
+   "joint_edge": 0,
+   "joint_share": 0.02048894
+  },
+  {
+   "key": "00221",
+   "pairs": 5,
+   "body": 7895,
+   "edge": 631,
+   "supported": 4617,
+   "largest_hole": 1728,
+   "joint": 257,
+   "joint_edge": 0,
+   "joint_share": 0.03255225
+  },
+  {
+   "key": "00247",
+   "pairs": 5,
+   "body": 9351,
+   "edge": 804,
+   "supported": 6829,
+   "largest_hole": 1046,
+   "joint": 267,
+   "joint_edge": 0,
+   "joint_share": 0.0285531
+  },
+  {
+   "key": "00259",
+   "pairs": 5,
+   "body": 10283,
+   "edge": 1019,
+   "supported": 6856,
+   "largest_hole": 1975,
+   "joint": 855,
+   "joint_edge": 0,
+   "joint_share": 0.08314694
+  },
+  {
+   "key": "00271",
+   "pairs": 5,
+   "body": 9009,
+   "edge": 663,
+   "supported": 4989,
+   "largest_hole": 3069,
+   "joint": 228,
+   "joint_edge": 0,
+   "joint_share": 0.02530803
+  },
+  {
+   "key": "00295",
+   "pairs": 5,
+   "body": 8588,
+   "edge": 860,
+   "supported": 5336,
+   "largest_hole": 1663,
+   "joint": 365,
+   "joint_edge": 0,
+   "joint_share": 0.04250116
+  },
+  {
+   "key": "00307",
+   "pairs": 6,
+   "body": 8846,
+   "edge": 871,
+   "supported": 5031,
+   "largest_hole": 2658,
+   "joint": 212,
+   "joint_edge": 0,
+   "joint_share": 0.02396563
+  },
+  {
+   "key": "00319",
+   "pairs": 6,
+   "body": 6387,
+   "edge": 651,
+   "supported": 2863,
+   "largest_hole": 1770,
+   "joint": 286,
+   "joint_edge": 0,
+   "joint_share": 0.04477846
+  },
+  {
+   "key": "00345",
+   "pairs": 6,
+   "body": 7337,
+   "edge": 647,
+   "supported": 3629,
+   "largest_hole": 2548,
+   "joint": 422,
+   "joint_edge": 0,
+   "joint_share": 0.0575167
+  },
+  {
+   "key": "00357",
+   "pairs": 6,
+   "body": 7894,
+   "edge": 561,
+   "supported": 4219,
+   "largest_hole": 2615,
+   "joint": 403,
+   "joint_edge": 0,
+   "joint_share": 0.05105143
+  },
+  {
+   "key": "00370",
+   "pairs": 6,
+   "body": 8450,
+   "edge": 501,
+   "supported": 4664,
+   "largest_hole": 1104,
+   "joint": 156,
+   "joint_edge": 0,
+   "joint_share": 0.01846154
+  },
+  {
+   "key": "00395",
+   "pairs": 6,
+   "body": 7341,
+   "edge": 497,
+   "supported": 3684,
+   "largest_hole": 2526,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00409",
+   "pairs": 6,
+   "body": 7548,
+   "edge": 687,
+   "supported": 3256,
+   "largest_hole": 3422,
+   "joint": 319,
+   "joint_edge": 0,
+   "joint_share": 0.04226285
+  },
+  {
+   "key": "00421",
+   "pairs": 6,
+   "body": 7467,
+   "edge": 404,
+   "supported": 3879,
+   "largest_hole": 1929,
+   "joint": 350,
+   "joint_edge": 0,
+   "joint_share": 0.04687291
+  },
+  {
+   "key": "00446",
+   "pairs": 6,
+   "body": 7352,
+   "edge": 383,
+   "supported": 4890,
+   "largest_hole": 809,
+   "joint": 370,
+   "joint_edge": 0,
+   "joint_share": 0.05032644
+  },
+  {
+   "key": "00460",
+   "pairs": 6,
+   "body": 7006,
+   "edge": 343,
+   "supported": 4738,
+   "largest_hole": 600,
+   "joint": 205,
+   "joint_edge": 0,
+   "joint_share": 0.02926063
+  },
+  {
+   "key": "00473",
+   "pairs": 6,
+   "body": 6472,
+   "edge": 439,
+   "supported": 3933,
+   "largest_hole": 502,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00497",
+   "pairs": 6,
+   "body": 5711,
+   "edge": 529,
+   "supported": 2802,
+   "largest_hole": 2603,
+   "joint": 6,
+   "joint_edge": 0,
+   "joint_share": 0.0010506
+  },
+  {
+   "key": "00510",
+   "pairs": 6,
+   "body": 5628,
+   "edge": 461,
+   "supported": 2631,
+   "largest_hole": 2501,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00522",
+   "pairs": 6,
+   "body": 6365,
+   "edge": 368,
+   "supported": 2079,
+   "largest_hole": 3273,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00547",
+   "pairs": 6,
+   "body": 9188,
+   "edge": 639,
+   "supported": 5047,
+   "largest_hole": 2967,
+   "joint": 35,
+   "joint_edge": 0,
+   "joint_share": 0.00380932
+  },
+  {
+   "key": "00559",
+   "pairs": 6,
+   "body": 10811,
+   "edge": 595,
+   "supported": 7137,
+   "largest_hole": 1154,
+   "joint": 55,
+   "joint_edge": 0,
+   "joint_share": 0.00508741
+  },
+  {
+   "key": "00571",
+   "pairs": 6,
+   "body": 9190,
+   "edge": 601,
+   "supported": 5457,
+   "largest_hole": 1254,
+   "joint": 484,
+   "joint_edge": 0,
+   "joint_share": 0.05266594
+  },
+  {
+   "key": "00596",
+   "pairs": 6,
+   "body": 8494,
+   "edge": 530,
+   "supported": 4551,
+   "largest_hole": 2200,
+   "joint": 299,
+   "joint_edge": 0,
+   "joint_share": 0.03520132
+  },
+  {
+   "key": "00608",
+   "pairs": 6,
+   "body": 8541,
+   "edge": 564,
+   "supported": 3566,
+   "largest_hole": 3914,
+   "joint": 283,
+   "joint_edge": 0,
+   "joint_share": 0.03313429
+  },
+  {
+   "key": "00620",
+   "pairs": 6,
+   "body": 8800,
+   "edge": 549,
+   "supported": 3349,
+   "largest_hole": 5212,
+   "joint": 12,
+   "joint_edge": 0,
+   "joint_share": 0.00136364
+  },
+  {
+   "key": "00645",
+   "pairs": 6,
+   "body": 7922,
+   "edge": 597,
+   "supported": 3619,
+   "largest_hole": 3152,
+   "joint": 303,
+   "joint_edge": 0,
+   "joint_share": 0.03824792
+  },
+  {
+   "key": "00657",
+   "pairs": 6,
+   "body": 7782,
+   "edge": 683,
+   "supported": 4664,
+   "largest_hole": 930,
+   "joint": 54,
+   "joint_edge": 0,
+   "joint_share": 0.00693909
+  },
+  {
+   "key": "00669",
+   "pairs": 6,
+   "body": 9969,
+   "edge": 659,
+   "supported": 6142,
+   "largest_hole": 1817,
+   "joint": 16,
+   "joint_edge": 0,
+   "joint_share": 0.00160498
+  },
+  {
+   "key": "00693",
+   "pairs": 6,
+   "body": 9914,
+   "edge": 845,
+   "supported": 7265,
+   "largest_hole": 1212,
+   "joint": 495,
+   "joint_edge": 0,
+   "joint_share": 0.04992939
+  },
+  {
+   "key": "00705",
+   "pairs": 6,
+   "body": 10148,
+   "edge": 783,
+   "supported": 7259,
+   "largest_hole": 1742,
+   "joint": 1477,
+   "joint_edge": 0,
+   "joint_share": 0.14554592
+  },
+  {
+   "key": "00717",
+   "pairs": 6,
+   "body": 12038,
+   "edge": 606,
+   "supported": 7609,
+   "largest_hole": 1958,
+   "joint": 1554,
+   "joint_edge": 0,
+   "joint_share": 0.12909121
+  },
+  {
+   "key": "00742",
+   "pairs": 6,
+   "body": 9731,
+   "edge": 692,
+   "supported": 6834,
+   "largest_hole": 1375,
+   "joint": 2143,
+   "joint_edge": 0,
+   "joint_share": 0.22022403
+  },
+  {
+   "key": "00754",
+   "pairs": 6,
+   "body": 9584,
+   "edge": 731,
+   "supported": 6541,
+   "largest_hole": 889,
+   "joint": 1512,
+   "joint_edge": 0,
+   "joint_share": 0.15776294
+  },
+  {
+   "key": "00768",
+   "pairs": 6,
+   "body": 9052,
+   "edge": 619,
+   "supported": 4763,
+   "largest_hole": 3386,
+   "joint": 25,
+   "joint_edge": 0,
+   "joint_share": 0.00276182
+  },
+  {
+   "key": "00793",
+   "pairs": 6,
+   "body": 8972,
+   "edge": 621,
+   "supported": 4265,
+   "largest_hole": 2470,
+   "joint": 19,
+   "joint_edge": 0,
+   "joint_share": 0.0021177
+  },
+  {
+   "key": "00805",
+   "pairs": 6,
+   "body": 6928,
+   "edge": 490,
+   "supported": 4032,
+   "largest_hole": 764,
+   "joint": 253,
+   "joint_edge": 0,
+   "joint_share": 0.03651848
+  },
+  {
+   "key": "00817",
+   "pairs": 6,
+   "body": 7163,
+   "edge": 545,
+   "supported": 4559,
+   "largest_hole": 1240,
+   "joint": 294,
+   "joint_edge": 0,
+   "joint_share": 0.04104426
+  },
+  {
+   "key": "00841",
+   "pairs": 6,
+   "body": 7973,
+   "edge": 474,
+   "supported": 4967,
+   "largest_hole": 1010,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00854",
+   "pairs": 6,
+   "body": 7809,
+   "edge": 387,
+   "supported": 5120,
+   "largest_hole": 647,
+   "joint": 261,
+   "joint_edge": 0,
+   "joint_share": 0.03342297
+  },
+  {
+   "key": "00865",
+   "pairs": 6,
+   "body": 7344,
+   "edge": 416,
+   "supported": 3925,
+   "largest_hole": 1047,
+   "joint": 272,
+   "joint_edge": 0,
+   "joint_share": 0.03703704
+  },
+  {
+   "key": "00889",
+   "pairs": 6,
+   "body": 5793,
+   "edge": 376,
+   "supported": 2251,
+   "largest_hole": 3088,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00901",
+   "pairs": 6,
+   "body": 5733,
+   "edge": 472,
+   "supported": 2039,
+   "largest_hole": 2225,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00913",
+   "pairs": 6,
+   "body": 5531,
+   "edge": 553,
+   "supported": 1275,
+   "largest_hole": 4158,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00938",
+   "pairs": 6,
+   "body": 4676,
+   "edge": 717,
+   "supported": 1714,
+   "largest_hole": 1285,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00951",
+   "pairs": 6,
+   "body": 6382,
+   "edge": 799,
+   "supported": 3472,
+   "largest_hole": 1632,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00963",
+   "pairs": 6,
+   "body": 8637,
+   "edge": 1038,
+   "supported": 3528,
+   "largest_hole": 3165,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "00989",
+   "pairs": 6,
+   "body": 7928,
+   "edge": 782,
+   "supported": 3108,
+   "largest_hole": 3498,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "01003",
+   "pairs": 6,
+   "body": 8199,
+   "edge": 534,
+   "supported": 2980,
+   "largest_hole": 4655,
+   "joint": 410,
+   "joint_edge": 0,
+   "joint_share": 0.0500061
+  },
+  {
+   "key": "01015",
+   "pairs": 6,
+   "body": 8132,
+   "edge": 654,
+   "supported": 2224,
+   "largest_hole": 5806,
+   "joint": 2,
+   "joint_edge": 0,
+   "joint_share": 0.00024594
+  },
+  {
+   "key": "01040",
+   "pairs": 6,
+   "body": 7188,
+   "edge": 1229,
+   "supported": 2783,
+   "largest_hole": 2077,
+   "joint": 259,
+   "joint_edge": 0,
+   "joint_share": 0.03603228
+  },
+  {
+   "key": "01052",
+   "pairs": 5,
+   "body": 7212,
+   "edge": 601,
+   "supported": 2567,
+   "largest_hole": 1947,
+   "joint": 1,
+   "joint_edge": 0,
+   "joint_share": 0.00013866
+  },
+  {
+   "key": "01064",
+   "pairs": 5,
+   "body": 6644,
+   "edge": 596,
+   "supported": 2079,
+   "largest_hole": 3311,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "01089",
+   "pairs": 5,
+   "body": 7267,
+   "edge": 567,
+   "supported": 3736,
+   "largest_hole": 1599,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "01102",
+   "pairs": 5,
+   "body": 8572,
+   "edge": 780,
+   "supported": 5165,
+   "largest_hole": 1501,
+   "joint": 965,
+   "joint_edge": 0,
+   "joint_share": 0.11257583
+  },
+  {
+   "key": "01114",
+   "pairs": 5,
+   "body": 12125,
+   "edge": 777,
+   "supported": 6504,
+   "largest_hole": 3992,
+   "joint": 1159,
+   "joint_edge": 0,
+   "joint_share": 0.09558763
+  },
+  {
+   "key": "01138",
+   "pairs": 5,
+   "body": 11535,
+   "edge": 630,
+   "supported": 6104,
+   "largest_hole": 2170,
+   "joint": 967,
+   "joint_edge": 0,
+   "joint_share": 0.08383182
+  },
+  {
+   "key": "01152",
+   "pairs": 5,
+   "body": 10699,
+   "edge": 631,
+   "supported": 6210,
+   "largest_hole": 2345,
+   "joint": 1244,
+   "joint_edge": 0,
+   "joint_share": 0.11627255
+  },
+  {
+   "key": "01164",
+   "pairs": 5,
+   "body": 9383,
+   "edge": 712,
+   "supported": 5872,
+   "largest_hole": 1862,
+   "joint": 848,
+   "joint_edge": 0,
+   "joint_share": 0.09037621
+  },
+  {
+   "key": "01188",
+   "pairs": 5,
+   "body": 9793,
+   "edge": 851,
+   "supported": 4863,
+   "largest_hole": 4107,
+   "joint": 627,
+   "joint_edge": 0,
+   "joint_share": 0.06402532
+  },
+  {
+   "key": "01200",
+   "pairs": 5,
+   "body": 11860,
+   "edge": 969,
+   "supported": 5257,
+   "largest_hole": 6305,
+   "joint": 267,
+   "joint_edge": 0,
+   "joint_share": 0.02251265
+  },
+  {
+   "key": "01212",
+   "pairs": 5,
+   "body": 12251,
+   "edge": 1012,
+   "supported": 5553,
+   "largest_hole": 4975,
+   "joint": 265,
+   "joint_edge": 0,
+   "joint_share": 0.02163089
+  },
+  {
+   "key": "01237",
+   "pairs": 5,
+   "body": 12064,
+   "edge": 672,
+   "supported": 6294,
+   "largest_hole": 1611,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "01249",
+   "pairs": 4,
+   "body": 13036,
+   "edge": 565,
+   "supported": 4298,
+   "largest_hole": 8642,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "01262",
+   "pairs": 4,
+   "body": 12063,
+   "edge": 510,
+   "supported": 2609,
+   "largest_hole": 9297,
+   "joint": 179,
+   "joint_edge": 0,
+   "joint_share": 0.01483876
+  },
+  {
+   "key": "01287",
+   "pairs": 4,
+   "body": 10034,
+   "edge": 506,
+   "supported": 4892,
+   "largest_hole": 2739,
+   "joint": 102,
+   "joint_edge": 0,
+   "joint_share": 0.01016544
+  },
+  {
+   "key": "01298",
+   "pairs": 4,
+   "body": 9505,
+   "edge": 745,
+   "supported": 4557,
+   "largest_hole": 4486,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "01311",
+   "pairs": 4,
+   "body": 6896,
+   "edge": 693,
+   "supported": 2843,
+   "largest_hole": 3369,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  },
+  {
+   "key": "01331",
+   "pairs": 3,
+   "body": 5269,
+   "edge": 721,
+   "supported": 692,
+   "largest_hole": 4493,
+   "joint": 0,
+   "joint_edge": 0,
+   "joint_share": 0.0
+  }
+ ],
+ "scope": "仅开发机位间的静态深度自洽性。车身范围与轮廓为几何代理，未验证身份或动态。"
+}

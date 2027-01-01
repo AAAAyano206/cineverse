@@ -1,0 +1,38 @@
+{
+  "freeze_utc_epoch_s": 1798773208.8557398,
+  "model": "A4 内部 Codex 执行，无法独立核实精确模型及推理强度",
+  "environment": {
+    "python": "3.15.2",
+    "numpy": "2.5.5",
+    "opencv": "5.1.0",
+    "threads": 1
+  },
+  "attempts": [
+    {
+      "run": "trial",
+      "s": 3.858,
+      "ok": true,
+      "reserved_utc_epoch_s": 1798773209.054042,
+      "proc_wall_s": 4.06,
+      "user_cpu_s": 3.89,
+      "sys_cpu_s": 0.1,
+      "max_rss_bytes": 354533376,
+      "sha256": "b9f8168c8a2b1b3433cd90cf2233e9062f9b4a7d9215ae34640282d9d578189e"
+    },
+    {
+      "run": "replay",
+      "s": 3.864,
+      "ok": true,
+      "reserved_utc_epoch_s": 1798773218.1300778,
+      "proc_wall_s": 4.08,
+      "user_cpu_s": 3.95,
+      "sys_cpu_s": 0.1,
+      "max_rss_bytes": 358809600,
+      "sha256": "b9f8168c8a2b1b3433cd90cf2233e9062f9b4a7d9215ae34640282d9d578189e"
+    }
+  ],
+  "technical_retries": 0,
+  "network_requests": 0,
+  "paid_calls": 0,
+  "remote_gpu_seconds": 0
+}

@@ -1,0 +1,47 @@
+{
+ "pins": {
+  "script": "29b6d2fbfeba69aca5a19a7a7ec0d6dc79cf8ea57baa1c821d1802c8151c39ea",
+  "data": "884e217f6b9fde45471cfbd4b58dba5459bedd31b8c7a4e852fdd5c45486318e",
+  "protocol": "8e698fba00844ceea35e3ebd8b7a538e5f22fd7f3bf57110004a0dd74ccdda5a",
+  "raw": {
+   "Full": "2d2774debe4bb434b309cb1747e600d233908a65c6c16984a8ddb8353cac33b5",
+   "010": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40"
+  }
+ },
+ "outputs": {
+  "Rainline-010-24fps": {
+   "sha256": "a390262b59583ebf4bd453bfddb70ac75497218b22563df3c15bf6fa2c60472b",
+   "decoded": "4276c2c70bde4c5caedc94f9feccb47937a4f5a8a373ec714f9336a3923a96df",
+   "bytes": 2516384,
+   "width": 1344,
+   "height": 768,
+   "r_frame_rate": "24/1",
+   "duration": "1.500000",
+   "nb_frames": "36"
+  },
+  "Rainline-F40-75": {
+   "sha256": "5371026cabe26a0338ac5e1825b18a4f3ca38b5c4ba46fbc3f95d4037b6afde1",
+   "decoded": "8c2278c34e1fbdad2e8c3184dbd3f3dc06e028697b97c50e4b7bf99b34242c1a",
+   "bytes": 2201410,
+   "width": 1376,
+   "height": 696,
+   "r_frame_rate": "24/1",
+   "duration": "6.000000",
+   "nb_frames": "144"
+  },
+  "RealCar-27": {
+   "sha256": "7d85b634ea663657b4ddf0ae54c74640a53fadb7d71e1cadd608ed57fc32df70",
+   "decoded": "7779165fbb144dcc8c41cf8a5b97171cc046d4658ee8ab574fc16c724ed542eb",
+   "bytes": 3441200,
+   "width": 1640,
+   "height": 650,
+   "r_frame_rate": "24/1",
+   "duration": "27.000000",
+   "nb_frames": "648"
+  }
+ },
+ "seconds": [
+  6.906,
+  6.939
+ ]
+}

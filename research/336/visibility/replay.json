@@ -1,0 +1,23 @@
+{
+ "frozen": {
+  "research/336/split.json": "4739e80e296897e023f6b2d8e5e4ba4396f74dde4efd3e24f3017cb582019884",
+  "research/336/visibility/protocol.md": "876a180f4154c2e5db5b9ff786b06f02591c64de83ef5e5bafa1d31e4da5d9f2",
+  "tools/rgbd187.py": "ad05bc3469b39091ab799d4c16cb5a377955ab2228b3e40011821bbca0938741",
+  "tools/visibility212.py": "43a8ffdad57dd5901ba5e6482390ae033ed9181c478a544eb607023bd64fc4e1",
+  "tools/source187.py": "0464b0f53f8bdd5769272f41cd486406891a5c7d043b92ce49a00ca186feb37c",
+  "tools/test_visibility212.py": "d1fcbf858dc4834f47a3cdd75ff5d5a1c6378e416217e804baad2d19a20159c0"
+ },
+ "sha256": "b9f8168c8a2b1b3433cd90cf2233e9062f9b4a7d9215ae34640282d9d578189e",
+ "attempts": [
+  {
+   "run": "trial",
+   "s": 3.858,
+   "ok": true
+  },
+  {
+   "run": "replay",
+   "s": 3.864,
+   "ok": true
+  }
+ ]
+}

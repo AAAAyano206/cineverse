@@ -1,0 +1,781 @@
+{
+ "rounds": {
+  "262": {
+   "question": "高置信深度对风挡有选择性缺失吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 20,
+     "targets": 20,
+     "share": 0.0,
+     "n": 24356
+    },
+    "glass": {
+     "samples": 20,
+     "targets": 20,
+     "share": 0.0,
+     "n": 15784
+    },
+    "road": {
+     "samples": 20,
+     "targets": 20,
+     "share": 0.7333031208407277,
+     "n": 237312
+    },
+    "gap": {
+     "samples": 20,
+     "targets": 20,
+     "share": 0.0
+    }
+   }
+  },
+  "263": {
+   "question": "风挡深度冲突主要像前层遮挡吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 266,
+     "targets": 19,
+     "both": 73130,
+     "nearer": 29376,
+     "farther": 22040,
+     "conflicts": 51416,
+     "near_fraction": 0.5713396608059748
+    },
+    "road": {
+     "samples": 380,
+     "targets": 20,
+     "both": 2249600,
+     "nearer": 36215,
+     "farther": 43713,
+     "conflicts": 79928,
+     "near_fraction": 0.45309528575718144
+    },
+    "glass": {
+     "samples": 70,
+     "targets": 9,
+     "both": 22939,
+     "nearer": 6126,
+     "farther": 8237,
+     "conflicts": 14363,
+     "near_fraction": 0.4265125670124626
+    }
+   }
+  },
+  "264": {
+   "question": "纹理光流通过往返后能直接代替几何对应吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "attempted": 9414,
+     "tracked": 1486,
+     "disagree": 1027,
+     "track_fraction": 0.15785001062247717,
+     "disagree_fraction": 0.6911170928667564
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "attempted": 894668,
+     "tracked": 120856,
+     "disagree": 91966,
+     "track_fraction": 0.13508474652049698,
+     "disagree_fraction": 0.7609551863374595
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "attempted": 3647,
+     "tracked": 692,
+     "disagree": 156,
+     "track_fraction": 0.18974499588703045,
+     "disagree_fraction": 0.2254335260115607
+    }
+   }
+  },
+  "265": {
+   "question": "车身明暗差可由小范围错位充分解释吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "mae": 6.640052805348896,
+     "best_mae": 1.467319285498013,
+     "above5": 0.07614942528735633
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "mae": 10.349110511608574,
+     "best_mae": 1.6138151814041333,
+     "above5": 0.10833007430582714
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "mae": 22.528732495399318,
+     "best_mae": 10.420123266642017,
+     "above5": 0.5576923076923077
+    }
+   }
+  },
+  "266": {
+   "question": "路面曝光增益能在未拟合路面块生效吗？",
+   "decision": "支持",
+   "measured": {
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "raw": 13.404380056155109,
+     "gain": 10.349110511608574,
+     "improvement": 2.422892487533481,
+     "multiplier": 0.9987569882945734
+    }
+   }
+  },
+  "267": {
+   "question": "路面通道比能校正车身色偏吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "scalar": 0.8850812685472939,
+     "channels": 0.8335371304351311,
+     "improvement": -0.025966727424647396
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "scalar": 4.019292122369693,
+     "channels": 4.049237839943099,
+     "improvement": -0.02982856146925561
+    },
+    "vehicle": {
+     "samples": 3,
+     "targets": 3,
+     "scalar": 0.7648282141581578,
+     "channels": 0.7983501405747544,
+     "improvement": -0.03782556522633074
+    }
+   }
+  },
+  "268": {
+   "question": "路面需要额外的黑位或雾幕项吗？",
+   "decision": "支持",
+   "measured": {
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "gain": 10.349110511608574,
+     "affine": 8.90876061800305,
+     "improvement": 1.2718523026520137,
+     "slope": 0.5,
+     "intercept": 59.71455178231581
+    }
+   }
+  },
+  "269": {
+   "question": "路面标量曝光可迁移到车身吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "raw": 10.452158124841375,
+     "gain": 6.640052805348896,
+     "improvement": 1.981153892218075
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "raw": 16.80889564394204,
+     "gain": 22.528732495399318,
+     "improvement": -1.3000179557041456
+    },
+    "vehicle": {
+     "samples": 3,
+     "targets": 3,
+     "raw": 2.68419442048525,
+     "gain": 2.3728628818082047,
+     "improvement": 0.2968412151412756
+    }
+   }
+  },
+  "270": {
+   "question": "机盖剩余色差主要是跨通道同向明暗吗？",
+   "decision": "支持",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "share": 0.9921204013922489
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "share": 0.9834289629299131
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "share": 0.9741449492561728
+    }
+   }
+  },
+  "271": {
+   "question": "同部件的常量亮度偏置能跨空间块复用吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "gain": 6.640052805348896,
+     "constant": 3.2995230542349945,
+     "improvement": 2.659829937683638
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "gain": 22.528732495399318,
+     "constant": 11.069991473157891,
+     "improvement": 11.530215352521061
+    },
+    "vehicle": {
+     "samples": 3,
+     "targets": 3,
+     "gain": 2.3728628818082047,
+     "constant": 1.2427041853968128,
+     "improvement": 1.1301586964113919
+    }
+   }
+  },
+  "272": {
+   "question": "可以把机盖的局部校正直接套到风挡吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "glass": {
+     "samples": 3,
+     "targets": 3,
+     "glass": 1.7548612523738754,
+     "paint": 2.0890692130135613,
+     "gain": 3.1322397579762504,
+     "penalty": 0.33420796063968594,
+     "improvement": 1.048519976730211
+    }
+   }
+  },
+  "273": {
+   "question": "车身残差可由一阶空间渐变解释吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "constant": 3.2995230542349945,
+     "plane": 2.6237655913544735,
+     "improvement": 0.24933724423300396
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "constant": 11.069991473157891,
+     "plane": 10.199670478462332,
+     "improvement": 0.8005679134085799
+    },
+    "vehicle": {
+     "samples": 3,
+     "targets": 3,
+     "constant": 1.2427041853968128,
+     "plane": 1.1860836890848185,
+     "improvement": 0.06361175334670627
+    }
+   }
+  },
+  "274": {
+   "question": "车身最亮区域在重投影后仍占据相同位置吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "paint": {
+     "samples": 71,
+     "targets": 13,
+     "iou": 0.6
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "iou": 0.23529411764705882
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "iou": 0.1891891891891892
+    },
+    "vehicle": {
+     "samples": 2,
+     "targets": 2,
+     "iou": 0.3570906432748538
+    }
+   }
+  },
+  "275": {
+   "question": "车身大亮度误差主要来自编码端饱和吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "large": 2273,
+     "clipped": 0,
+     "clip_fraction": 0.0
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "large": 288878,
+     "clipped": 0,
+     "clip_fraction": 0.0
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "large": 2167,
+     "clipped": 0,
+     "clip_fraction": 0.0
+    },
+    "vehicle": {
+     "samples": 113,
+     "targets": 15,
+     "large": 4440,
+     "clipped": 0,
+     "clip_fraction": 0.0
+    }
+   }
+  },
+  "276": {
+   "question": "局部明暗跨度能在曝光校正后保住吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "paint": {
+     "samples": 74,
+     "targets": 13,
+     "target": 16.8457,
+     "donor": 14.52039255586719,
+     "relative_error": 0.23680171506512443
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "target": 29.991579999999985,
+     "donor": 26.023801880323973,
+     "relative_error": 0.18810545077395413
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "target": 24.72445999999998,
+     "donor": 27.257810757977822,
+     "relative_error": 0.4950470311164341
+    },
+    "vehicle": {
+     "samples": 2,
+     "targets": 2,
+     "target": 21.932669999999998,
+     "donor": 14.942639710905521,
+     "relative_error": 0.225969653782245
+    }
+   }
+  },
+  "277": {
+   "question": "局部明暗排列可以作为跨视角纹理约束吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 88,
+     "targets": 13,
+     "tested": 1010,
+     "failed": 203,
+     "fail_fraction": 0.200990099009901
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "tested": 368095,
+     "failed": 164884,
+     "fail_fraction": 0.44793871147394015
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "tested": 931,
+     "failed": 369,
+     "fail_fraction": 0.3963480128893663
+    },
+    "vehicle": {
+     "samples": 113,
+     "targets": 15,
+     "tested": 1941,
+     "failed": 572,
+     "fail_fraction": 0.2946934569809377
+    }
+   }
+  },
+  "278": {
+   "question": "观察到的亮区位移小到可忽略吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "paint": {
+     "samples": 71,
+     "targets": 13,
+     "px": 1.4752866122334536,
+     "normalized": 0.019002831240957814
+    },
+    "road": {
+     "samples": 369,
+     "targets": 20,
+     "px": 11.714573739601922,
+     "normalized": 0.04487687303710401
+    },
+    "glass": {
+     "samples": 25,
+     "targets": 6,
+     "px": 2.9205208694272806,
+     "normalized": 0.04598817792640729
+    },
+    "vehicle": {
+     "samples": 2,
+     "targets": 2,
+     "px": 4.860389508580493,
+     "normalized": 0.05637672792296425
+    }
+   }
+  },
+  "279": {
+   "question": "同角度附近，跨拍摄圈次还会有系统明暗偏移吗？",
+   "decision": "缺测，不能支持",
+   "measured": {
+    "vehicle_minus_road": {
+     "samples": 0,
+     "targets": 0
+    }
+   }
+  },
+  "280": {
+   "question": "加大视角会带来额外的车身误差吗？",
+   "decision": "支持",
+   "measured": {
+    "paint": {
+     "samples": 12,
+     "targets": 12,
+     "n": 1607,
+     "near": 6.835252866638156,
+     "far": 9.489117888333361,
+     "penalty": 3.549346088983399,
+     "gap": 18.980740135315195
+    },
+    "road": {
+     "samples": 20,
+     "targets": 20,
+     "n": 91607,
+     "near": 8.818139862897489,
+     "far": 10.263228624612292,
+     "penalty": 1.5506945300543178,
+     "gap": 48.391904681254395
+    },
+    "glass": {
+     "samples": 4,
+     "targets": 4,
+     "n": 428,
+     "near": 12.124857886327225,
+     "far": 20.192362006491614,
+     "penalty": 12.380465975374848,
+     "gap": 19.40845478184688
+    },
+    "vehicle": {
+     "samples": 16,
+     "targets": 14,
+     "n": 2035,
+     "near": 6.835252866638156,
+     "far": 10.99373213978598,
+     "penalty": 4.042052803040966,
+     "gap": 19.28574320611925
+    }
+   }
+  },
+  "281": {
+   "question": "按视角择源比按时间邻近更可靠吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 12,
+     "targets": 12,
+     "n": 2475,
+     "time": 9.914839126434178,
+     "angle": 7.568370264174664,
+     "improvement": 1.4628628566392854,
+     "changed": 0.4698304071934667
+    },
+    "road": {
+     "samples": 20,
+     "targets": 20,
+     "n": 99943,
+     "time": 9.349886518363732,
+     "angle": 8.803840940064184,
+     "improvement": 0.07139169471560791,
+     "changed": 0.937431982960721
+    },
+    "glass": {
+     "samples": 6,
+     "targets": 6,
+     "n": 1105,
+     "time": 10.034611730237422,
+     "angle": 15.54582884493109,
+     "improvement": -0.4294653476346548,
+     "changed": 0.07947132616487455
+    },
+    "vehicle": {
+     "samples": 18,
+     "targets": 15,
+     "n": 3580,
+     "time": 10.034611730237422,
+     "angle": 8.155214605503854,
+     "improvement": 0.042013248891495714,
+     "changed": 0.4333122629582806
+    }
+   }
+  },
+  "282": {
+   "question": "空间分布两侧的供体混色优于单一近角吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 10,
+     "targets": 10,
+     "n": 1372,
+     "single": 6.604267599235384,
+     "mixed": 5.970534813044174,
+     "improvement": 0.19131601197218195
+    },
+    "road": {
+     "samples": 18,
+     "targets": 18,
+     "n": 78378,
+     "single": 9.081113607469643,
+     "mixed": 8.415410606404162,
+     "improvement": 0.5520117148146264
+    },
+    "glass": {
+     "samples": 4,
+     "targets": 4,
+     "n": 558,
+     "single": 12.359251306478889,
+     "mixed": 12.699487554686213,
+     "improvement": 1.6350997882700953
+    },
+    "vehicle": {
+     "samples": 14,
+     "targets": 12,
+     "n": 1930,
+     "single": 8.274031036298883,
+     "mixed": 7.088543177699666,
+     "improvement": 0.5646489130727352
+    }
+   }
+  },
+  "283": {
+   "question": "多视角中位融合能压低大偏差吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 10,
+     "targets": 10,
+     "n": 1484,
+     "mean_p90": 10.762927090230779,
+     "median_p90": 10.424978658684722,
+     "improvement": -0.1662955699100115
+    },
+    "road": {
+     "samples": 20,
+     "targets": 20,
+     "n": 93343,
+     "mean_p90": 16.99159043844984,
+     "median_p90": 16.836463360499593,
+     "improvement": 0.018624781966817494
+    },
+    "glass": {
+     "samples": 5,
+     "targets": 5,
+     "n": 744,
+     "mean_p90": 29.494862869987564,
+     "median_p90": 32.34352466582291,
+     "improvement": -2.6152857672655543
+    },
+    "vehicle": {
+     "samples": 15,
+     "targets": 12,
+     "n": 2228,
+     "mean_p90": 13.615205219604796,
+     "median_p90": 16.04028168350989,
+     "improvement": -0.9301916933725121
+    }
+   }
+  },
+  "284": {
+   "question": "多供体平均会压暗目标最亮部分吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 10,
+     "targets": 10,
+     "n": 1484,
+     "mean_deficit": 2.217260995344556,
+     "near_deficit": 1.5598913958014897,
+     "extra": 2.393344202448152
+    },
+    "road": {
+     "samples": 20,
+     "targets": 20,
+     "n": 93343,
+     "mean_deficit": 11.454458595801647,
+     "near_deficit": 9.417373167120886,
+     "extra": 1.3642320550209863
+    },
+    "glass": {
+     "samples": 5,
+     "targets": 5,
+     "n": 744,
+     "mean_deficit": 5.743585745184933,
+     "near_deficit": 7.933104550919316,
+     "extra": 1.612120307557225
+    },
+    "vehicle": {
+     "samples": 15,
+     "targets": 12,
+     "n": 2228,
+     "mean_deficit": 2.5871285713164482,
+     "near_deficit": 1.6688200395188595,
+     "extra": 1.612120307557225
+    }
+   }
+  },
+  "285": {
+   "question": "仅靠观察角的掠射项能预测新方向吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 9,
+     "targets": 9,
+     "n": 465,
+     "constant": 6.622201464659793,
+     "grazing": 7.307027240999922,
+     "improvement": 0.16991761486080215
+    },
+    "road": {
+     "samples": 20,
+     "targets": 20,
+     "n": 87248,
+     "constant": 7.848484418455728,
+     "grazing": 8.200921403524763,
+     "improvement": -0.37508364478455425
+    },
+    "glass": {
+     "samples": 2,
+     "targets": 2,
+     "n": 66,
+     "constant": 11.135165197122207,
+     "grazing": 11.439727888383917,
+     "improvement": -0.3045626912617103
+    },
+    "vehicle": {
+     "samples": 11,
+     "targets": 10,
+     "n": 531,
+     "constant": 6.622201464659793,
+     "grazing": 8.098043200718095,
+     "improvement": 0.16991761486080215
+    }
+   }
+  },
+  "286": {
+   "question": "多供体分歧能在看目标颜色前预警不可靠贴色吗？",
+   "decision": "否决",
+   "measured": {
+    "paint": {
+     "samples": 10,
+     "targets": 10,
+     "n": 1484,
+     "baseline": 6.8159688275673975,
+     "kept": 5.817749206266486,
+     "rejected": 7.4197379339869105,
+     "kept_fraction": 0.75,
+     "reduction": 0.07311354936833209,
+     "separation": 1.3362072946657855
+    },
+    "road": {
+     "samples": 20,
+     "targets": 20,
+     "n": 93343,
+     "baseline": 8.704345001824706,
+     "kept": 8.124886690761265,
+     "rejected": 9.678746329616246,
+     "kept_fraction": 0.7499002385220687,
+     "reduction": 0.05193188264548182,
+     "separation": 1.218994986841607
+    },
+    "glass": {
+     "samples": 5,
+     "targets": 5,
+     "n": 744,
+     "baseline": 9.502206455192262,
+     "kept": 10.182601933819686,
+     "rejected": 7.7104396164092135,
+     "kept_fraction": 0.7456647398843931,
+     "reduction": 0.13799132572942038,
+     "separation": 1.6294099115594565
+    },
+    "vehicle": {
+     "samples": 15,
+     "targets": 12,
+     "n": 2228,
+     "baseline": 7.150310737047476,
+     "kept": 6.042695057156543,
+     "rejected": 7.627660593634361,
+     "kept_fraction": 0.746938775510204,
+     "reduction": 0.13712970122217005,
+     "separation": 1.6294099115594565
+    }
+   }
+  }
+ },
+ "development_keys": [
+  "00000",
+  "00014",
+  "00041",
+  "00053",
+  "00066",
+  "00473",
+  "00497",
+  "00510",
+  "00522",
+  "00547",
+  "00889",
+  "00901",
+  "00913",
+  "00938",
+  "00951",
+  "00963",
+  "01287",
+  "01298",
+  "01311",
+  "01331"
+ ],
+ "directed_pairs": 380,
+ "capture": "2024_07_05_16_24_36",
+ "test_images_used": 0,
+ "accepted_seconds": 0,
+ "units": "亮度与色差为 8 位编码级，距离为工作网格像素，视角为度，比率为 0–1 或倍数。",
+ "scope": "仅开发静态内区，非标定辐射度、材质真值或动态验收。"
+}

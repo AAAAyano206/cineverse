@@ -1,0 +1,2634 @@
+{
+  "native_fps": 24,
+  "clock": "zero based, frame t=f/24",
+  "image_size": [
+    1344,
+    768
+  ],
+  "decoded_gray_window_sha256": [
+    "42d9d828d278e341b73899289b8b2ea4202f9ea21c99f220874dff7949090f4b",
+    "a864867add607c1de17e2dfc24a14c1b070c0520ab965af14b0b9cc7d48b474b"
+  ],
+  "rounds": {
+    "162": {
+      "question": "固定校准、四轮矩形刚体能否重投影旧轴点？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "frame_rmse_px": {
+          "48": 2.741035,
+          "49": 1.943218,
+          "50": 1.763881,
+          "51": 2.342278,
+          "52": 3.77085,
+          "53": 3.371965,
+          "54": 2.98427,
+          "55": 4.281315,
+          "56": 5.605539,
+          "57": 5.197668,
+          "58": 4.945909,
+          "59": 4.850343,
+          "60": 4.762096,
+          "61": 4.728131,
+          "62": 4.825543,
+          "63": 5.172467,
+          "64": 5.562344,
+          "65": 5.740507,
+          "66": 6.697416,
+          "67": 7.471591,
+          "68": 7.280207,
+          "69": 6.726502,
+          "70": 6.577547,
+          "71": 3.748558,
+          "72": 3.86782,
+          "73": 3.794972,
+          "74": 3.825409,
+          "75": 3.769179
+        },
+        "native_anchors": {
+          "48": 2.741035,
+          "50": 1.763881,
+          "52": 3.77085,
+          "54": 2.98427,
+          "56": 5.605539,
+          "59": 4.850343,
+          "62": 4.825543,
+          "65": 5.740507,
+          "67": 7.471591,
+          "68": 7.280207,
+          "69": 6.726502,
+          "70": 6.577547,
+          "71": 3.748558,
+          "72": 3.86782,
+          "74": 3.825409
+        },
+        "holdout": {
+          "64": 5.562344,
+          "72": 3.86782
+        },
+        "free_projective_control_rmse_px": {
+          "48": 0.0,
+          "50": 0.0,
+          "52": 0.0,
+          "54": 0.0,
+          "56": 0.0,
+          "59": 0.0,
+          "62": 0.0,
+          "65": 0.0,
+          "67": 0.0,
+          "68": 0.0,
+          "69": 0.0,
+          "70": 0.0,
+          "71": 0.0,
+          "72": 0.0,
+          "74": 0.0
+        },
+        "quad_area_px2": {
+          "48": 12537.5,
+          "49": 12028.5,
+          "50": 11501.0,
+          "51": 15976.125,
+          "52": 20340.0,
+          "53": 23353.75,
+          "54": 26262.5,
+          "55": 28615.75,
+          "56": 30912.0,
+          "57": 32251.329252,
+          "58": 33547.337537,
+          "59": 34800.0,
+          "60": 35332.498034,
+          "61": 35820.335177,
+          "62": 36263.5,
+          "63": 36267.835518,
+          "64": 36218.831047,
+          "65": 36116.5,
+          "66": 36116.625,
+          "67": 36085.5,
+          "68": 35107.0,
+          "69": 34666.5,
+          "70": 31710.0,
+          "71": 28187.5,
+          "72": 25066.5,
+          "73": 22651.0,
+          "74": 20335.0,
+          "75": 18684.223591
+        }
+      }
+    },
+    "163": {
+      "question": "强制全窗共享一个焦距会不会造成能分辨的跨帧代价？",
+      "decision": "通过局部假设",
+      "passed": true,
+      "measurement": {
+        "best_shared_focal_px": 1900,
+        "shared_development_rms_px": 3.288793,
+        "free_development_rms_px": 2.790788,
+        "shared_holdout_rms_px": {
+          "64": 2.251128,
+          "72": 3.592594
+        },
+        "grid_px": [
+          700,
+          1000,
+          1400,
+          1900
+        ]
+      }
+    },
+    "164": {
+      "question": "消去车辆姿态后，轮位正交约束能否独立标定唯一焦距？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "focal_squared_by_anchor": {
+          "48": -2680495.355611,
+          "50": 539750.263256,
+          "52": -1527951.803963,
+          "54": -20442441.286219,
+          "56": -3125863.036189,
+          "59": 9202718.375782,
+          "62": -234090886.384592,
+          "65": 7794997.808927,
+          "67": 318617.276059,
+          "68": -744172.478666,
+          "69": -4865572.312933,
+          "70": -8041552.790938,
+          "71": 32733137.684762,
+          "72": 3803617.15403,
+          "74": -17021836.890831
+        },
+        "positive_solution_count": 6,
+        "positive_only_cv": 0.700496,
+        "synthetic_focal_px": 1000.00076
+      }
+    },
+    "165": {
+      "question": "主点漂移会不会让相机相对车的方向变化失格？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "max_angle_deg": 89.244012,
+        "angular_span_deg": {
+          "48": 0.443594,
+          "49": 0.469058,
+          "50": 0.493566,
+          "51": 0.658017,
+          "52": 0.859118,
+          "53": 1.017276,
+          "54": 1.203383,
+          "55": 1.410213,
+          "56": 1.637925,
+          "57": 1.809595,
+          "58": 1.991166,
+          "59": 2.173698,
+          "60": 2.398965,
+          "61": 2.632799,
+          "62": 2.863353,
+          "63": 75.386603,
+          "64": 72.799237,
+          "65": 2.488461,
+          "66": 76.350485,
+          "67": 82.272565,
+          "68": 82.472775,
+          "69": 2.92717,
+          "70": 89.244012,
+          "71": 2.804505,
+          "72": 2.512701,
+          "73": 2.270104,
+          "74": 2.027371,
+          "75": 1.862972
+        },
+        "principal_point_offsets_px": [
+          [
+            80,
+            45
+          ],
+          [
+            80,
+            -45
+          ],
+          [
+            -80,
+            45
+          ],
+          [
+            -80,
+            -45
+          ]
+        ]
+      }
+    },
+    "166": {
+      "question": "单凭轮距/轴距经验范围能否稳定车体视向？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "anchor_spans_deg": {
+          "48": 5.487413,
+          "50": 5.707133,
+          "52": 7.579099,
+          "54": 9.816556,
+          "56": 11.708268,
+          "59": 14.35244,
+          "62": 17.70921,
+          "65": 20.736361,
+          "67": 18.197731,
+          "68": 18.128529,
+          "69": 16.78942,
+          "70": 94.139745,
+          "71": 15.230264,
+          "72": 13.803151,
+          "74": 11.817572
+        },
+        "model_width_ratios": [
+          0.48,
+          0.56,
+          0.64
+        ],
+        "holdout": {
+          "64": 78.269315,
+          "72": 13.803151
+        }
+      }
+    },
+    "167": {
+      "question": "透视平面轮组能否排除镜像型竞争姿态？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "competitors": {
+          "48": [
+            [
+              0.608472,
+              0.209484,
+              "IPPE"
+            ]
+          ],
+          "49": [
+            [
+              0.367582,
+              0.115393,
+              "IPPE"
+            ]
+          ],
+          "50": [
+            [
+              0.212831,
+              0.055365,
+              "IPPE"
+            ]
+          ],
+          "51": [
+            [
+              0.47077,
+              0.14102,
+              "IPPE"
+            ]
+          ],
+          "52": [
+            [
+              0.521613,
+              0.128123,
+              "IPPE"
+            ]
+          ],
+          "53": [
+            [
+              0.47507,
+              0.107476,
+              "IPPE"
+            ]
+          ],
+          "54": [
+            [
+              0.420243,
+              0.086451,
+              "IPPE"
+            ]
+          ],
+          "55": [
+            [
+              0.414278,
+              0.083811,
+              "IPPE"
+            ]
+          ],
+          "56": [
+            [
+              0.298021,
+              0.080211,
+              "IPPE"
+            ]
+          ],
+          "57": [
+            [
+              0.372777,
+              0.077228,
+              "IPPE"
+            ]
+          ],
+          "58": [
+            [
+              0.474901,
+              0.081381,
+              "IPPE"
+            ]
+          ],
+          "59": [
+            [
+              0.587983,
+              0.091195,
+              "IPPE"
+            ]
+          ],
+          "60": [
+            [
+              0.413385,
+              0.058956,
+              "IPPE"
+            ]
+          ],
+          "61": [
+            [
+              0.222396,
+              0.038283,
+              "IPPE"
+            ],
+            [
+              85.526326,
+              2.524208,
+              "IPPE"
+            ]
+          ],
+          "62": [
+            [
+              0.373246,
+              0.04187,
+              "IPPE"
+            ],
+            [
+              80.481954,
+              1.945807,
+              "IPPE"
+            ]
+          ],
+          "63": [
+            [
+              0.960085,
+              0.09346,
+              "IPPE"
+            ],
+            [
+              74.898804,
+              0.981947,
+              "IPPE"
+            ]
+          ],
+          "64": [
+            [
+              2.402163,
+              0.424512,
+              "IPPE"
+            ],
+            [
+              72.298742,
+              0.463268,
+              "IPPE"
+            ]
+          ],
+          "65": [
+            [
+              2.592074,
+              0.520821,
+              "IPPE"
+            ],
+            [
+              74.509155,
+              1.444257,
+              "IPPE"
+            ]
+          ],
+          "66": [
+            [
+              2.849938,
+              0.624713,
+              "IPPE"
+            ],
+            [
+              77.15119,
+              0.722562,
+              "IPPE"
+            ]
+          ],
+          "67": [
+            [
+              2.420125,
+              0.518232,
+              "IPPE"
+            ],
+            [
+              84.186771,
+              1.093405,
+              "IPPE"
+            ]
+          ],
+          "68": [
+            [
+              2.344372,
+              0.47827,
+              "IPPE"
+            ],
+            [
+              84.24885,
+              1.32581,
+              "IPPE"
+            ]
+          ],
+          "69": [
+            [
+              2.053485,
+              0.4389,
+              "IPPE"
+            ],
+            [
+              87.830875,
+              2.471204,
+              "IPPE"
+            ]
+          ],
+          "70": [
+            [
+              1.894405,
+              0.36007,
+              "IPPE"
+            ],
+            [
+              89.267801,
+              0.420459,
+              "IPPE"
+            ]
+          ],
+          "71": [
+            [
+              0.972368,
+              0.152689,
+              "IPPE"
+            ]
+          ],
+          "72": [
+            [
+              0.970052,
+              0.15833,
+              "IPPE"
+            ]
+          ],
+          "73": [
+            [
+              0.878315,
+              0.14398,
+              "IPPE"
+            ]
+          ],
+          "74": [
+            [
+              0.811149,
+              0.13451,
+              "IPPE"
+            ],
+            [
+              114.895975,
+              2.803109,
+              "IPPE"
+            ]
+          ],
+          "75": [
+            [
+              0.757829,
+              0.126908,
+              "IPPE"
+            ],
+            [
+              119.506748,
+              2.18751,
+              "IPPE"
+            ]
+          ]
+        },
+        "competitor_tuple_fields": [
+          "view_delta_deg",
+          "excess_rmse_px",
+          "solver"
+        ]
+      }
+    },
+    "168": {
+      "question": "线性补点会不会夸大时序证据密度？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "native": 15,
+        "interpolated": 13,
+        "absent": 8,
+        "anchor_acceleration_px_per_frame2": {
+          "50": 24.186773,
+          "52": 6.324555,
+          "54": 6.519202,
+          "56": 6.906116,
+          "59": 7.401201,
+          "62": 5.897269,
+          "65": 8.045012,
+          "67": 12.816006,
+          "68": 3.162278,
+          "69": 11.18034,
+          "70": 6.082763,
+          "71": 9.0,
+          "72": 6.726812,
+          "74": 6.066758
+        },
+        "interpolated_max_acceleration_px_per_frame2": 0.0,
+        "interpolated_share_of_total_acceleration": 0.0
+      }
+    },
+    "169": {
+      "question": "已知相机与尺寸时，三轮能否唯一重建第四轮？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "omitted_by_anchor": {
+          "48": [
+            {
+              "candidates": 2,
+              "nearest_px": 12.451324,
+              "span_px": 95.28624
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 13.997793,
+              "span_px": 84.231525
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 9.253319,
+              "span_px": 129.971751
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 10.053988,
+              "span_px": 108.416971
+            }
+          ],
+          "50": [
+            {
+              "candidates": 2,
+              "nearest_px": 7.64986,
+              "span_px": 89.598722
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 9.635526,
+              "span_px": 77.51672
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 5.648452,
+              "span_px": 123.709383
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 6.88694,
+              "span_px": 100.934508
+            }
+          ],
+          "52": [
+            {
+              "candidates": 2,
+              "nearest_px": 17.093801,
+              "span_px": 83.035722
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 17.31542,
+              "span_px": 72.899414
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 13.571704,
+              "span_px": 108.759695
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 13.653159,
+              "span_px": 89.435471
+            }
+          ],
+          "54": [
+            {
+              "candidates": 2,
+              "nearest_px": 13.855124,
+              "span_px": 71.357485
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 13.469871,
+              "span_px": 64.671038
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 10.992147,
+              "span_px": 91.485329
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 10.595366,
+              "span_px": 77.845441
+            }
+          ],
+          "56": [
+            {
+              "candidates": 2,
+              "nearest_px": 25.80386,
+              "span_px": 65.19502
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 23.754626,
+              "span_px": 60.305671
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 21.239585,
+              "span_px": 75.377617
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 20.266945,
+              "span_px": 66.397801
+            }
+          ],
+          "59": [
+            {
+              "candidates": 2,
+              "nearest_px": 23.310777,
+              "span_px": 56.055802
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 21.677389,
+              "span_px": 52.592592
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 18.464325,
+              "span_px": 53.13907
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 16.732466,
+              "span_px": 53.610293
+            }
+          ],
+          "62": [
+            {
+              "candidates": 2,
+              "nearest_px": 21.926996,
+              "span_px": 52.731752
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 18.189248,
+              "span_px": 44.088472
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 20.310783,
+              "span_px": 47.565196
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 19.909237,
+              "span_px": 45.098912
+            }
+          ],
+          "65": [
+            {
+              "candidates": 2,
+              "nearest_px": 23.570136,
+              "span_px": 56.999894
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 19.032441,
+              "span_px": 55.379098
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 26.815916,
+              "span_px": 58.227066
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 18.468447,
+              "span_px": 55.105269
+            }
+          ],
+          "67": [
+            {
+              "candidates": 2,
+              "nearest_px": 24.140895,
+              "span_px": 72.178225
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 24.793439,
+              "span_px": 68.005181
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 25.964963,
+              "span_px": 71.800567
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 26.714443,
+              "span_px": 68.30744
+            }
+          ],
+          "68": [
+            {
+              "candidates": 2,
+              "nearest_px": 23.343147,
+              "span_px": 68.410762
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 25.533322,
+              "span_px": 64.378866
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 25.929095,
+              "span_px": 68.819951
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 28.484792,
+              "span_px": 66.272398
+            }
+          ],
+          "69": [
+            {
+              "candidates": 2,
+              "nearest_px": 21.848958,
+              "span_px": 70.823455
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 27.793354,
+              "span_px": 63.998282
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 23.134984,
+              "span_px": 70.056261
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 30.254152,
+              "span_px": 65.509849
+            }
+          ],
+          "70": [
+            {
+              "candidates": 2,
+              "nearest_px": 22.679226,
+              "span_px": 58.121531
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 22.650547,
+              "span_px": 57.481212
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 21.808897,
+              "span_px": 56.86052
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 23.919913,
+              "span_px": 57.607087
+            }
+          ],
+          "71": [
+            {
+              "candidates": 2,
+              "nearest_px": 12.996054,
+              "span_px": 49.506913
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 19.732263,
+              "span_px": 44.508641
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 12.743623,
+              "span_px": 49.447333
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 20.30012,
+              "span_px": 44.232317
+            }
+          ],
+          "72": [
+            {
+              "candidates": 2,
+              "nearest_px": 12.487656,
+              "span_px": 42.924328
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 18.696362,
+              "span_px": 41.129089
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 14.453128,
+              "span_px": 43.609499
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 21.640266,
+              "span_px": 40.984758
+            }
+          ],
+          "74": [
+            {
+              "candidates": 2,
+              "nearest_px": 12.640849,
+              "span_px": 35.698164
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 18.217639,
+              "span_px": 35.271866
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 13.970182,
+              "span_px": 34.956939
+            },
+            {
+              "candidates": 2,
+              "nearest_px": 20.658699,
+              "span_px": 34.880663
+            }
+          ]
+        },
+        "synthetic_omit_F1": {
+          "candidates": 2,
+          "nearest_px": 0.0,
+          "span_px": 44.931777
+        }
+      }
+    },
+    "170": {
+      "question": "原始轮心能否原坐标套到后期 010？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "maximum_confirmed_shift_px": 11.0,
+        "verified_transfers": 18,
+        "registration": {
+          "40": [
+            {
+              "source_radius_px": 2,
+              "source006_xy": [
+                484,
+                484
+              ],
+              "manual007B_minus_006_xy": [
+                7,
+                0
+              ],
+              "registration010_minus_006_xy": [
+                8,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.968893,
+              "peak_margin": 0.685344,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                492,
+                484
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 2,
+              "source006_xy": [
+                815,
+                533
+              ],
+              "manual007B_minus_006_xy": [
+                -12,
+                1
+              ],
+              "registration010_minus_006_xy": [
+                -11,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.879236,
+              "peak_margin": 0.560224,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                804,
+                533
+              ],
+              "clear_read": true
+            }
+          ],
+          "56": [
+            {
+              "source_radius_px": 3,
+              "source006_xy": [
+                392,
+                207
+              ],
+              "manual007B_minus_006_xy": [
+                0,
+                -4
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.988232,
+              "peak_margin": 0.650391,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                392,
+                207
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 3,
+              "source006_xy": [
+                694,
+                224
+              ],
+              "manual007B_minus_006_xy": [
+                -2,
+                -4
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.983755,
+              "peak_margin": 0.579316,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                694,
+                224
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 9,
+              "source006_xy": [
+                455,
+                315
+              ],
+              "manual007B_minus_006_xy": [
+                -2,
+                3
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.805229,
+              "peak_margin": 0.274145,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                455,
+                315
+              ],
+              "clear_read": false
+            },
+            {
+              "source_radius_px": 9,
+              "source006_xy": [
+                731,
+                334
+              ],
+              "manual007B_minus_006_xy": [
+                -3,
+                1
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.931857,
+              "peak_margin": 0.53896,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                731,
+                334
+              ],
+              "clear_read": false
+            }
+          ],
+          "60": [
+            {
+              "source_radius_px": 3,
+              "source006_xy": [
+                381,
+                171
+              ],
+              "manual007B_minus_006_xy": [
+                -1,
+                -10
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.985864,
+              "peak_margin": 0.57127,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                381,
+                171
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 3,
+              "source006_xy": [
+                654,
+                199
+              ],
+              "manual007B_minus_006_xy": [
+                -2,
+                -5
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.975247,
+              "peak_margin": 0.543373,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                654,
+                199
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 9,
+              "source006_xy": [
+                425,
+                307
+              ],
+              "manual007B_minus_006_xy": [
+                -4,
+                -1
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.919336,
+              "peak_margin": 0.347899,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                425,
+                307
+              ],
+              "clear_read": false
+            },
+            {
+              "source_radius_px": 9,
+              "source006_xy": [
+                684,
+                333
+              ],
+              "manual007B_minus_006_xy": [
+                -2,
+                2
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.848938,
+              "peak_margin": 0.526819,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                684,
+                333
+              ],
+              "clear_read": false
+            }
+          ],
+          "64": [
+            {
+              "source_radius_px": 4,
+              "source006_xy": [
+                392,
+                169
+              ],
+              "manual007B_minus_006_xy": [
+                2,
+                -13
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.996887,
+              "peak_margin": 0.092958,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                392,
+                169
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 4,
+              "source006_xy": [
+                633,
+                210
+              ],
+              "manual007B_minus_006_xy": [
+                -1,
+                -16
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.994708,
+              "peak_margin": 0.226422,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                633,
+                210
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 10,
+              "source006_xy": [
+                395,
+                329
+              ],
+              "manual007B_minus_006_xy": [
+                3,
+                -12
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.971589,
+              "peak_margin": 0.54529,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                395,
+                329
+              ],
+              "clear_read": false
+            },
+            {
+              "source_radius_px": 10,
+              "source006_xy": [
+                643,
+                365
+              ],
+              "manual007B_minus_006_xy": [
+                1,
+                -10
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                0
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.95778,
+              "peak_margin": 0.6462,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                643,
+                365
+              ],
+              "clear_read": false
+            }
+          ],
+          "72": [
+            {
+              "source_radius_px": 10,
+              "source006_xy": [
+                399,
+                143
+              ],
+              "manual007B_minus_006_xy": [
+                3,
+                -4
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                5
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.9804,
+              "peak_margin": 0.448068,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                399,
+                148
+              ],
+              "clear_read": false
+            },
+            {
+              "source_radius_px": 10,
+              "source006_xy": [
+                595,
+                172
+              ],
+              "manual007B_minus_006_xy": [
+                0,
+                -6
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                5
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.979104,
+              "peak_margin": 0.240552,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                595,
+                177
+              ],
+              "clear_read": false
+            },
+            {
+              "source_radius_px": 4,
+              "source006_xy": [
+                331,
+                247
+              ],
+              "manual007B_minus_006_xy": [
+                -3,
+                1
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                5
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.987638,
+              "peak_margin": 0.602818,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                331,
+                252
+              ],
+              "clear_read": true
+            },
+            {
+              "source_radius_px": 4,
+              "source006_xy": [
+                538,
+                286
+              ],
+              "manual007B_minus_006_xy": [
+                -2,
+                -1
+              ],
+              "registration010_minus_006_xy": [
+                0,
+                5
+              ],
+              "roundtrip_px": 0.0,
+              "ncc": 0.98798,
+              "peak_margin": 0.494874,
+              "identity_ncc": 1.0,
+              "transferred010_xy": [
+                538,
+                291
+              ],
+              "clear_read": true
+            }
+          ]
+        }
+      }
+    },
+    "171": {
+      "question": "早段只看同侧两轮能不能确定车向？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "max_exact_two_hub_view_span_deg": {
+          "40": 178.903506,
+          "41": 179.146934,
+          "42": 179.589186,
+          "43": 179.755932,
+          "44": 179.748361,
+          "45": 179.472412,
+          "46": 179.444569,
+          "47": 179.419419
+        },
+        "exact_positive_examples": {
+          "40": 240,
+          "41": 240,
+          "42": 240,
+          "43": 240,
+          "44": 240,
+          "45": 240,
+          "46": 192,
+          "47": 192
+        }
+      }
+    },
+    "172": {
+      "question": "单目轮心能否确定实车尺寸和相机距离？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "reprojection_px": {
+          "0.75": 0.0,
+          "1.25": 0.0
+        },
+        "distance_scale": [
+          0.75,
+          1.25
+        ]
+      }
+    },
+    "173": {
+      "question": "早段刚性轮面通过转动后是否能解释车轮的真实投影高度？",
+      "decision": "通过局部假设",
+      "passed": true,
+      "measurement": {
+        "synthetic_model_rim_radius_wb": 0.095,
+        "manual_rim_extrema_y_px": [
+          [
+            454,
+            516
+          ],
+          [
+            500,
+            570
+          ]
+        ],
+        "min_held_extrema_rms_px": 1.700157,
+        "plausible_count": 100,
+        "plausible_view_span_deg": 177.776205
+      }
+    },
+    "174": {
+      "question": "原 AXLES 条件解能否预测另行标出的较清楚 010 轮心？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "axis_prior_holdout_px": {
+          "64": {
+            "0": 8.522024,
+            "1": 1.803762
+          },
+          "72": {
+            "2": 17.036826,
+            "3": 14.549574
+          }
+        },
+        "same_shot_development_px": {
+          "56": {
+            "0": 3.999222,
+            "1": 5.252934
+          },
+          "60": {
+            "0": 4.070043,
+            "1": 5.324523
+          }
+        }
+      }
+    },
+    "175": {
+      "question": "障碍窗口 F42–44 能否借单向光流守住前轮身份？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "propagation": {
+          "41": {
+            "0": {
+              "accepted": true,
+              "forward_back_px": 0.008116,
+              "dual_window_px": 0.081523
+            },
+            "1": {
+              "accepted": true,
+              "forward_back_px": 0.005496,
+              "dual_window_px": 0.13691
+            }
+          },
+          "42": {
+            "0": {
+              "accepted": true,
+              "forward_back_px": 0.001942,
+              "dual_window_px": 0.074275
+            },
+            "1": {
+              "accepted": false,
+              "forward_back_px": 5.906068,
+              "dual_window_px": 0.33708
+            }
+          },
+          "43": {
+            "0": {
+              "accepted": true,
+              "forward_back_px": 0.025907,
+              "dual_window_px": 0.08843
+            },
+            "1": null
+          },
+          "44": {
+            "0": {
+              "accepted": true,
+              "forward_back_px": 0.019939,
+              "dual_window_px": 0.09799
+            },
+            "1": null
+          },
+          "45": {
+            "0": {
+              "accepted": true,
+              "forward_back_px": 0.413512,
+              "dual_window_px": 1.863616
+            },
+            "1": null
+          }
+        },
+        "interpretation": "纹理一致性，不能独立保证轮心身份"
+      }
+    },
+    "176": {
+      "question": "轴点位置处于图像中能否当作车辆自可见？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "body_box_bounds": [
+          [
+            -0.56,
+            -0.235,
+            -0.04
+          ],
+          [
+            0.56,
+            0.235,
+            0.24
+          ]
+        ],
+        "in_frame_but_self_blocked": {
+          "48": [
+            2,
+            3
+          ],
+          "49": [
+            2,
+            3
+          ],
+          "50": [
+            2,
+            3
+          ],
+          "51": [
+            2,
+            3
+          ],
+          "52": [
+            2,
+            3
+          ],
+          "53": [
+            2,
+            3
+          ],
+          "54": [
+            2,
+            3
+          ],
+          "55": [
+            2,
+            3
+          ],
+          "56": [
+            2,
+            3
+          ],
+          "57": [
+            2,
+            3
+          ],
+          "58": [
+            2,
+            3
+          ],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [],
+          "75": [
+            0,
+            1
+          ]
+        },
+        "clear_gauge_hubs_self_blocked": {
+          "56": [],
+          "60": [],
+          "64": [],
+          "72": []
+        }
+      }
+    },
+    "177": {
+      "question": "允许固定模式的悬架高差，会不会把透视残差改善到能解释真实读数？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "parameter": "travel",
+        "selected": 0.0,
+        "native_rms_gain_px": 0.0,
+        "alternatives": {
+          "-0.04": {
+            "native_rms_px": 10.631489,
+            "holdout_clear_px": {
+              "64": {
+                "0": 11.983217,
+                "1": 3.055353
+              },
+              "72": {
+                "2": 14.329719,
+                "3": 17.168224
+              }
+            }
+          },
+          "0.0": {
+            "native_rms_px": 5.147526,
+            "holdout_clear_px": {
+              "64": {
+                "0": 8.522024,
+                "1": 1.803762
+              },
+              "72": {
+                "2": 17.036826,
+                "3": 14.549574
+              }
+            }
+          },
+          "0.04": {
+            "native_rms_px": 11.013823,
+            "holdout_clear_px": {
+              "64": {
+                "0": 4.605076,
+                "1": 7.607098
+              },
+              "72": {
+                "2": 23.729355,
+                "3": 7.572655
+              }
+            }
+          }
+        }
+      }
+    },
+    "178": {
+      "question": "前后轮距不同能不能解释轴点的透视矛盾？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "parameter": "taper",
+        "selected": -0.06,
+        "native_rms_gain_px": 0.345189,
+        "alternatives": {
+          "-0.06": {
+            "native_rms_px": 4.802338,
+            "holdout_clear_px": {
+              "64": {
+                "0": 7.365028,
+                "1": 4.514891
+              },
+              "72": {
+                "2": 10.995407,
+                "3": 19.44939
+              }
+            }
+          },
+          "0.0": {
+            "native_rms_px": 5.147526,
+            "holdout_clear_px": {
+              "64": {
+                "0": 8.522024,
+                "1": 1.803762
+              },
+              "72": {
+                "2": 17.036826,
+                "3": 14.549574
+              }
+            }
+          },
+          "0.06": {
+            "native_rms_px": 5.43355,
+            "holdout_clear_px": {
+              "64": {
+                "0": 4.77493,
+                "1": 9.592181
+              },
+              "72": {
+                "2": 12.849612,
+                "3": 19.036165
+              }
+            }
+          }
+        }
+      }
+    },
+    "179": {
+      "question": "轮位旁另加风挡非共面特征能否破除早段姿态歧义？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "evidence": {
+          "40": [
+            {
+              "glass_height": 0.2,
+              "fit_rms_px": 10.362954,
+              "direction": [
+                0.524787,
+                -0.812252,
+                0.254647
+              ],
+              "lamp_pair_held_rms_px": 56.349281
+            },
+            {
+              "glass_height": 0.3,
+              "fit_rms_px": 16.022964,
+              "direction": [
+                0.462141,
+                -0.860031,
+                0.216269
+              ],
+              "lamp_pair_held_rms_px": 70.050796
+            },
+            {
+              "glass_height": 0.4,
+              "fit_rms_px": 26.186965,
+              "direction": [
+                0.397318,
+                -0.901502,
+                0.171562
+              ],
+              "lamp_pair_held_rms_px": 91.008384
+            }
+          ],
+          "43": [
+            {
+              "glass_height": 0.2,
+              "fit_rms_px": 49.497324,
+              "direction": [
+                -0.393026,
+                0.44034,
+                0.807237
+              ],
+              "lamp_pair_held_rms_px": 77.733706
+            },
+            {
+              "glass_height": 0.3,
+              "fit_rms_px": 18.459638,
+              "direction": [
+                0.457082,
+                -0.879771,
+                0.130686
+              ],
+              "lamp_pair_held_rms_px": 71.504529
+            },
+            {
+              "glass_height": 0.4,
+              "fit_rms_px": 28.171862,
+              "direction": [
+                0.409567,
+                -0.911071,
+                0.046955
+              ],
+              "lamp_pair_held_rms_px": 94.361047
+            }
+          ],
+          "46": [
+            {
+              "glass_height": 0.2,
+              "fit_rms_px": 47.928777,
+              "direction": [
+                -0.332684,
+                0.639591,
+                0.692997
+              ],
+              "lamp_pair_held_rms_px": 82.39658
+            },
+            {
+              "glass_height": 0.3,
+              "fit_rms_px": 53.160557,
+              "direction": [
+                -0.326312,
+                0.319655,
+                0.889573
+              ],
+              "lamp_pair_held_rms_px": 96.530977
+            },
+            {
+              "glass_height": 0.4,
+              "fit_rms_px": 28.717611,
+              "direction": [
+                0.374637,
+                -0.922707,
+                -0.090875
+              ],
+              "lamp_pair_held_rms_px": 96.768236
+            }
+          ],
+          "48": [
+            {
+              "glass_height": 0.2,
+              "fit_rms_px": 12.666781,
+              "direction": [
+                0.394188,
+                -0.910308,
+                0.126312
+              ],
+              "lamp_pair_held_rms_px": 48.124625
+            },
+            {
+              "glass_height": 0.3,
+              "fit_rms_px": 15.721321,
+              "direction": [
+                0.354767,
+                -0.934158,
+                0.038594
+              ],
+              "lamp_pair_held_rms_px": 63.999333
+            },
+            {
+              "glass_height": 0.4,
+              "fit_rms_px": 24.072253,
+              "direction": [
+                0.325402,
+                -0.942169,
+                -0.080189
+              ],
+              "lamp_pair_held_rms_px": 85.043526
+            }
+          ],
+          "50": [
+            {
+              "glass_height": 0.2,
+              "fit_rms_px": 11.03746,
+              "direction": [
+                0.363026,
+                -0.924761,
+                0.114144
+              ],
+              "lamp_pair_held_rms_px": 46.096937
+            },
+            {
+              "glass_height": 0.3,
+              "fit_rms_px": 11.51298,
+              "direction": [
+                0.326192,
+                -0.945017,
+                0.02328
+              ],
+              "lamp_pair_held_rms_px": 66.192726
+            },
+            {
+              "glass_height": 0.4,
+              "fit_rms_px": 19.821019,
+              "direction": [
+                0.296955,
+                -0.95006,
+                -0.095935
+              ],
+              "lamp_pair_held_rms_px": 88.406118
+            }
+          ],
+          "52": [
+            {
+              "glass_height": 0.2,
+              "fit_rms_px": 9.394155,
+              "direction": [
+                0.347502,
+                -0.927684,
+                0.136547
+              ],
+              "lamp_pair_held_rms_px": 42.940435
+            },
+            {
+              "glass_height": 0.3,
+              "fit_rms_px": 8.845763,
+              "direction": [
+                0.308116,
+                -0.950106,
+                0.048607
+              ],
+              "lamp_pair_held_rms_px": 65.729338
+            },
+            {
+              "glass_height": 0.4,
+              "fit_rms_px": 17.713836,
+              "direction": [
+                0.27509,
+                -0.959147,
+                -0.066046
+              ],
+              "lamp_pair_held_rms_px": 88.903549
+            }
+          ]
+        },
+        "shape_sensitive_direction_span_deg": {
+          "40": 10.120167,
+          "43": 121.617559,
+          "46": 141.056583,
+          "48": 12.629263,
+          "50": 12.727044,
+          "52": 12.482742
+        }
+      }
+    },
+    "180": {
+      "question": "固定最大单位步转角能不能保留低误差分支和单调翻面？",
+      "decision": "通过局部假设",
+      "passed": true,
+      "measurement": {
+        "independent_steps_deg_per_frame": {
+          "49": 2.446441,
+          "50": 2.468103,
+          "51": 4.710144,
+          "52": 4.952751,
+          "53": 3.96264,
+          "54": 4.193432,
+          "55": 3.618197,
+          "56": 3.748747,
+          "57": 3.816672,
+          "58": 4.015533,
+          "59": 4.191681,
+          "60": 4.53869,
+          "61": 4.893492,
+          "62": 5.201387,
+          "63": 6.22125,
+          "65": 35.878395,
+          "66": 7.944305,
+          "67": 76.38955,
+          "68": 4.32881,
+          "69": 5.008549,
+          "70": 7.15939,
+          "71": 8.308263,
+          "73": 5.617138,
+          "74": 4.908047,
+          "75": 3.065166
+        },
+        "selected_steps_deg_per_frame": {
+          "49": 2.446441,
+          "50": 2.468103,
+          "51": 4.710144,
+          "52": 4.952751,
+          "53": 3.96264,
+          "54": 4.193432,
+          "55": 3.618197,
+          "56": 3.748747,
+          "57": 3.816672,
+          "58": 4.015533,
+          "59": 4.191681,
+          "60": 4.53869,
+          "61": 4.893492,
+          "62": 5.201387,
+          "63": 6.22125,
+          "65": 6.788197,
+          "66": 7.367062,
+          "67": 6.090894,
+          "68": 4.32881,
+          "69": 5.008549,
+          "70": 7.15939,
+          "71": 8.308263,
+          "73": 5.617138,
+          "74": 4.908047,
+          "75": 3.065166
+        },
+        "minimum_violations": 0,
+        "selected_rmse_px": 4.943984,
+        "normal_view_side_sign_changes": 0
+      }
+    },
+    "181": {
+      "question": "缺帧时按相邻刚体姿态桥接能否预测真实轮心？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "held_wheel_projection_errors_px": {
+          "64": {
+            "0": 13.024917,
+            "1": 27.504418
+          },
+          "72": {
+            "2": 14.448892,
+            "3": 9.956794
+          }
+        }
+      }
+    },
+    "182": {
+      "question": "正式车身视向下能否排除另一侧、车顶与底盘面标签的翻转？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "face_support": {
+          "48": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.947133,
+              -0.912178
+            ],
+            "z_bounds": [
+              -0.219807,
+              -0.176258
+            ]
+          },
+          "49": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.944767,
+              -0.908347
+            ],
+            "z_bounds": [
+              -0.214193,
+              -0.172248
+            ]
+          },
+          "50": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.942463,
+              -0.904622
+            ],
+            "z_bounds": [
+              -0.207668,
+              -0.167473
+            ]
+          },
+          "51": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.927906,
+              -0.879902
+            ],
+            "z_bounds": [
+              -0.295729,
+              -0.239191
+            ]
+          },
+          "52": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.905629,
+              -0.842364
+            ],
+            "z_bounds": [
+              -0.384725,
+              -0.312991
+            ]
+          },
+          "53": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.881416,
+              -0.801725
+            ],
+            "z_bounds": [
+              -0.451054,
+              -0.370304
+            ]
+          },
+          "54": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.851151,
+              -0.751605
+            ],
+            "z_bounds": [
+              -0.513745,
+              -0.427732
+            ]
+          },
+          "55": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.821897,
+              -0.705058
+            ],
+            "z_bounds": [
+              -0.557547,
+              -0.472271
+            ]
+          },
+          "56": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.788463,
+              -0.654168
+            ],
+            "z_bounds": [
+              -0.594804,
+              -0.515316
+            ]
+          },
+          "57": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.756963,
+              -0.606199
+            ],
+            "z_bounds": [
+              -0.626341,
+              -0.553968
+            ]
+          },
+          "58": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.720799,
+              -0.554711
+            ],
+            "z_bounds": [
+              -0.65043,
+              -0.591268
+            ]
+          },
+          "59": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.679918,
+              -0.501953
+            ],
+            "z_bounds": [
+              -0.674459,
+              -0.625956
+            ]
+          },
+          "60": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.638212,
+              -0.44544
+            ],
+            "z_bounds": [
+              -0.71627,
+              -0.670626
+            ]
+          },
+          "61": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.587563,
+              0.489816
+            ],
+            "z_bounds": [
+              -0.754078,
+              -0.714582
+            ]
+          },
+          "62": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.526488,
+              0.419569
+            ],
+            "z_bounds": [
+              -0.785019,
+              -0.723724
+            ]
+          },
+          "63": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.347769,
+              0.461166
+            ],
+            "z_bounds": [
+              -0.816949,
+              -0.732429
+            ]
+          },
+          "64": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.244222,
+              0.365322
+            ],
+            "z_bounds": [
+              -0.852432,
+              -0.726219
+            ]
+          },
+          "65": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.161023,
+              0.253636
+            ],
+            "z_bounds": [
+              -0.879688,
+              -0.711175
+            ]
+          },
+          "66": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.067867,
+              0.1041
+            ],
+            "z_bounds": [
+              -0.897282,
+              -0.692283
+            ]
+          },
+          "67": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.020446,
+              0.036298
+            ],
+            "z_bounds": [
+              -0.857739,
+              -0.65506
+            ]
+          },
+          "68": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.083356,
+              0.113552
+            ],
+            "z_bounds": [
+              -0.851176,
+              -0.655546
+            ]
+          },
+          "69": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.136828,
+              0.195488
+            ],
+            "z_bounds": [
+              -0.816019,
+              -0.63981
+            ]
+          },
+          "70": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.267246,
+              0.323531
+            ],
+            "z_bounds": [
+              -0.780254,
+              -0.637337
+            ]
+          },
+          "71": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              0.288359,
+              0.446221
+            ],
+            "z_bounds": [
+              -0.72092,
+              -0.628758
+            ]
+          },
+          "72": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              0.358073,
+              0.516051
+            ],
+            "z_bounds": [
+              -0.653351,
+              -0.590064
+            ]
+          },
+          "73": {
+            "ambiguous_y": false,
+            "ambiguous_z": false,
+            "y_bounds": [
+              0.408007,
+              0.560548
+            ],
+            "z_bounds": [
+              -0.604542,
+              -0.55511
+            ]
+          },
+          "74": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.517829,
+              0.596603
+            ],
+            "z_bounds": [
+              -0.552718,
+              -0.51263
+            ]
+          },
+          "75": {
+            "ambiguous_y": true,
+            "ambiguous_z": false,
+            "y_bounds": [
+              -0.536208,
+              0.61123
+            ],
+            "z_bounds": [
+              -0.516657,
+              -0.480784
+            ]
+          }
+        }
+      }
+    },
+    "183": {
+      "question": "误差门能否拦截被交换的轮标签？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "wrong_labels_through_error_gate": 6,
+        "label_swaps": {
+          "both_axles_reversed": {
+            "48": {
+              "positive_depth_solution": true,
+              "rmse_px": 2.741035,
+              "apparent_view_change_deg": 42.215115
+            },
+            "50": {
+              "positive_depth_solution": true,
+              "rmse_px": 1.763881,
+              "apparent_view_change_deg": 44.051498
+            },
+            "52": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.77085,
+              "apparent_view_change_deg": 56.758985
+            },
+            "54": {
+              "positive_depth_solution": true,
+              "rmse_px": 2.98427,
+              "apparent_view_change_deg": 71.772198
+            },
+            "56": {
+              "positive_depth_solution": true,
+              "rmse_px": 5.605539,
+              "apparent_view_change_deg": 85.942067
+            },
+            "59": {
+              "positive_depth_solution": true,
+              "rmse_px": 4.850343,
+              "apparent_view_change_deg": 106.381317
+            },
+            "62": {
+              "positive_depth_solution": true,
+              "rmse_px": 4.825543,
+              "apparent_view_change_deg": 130.370139
+            },
+            "65": {
+              "positive_depth_solution": true,
+              "rmse_px": 5.740507,
+              "apparent_view_change_deg": 160.325834
+            },
+            "67": {
+              "positive_depth_solution": true,
+              "rmse_px": 7.471591,
+              "apparent_view_change_deg": 178.052586
+            },
+            "68": {
+              "positive_depth_solution": true,
+              "rmse_px": 7.280207,
+              "apparent_view_change_deg": 170.995463
+            },
+            "69": {
+              "positive_depth_solution": true,
+              "rmse_px": 6.726502,
+              "apparent_view_change_deg": 163.365573
+            },
+            "70": {
+              "positive_depth_solution": true,
+              "rmse_px": 6.577547,
+              "apparent_view_change_deg": 150.961964
+            },
+            "71": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.748558,
+              "apparent_view_change_deg": 137.532322
+            },
+            "72": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.86782,
+              "apparent_view_change_deg": 128.281391
+            },
+            "74": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.825409,
+              "apparent_view_change_deg": 116.380242
+            }
+          },
+          "both_sides_reversed": {
+            "48": {
+              "positive_depth_solution": true,
+              "rmse_px": 2.741035,
+              "apparent_view_change_deg": 144.8264
+            },
+            "50": {
+              "positive_depth_solution": true,
+              "rmse_px": 1.763881,
+              "apparent_view_change_deg": 141.974339
+            },
+            "52": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.77085,
+              "apparent_view_change_deg": 141.992774
+            },
+            "54": {
+              "positive_depth_solution": true,
+              "rmse_px": 2.98427,
+              "apparent_view_change_deg": 138.910546
+            },
+            "56": {
+              "positive_depth_solution": true,
+              "rmse_px": 5.605539,
+              "apparent_view_change_deg": 133.883364
+            },
+            "59": {
+              "positive_depth_solution": true,
+              "rmse_px": 4.850343,
+              "apparent_view_change_deg": 125.715083
+            },
+            "62": {
+              "positive_depth_solution": true,
+              "rmse_px": 4.825543,
+              "apparent_view_change_deg": 121.777947
+            },
+            "65": {
+              "positive_depth_solution": true,
+              "rmse_px": 5.740507,
+              "apparent_view_change_deg": 111.393352
+            },
+            "67": {
+              "positive_depth_solution": true,
+              "rmse_px": 7.471591,
+              "apparent_view_change_deg": 98.295449
+            },
+            "68": {
+              "positive_depth_solution": true,
+              "rmse_px": 7.280207,
+              "apparent_view_change_deg": 98.759923
+            },
+            "69": {
+              "positive_depth_solution": true,
+              "rmse_px": 6.726502,
+              "apparent_view_change_deg": 96.573022
+            },
+            "70": {
+              "positive_depth_solution": true,
+              "rmse_px": 6.577547,
+              "apparent_view_change_deg": 99.438857
+            },
+            "71": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.748558,
+              "apparent_view_change_deg": 102.251269
+            },
+            "72": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.86782,
+              "apparent_view_change_deg": 100.706236
+            },
+            "74": {
+              "positive_depth_solution": true,
+              "rmse_px": 3.825409,
+              "apparent_view_change_deg": 97.855184
+            }
+          },
+          "only_front_swapped": {
+            "48": {
+              "positive_depth_solution": true,
+              "rmse_px": 22.770305,
+              "apparent_view_change_deg": 15.925473
+            },
+            "50": {
+              "positive_depth_solution": true,
+              "rmse_px": 23.217689,
+              "apparent_view_change_deg": 17.152818
+            },
+            "52": {
+              "positive_depth_solution": true,
+              "rmse_px": 35.662944,
+              "apparent_view_change_deg": 24.080583
+            },
+            "54": {
+              "positive_depth_solution": true,
+              "rmse_px": 46.324597,
+              "apparent_view_change_deg": 32.846895
+            },
+            "56": {
+              "positive_depth_solution": true,
+              "rmse_px": 55.318214,
+              "apparent_view_change_deg": 39.73031
+            },
+            "59": {
+              "positive_depth_solution": true,
+              "rmse_px": 65.111551,
+              "apparent_view_change_deg": 52.016836
+            },
+            "62": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "65": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "67": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "68": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "69": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "70": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "71": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "72": {
+              "positive_depth_solution": false,
+              "rmse_px": null,
+              "apparent_view_change_deg": null
+            },
+            "74": {
+              "positive_depth_solution": true,
+              "rmse_px": 327.997153,
+              "apparent_view_change_deg": 140.717422
+            }
+          }
+        }
+      }
+    },
+    "184": {
+      "question": "相机相对车轨迹能否区分摄影机运动与车辆世界运动？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "world_motion_equivalence_max_px": 0.0,
+        "equivalent_pose_frames": 36
+      }
+    },
+    "185": {
+      "question": "在标点误差内方向仍会不会大范围游移？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "native_anchor_worst_span_deg": {
+          "48": 1.665206,
+          "50": 1.671407,
+          "52": 1.85446,
+          "54": 2.041064,
+          "56": 2.198707,
+          "59": 99.667075,
+          "62": 82.144771,
+          "65": 75.642651,
+          "67": 84.03711,
+          "68": 84.468905,
+          "69": 88.080684,
+          "70": 90.391951,
+          "71": 94.731032,
+          "72": 3.013321,
+          "74": 117.377779
+        },
+        "synthetic_known_focal_worst_delta_deg": 1.343873
+      }
+    },
+    "186": {
+      "question": "独立可辨数据是否已经足够给出覆盖角度？",
+      "decision": "未满足条件",
+      "passed": false,
+      "measurement": {
+        "coverage_eligible_frames": [],
+        "two_hub_unidentified_frames": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "largest_direct_hub_count": 2,
+        "frame_count": 36,
+        "synthetic_fully_calibrated_control": {
+          "direct_hub_count": 4,
+          "fit_rmse_px": 0.0,
+          "angle_error_deg": 0.0
+        }
+      }
+    }
+  },
+  "evidence_status": "exploratory_recovery_replay",
+  "verified_replay_pair": false,
+  "first_completion_rounds": [
+    183,
+    184,
+    185,
+    186
+  ]
+}

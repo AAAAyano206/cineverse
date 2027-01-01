@@ -1,0 +1,1122 @@
+{
+  "native_fps": 24,
+  "clock": "zero based, frame t=f/24",
+  "image_size": [
+    1344,
+    768
+  ],
+  "decoded_gray_window_sha256": [
+    "42d9d828d278e341b73899289b8b2ea4202f9ea21c99f220874dff7949090f4b",
+    "a864867add607c1de17e2dfc24a14c1b070c0520ab965af14b0b9cc7d48b474b"
+  ],
+  "convention": "+x forward, +y across from initially visible side, +z=x×y assumed roof; camera from vehicle center, azimuth atan2(y,x), elevation atan2(z,hypot(x,y))",
+  "sensitivity_scope": "frozen parameter and branch variation, not a confidence interval",
+  "frames": {
+    "40": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 2,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 178.903506,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "41": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 2,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 179.146934,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "42": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 179.589186,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "43": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 179.755932,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "44": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 179.748361,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "45": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 179.472412,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "46": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 179.444569,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "47": {
+      "view_azimuth_deg": null,
+      "view_elevation_deg": null,
+      "camera_direction_vehicle_xyz": null,
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "FRONT/AXLES same-side only",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "unidentified",
+      "own_fit_rmse_px": null,
+      "sensitivity": {
+        "view_max_pairwise_deg": 179.419419,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": null,
+        "two_hub_gauge": true
+      },
+      "use_for_coverage": false
+    },
+    "48": {
+      "view_azimuth_deg": -72.053862,
+      "view_elevation_deg": -11.299497,
+      "camera_direction_vehicle_xyz": [
+        0.30215,
+        -0.932906,
+        -0.195938
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 2.741035,
+      "sensitivity": {
+        "view_max_pairwise_deg": 5.487413,
+        "raw_point_jitter_max_delta_deg": 1.665206,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.947133,
+            -0.912178
+          ],
+          "z_bounds": [
+            -0.219807,
+            -0.176258
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "49": {
+      "view_azimuth_deg": -71.336389,
+      "view_elevation_deg": -11.027021,
+      "camera_direction_vehicle_xyz": [
+        0.314103,
+        -0.929922,
+        -0.191272
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 1.943218,
+      "sensitivity": {
+        "view_max_pairwise_deg": 5.600267,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.944767,
+            -0.908347
+          ],
+          "z_bounds": [
+            -0.214193,
+            -0.172248
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "50": {
+      "view_azimuth_deg": -70.637058,
+      "view_elevation_deg": -10.705937,
+      "camera_direction_vehicle_xyz": [
+        0.32578,
+        -0.927015,
+        -0.185768
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 1.763881,
+      "sensitivity": {
+        "view_max_pairwise_deg": 5.707133,
+        "raw_point_jitter_max_delta_deg": 1.671407,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.942463,
+            -0.904622
+          ],
+          "z_bounds": [
+            -0.207668,
+            -0.167473
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "51": {
+      "view_azimuth_deg": -70.396717,
+      "view_elevation_deg": -15.37248,
+      "camera_direction_vehicle_xyz": [
+        0.323502,
+        -0.908335,
+        -0.265093
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 2.342278,
+      "sensitivity": {
+        "view_max_pairwise_deg": 6.507768,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.927906,
+            -0.879902
+          ],
+          "z_bounds": [
+            -0.295729,
+            -0.239191
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "52": {
+      "view_azimuth_deg": -69.690093,
+      "view_elevation_deg": -20.257805,
+      "camera_direction_vehicle_xyz": [
+        0.325628,
+        -0.879819,
+        -0.346245
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 3.77085,
+      "sensitivity": {
+        "view_max_pairwise_deg": 7.579099,
+        "raw_point_jitter_max_delta_deg": 1.85446,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.905629,
+            -0.842364
+          ],
+          "z_bounds": [
+            -0.384725,
+            -0.312991
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "53": {
+      "view_azimuth_deg": -68.420157,
+      "view_elevation_deg": -24.104634,
+      "camera_direction_vehicle_xyz": [
+        0.335726,
+        -0.848819,
+        -0.408404
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 3.371965,
+      "sensitivity": {
+        "view_max_pairwise_deg": 8.632826,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.881416,
+            -0.801725
+          ],
+          "z_bounds": [
+            -0.451054,
+            -0.370304
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "54": {
+      "view_azimuth_deg": -66.579715,
+      "view_elevation_deg": -28.002812,
+      "camera_direction_vehicle_xyz": [
+        0.350938,
+        -0.810184,
+        -0.469515
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 2.98427,
+      "sensitivity": {
+        "view_max_pairwise_deg": 9.816556,
+        "raw_point_jitter_max_delta_deg": 2.041064,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.851151,
+            -0.751605
+          ],
+          "z_bounds": [
+            -0.513745,
+            -0.427732
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "55": {
+      "view_azimuth_deg": -64.467482,
+      "view_elevation_deg": -31.018803,
+      "camera_direction_vehicle_xyz": [
+        0.369386,
+        -0.773304,
+        -0.515319
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 4.281315,
+      "sensitivity": {
+        "view_max_pairwise_deg": 10.773775,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.821897,
+            -0.705058
+          ],
+          "z_bounds": [
+            -0.557547,
+            -0.472271
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "56": {
+      "view_azimuth_deg": -61.840471,
+      "view_elevation_deg": -33.908328,
+      "camera_direction_vehicle_xyz": [
+        0.391668,
+        -0.731698,
+        -0.557866
+      ],
+      "direct_hub_count": 2,
+      "registered_weak_hub_count": 2,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 5.605539,
+      "sensitivity": {
+        "view_max_pairwise_deg": 11.708268,
+        "raw_point_jitter_max_delta_deg": 2.198707,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.788463,
+            -0.654168
+          ],
+          "z_bounds": [
+            -0.594804,
+            -0.515316
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "57": {
+      "view_azimuth_deg": -59.510452,
+      "view_elevation_deg": -36.552958,
+      "camera_direction_vehicle_xyz": [
+        0.407583,
+        -0.692227,
+        -0.595566
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 5.197668,
+      "sensitivity": {
+        "view_max_pairwise_deg": 12.652625,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.756963,
+            -0.606199
+          ],
+          "z_bounds": [
+            -0.626341,
+            -0.553968
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "58": {
+      "view_azimuth_deg": -56.490139,
+      "view_elevation_deg": -39.019801,
+      "camera_direction_vehicle_xyz": [
+        0.428927,
+        -0.647796,
+        -0.629589
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 4.945909,
+      "sensitivity": {
+        "view_max_pairwise_deg": 13.563723,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.720799,
+            -0.554711
+          ],
+          "z_bounds": [
+            -0.65043,
+            -0.591268
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "59": {
+      "view_azimuth_deg": -52.713803,
+      "view_elevation_deg": -41.143398,
+      "camera_direction_vehicle_xyz": [
+        0.456204,
+        -0.599153,
+        -0.657946
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 4.850343,
+      "sensitivity": {
+        "view_max_pairwise_deg": 14.35244,
+        "raw_point_jitter_max_delta_deg": 99.667075,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.679918,
+            -0.501953
+          ],
+          "z_bounds": [
+            -0.674459,
+            -0.625956
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "60": {
+      "view_azimuth_deg": -49.9971,
+      "view_elevation_deg": -44.346564,
+      "camera_direction_vehicle_xyz": [
+        0.459701,
+        -0.547794,
+        -0.698997
+      ],
+      "direct_hub_count": 2,
+      "registered_weak_hub_count": 2,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 4.762096,
+      "sensitivity": {
+        "view_max_pairwise_deg": 15.507867,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.638212,
+            -0.44544
+          ],
+          "z_bounds": [
+            -0.71627,
+            -0.670626
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "61": {
+      "view_azimuth_deg": -46.109575,
+      "view_elevation_deg": -47.419541,
+      "camera_direction_vehicle_xyz": [
+        0.469091,
+        -0.487621,
+        -0.736328
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 2,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 4.728131,
+      "sensitivity": {
+        "view_max_pairwise_deg": 86.71944,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.587563,
+            0.489816
+          ],
+          "z_bounds": [
+            -0.754078,
+            -0.714582
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "62": {
+      "view_azimuth_deg": -40.783127,
+      "view_elevation_deg": -50.020463,
+      "camera_direction_vehicle_xyz": [
+        0.486504,
+        -0.419689,
+        -0.766274
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 1,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 4.825543,
+      "sensitivity": {
+        "view_max_pairwise_deg": 83.539808,
+        "raw_point_jitter_max_delta_deg": 82.144771,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.526488,
+            0.419569
+          ],
+          "z_bounds": [
+            -0.785019,
+            -0.723724
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "63": {
+      "view_azimuth_deg": -33.919403,
+      "view_elevation_deg": -53.011836,
+      "camera_direction_vehicle_xyz": [
+        0.499263,
+        -0.335736,
+        -0.79876
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 5.172467,
+      "sensitivity": {
+        "view_max_pairwise_deg": 80.441456,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.347769,
+            0.461166
+          ],
+          "z_bounds": [
+            -0.816949,
+            -0.732429
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "64": {
+      "view_azimuth_deg": 153.575587,
+      "view_elevation_deg": -54.738939,
+      "camera_direction_vehicle_xyz": [
+        -0.516988,
+        0.256909,
+        -0.81653
+      ],
+      "direct_hub_count": 2,
+      "registered_weak_hub_count": 2,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 5.562344,
+      "sensitivity": {
+        "view_max_pairwise_deg": 80.245399,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.244222,
+            0.365322
+          ],
+          "z_bounds": [
+            -0.852432,
+            -0.726219
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "65": {
+      "view_azimuth_deg": 163.13534,
+      "view_elevation_deg": -53.920938,
+      "camera_direction_vehicle_xyz": [
+        -0.563574,
+        0.170847,
+        -0.808205
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 5.740507,
+      "sensitivity": {
+        "view_max_pairwise_deg": 83.016954,
+        "raw_point_jitter_max_delta_deg": 75.642651,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.161023,
+            0.253636
+          ],
+          "z_bounds": [
+            -0.879688,
+            -0.711175
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "66": {
+      "view_azimuth_deg": 173.707907,
+      "view_elevation_deg": -52.83261,
+      "camera_direction_vehicle_xyz": [
+        -0.600506,
+        0.066213,
+        -0.796874
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 6.697416,
+      "sensitivity": {
+        "view_max_pairwise_deg": 86.158885,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.067867,
+            0.1041
+          ],
+          "z_bounds": [
+            -0.897282,
+            -0.692283
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "67": {
+      "view_azimuth_deg": 1.488189,
+      "view_elevation_deg": -49.131005,
+      "camera_direction_vehicle_xyz": [
+        0.654111,
+        0.016994,
+        -0.756208
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 7.471591,
+      "sensitivity": {
+        "view_max_pairwise_deg": 92.392188,
+        "raw_point_jitter_max_delta_deg": 84.03711,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.020446,
+            0.036298
+          ],
+          "z_bounds": [
+            -0.857739,
+            -0.65506
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "68": {
+      "view_azimuth_deg": 6.875199,
+      "view_elevation_deg": -49.023069,
+      "camera_direction_vehicle_xyz": [
+        0.65104,
+        0.078499,
+        -0.754974
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 7.280207,
+      "sensitivity": {
+        "view_max_pairwise_deg": 92.299378,
+        "raw_point_jitter_max_delta_deg": 84.468905,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.083356,
+            0.113552
+          ],
+          "z_bounds": [
+            -0.851176,
+            -0.655546
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "69": {
+      "view_azimuth_deg": 12.26478,
+      "view_elevation_deg": -47.082242,
+      "camera_direction_vehicle_xyz": [
+        0.665406,
+        0.144654,
+        -0.732332
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 6.726502,
+      "sensitivity": {
+        "view_max_pairwise_deg": 95.099611,
+        "raw_point_jitter_max_delta_deg": 88.080684,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.136828,
+            0.195488
+          ],
+          "z_bounds": [
+            -0.816019,
+            -0.63981
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "70": {
+      "view_azimuth_deg": 21.194488,
+      "view_elevation_deg": -46.097272,
+      "camera_direction_vehicle_xyz": [
+        0.646531,
+        0.250701,
+        -0.720518
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 6.577547,
+      "sensitivity": {
+        "view_max_pairwise_deg": 95.742158,
+        "raw_point_jitter_max_delta_deg": 90.391951,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.267246,
+            0.323531
+          ],
+          "z_bounds": [
+            -0.780254,
+            -0.637337
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "71": {
+      "view_azimuth_deg": 29.987782,
+      "view_elevation_deg": -43.56292,
+      "camera_direction_vehicle_xyz": [
+        0.627615,
+        0.362175,
+        -0.689151
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 3.748558,
+      "sensitivity": {
+        "view_max_pairwise_deg": 15.230264,
+        "raw_point_jitter_max_delta_deg": 94.731032,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            0.288359,
+            0.446221
+          ],
+          "z_bounds": [
+            -0.72092,
+            -0.628758
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "72": {
+      "view_azimuth_deg": 34.355831,
+      "view_elevation_deg": -39.386333,
+      "camera_direction_vehicle_xyz": [
+        0.638054,
+        0.436163,
+        -0.634546
+      ],
+      "direct_hub_count": 2,
+      "registered_weak_hub_count": 2,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 3.86782,
+      "sensitivity": {
+        "view_max_pairwise_deg": 13.803151,
+        "raw_point_jitter_max_delta_deg": 3.013321,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            0.358073,
+            0.516051
+          ],
+          "z_bounds": [
+            -0.653351,
+            -0.590064
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "73": {
+      "view_azimuth_deg": 36.953462,
+      "view_elevation_deg": -36.114174,
+      "camera_direction_vehicle_xyz": [
+        0.645568,
+        0.485649,
+        -0.589396
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 3.794972,
+      "sensitivity": {
+        "view_max_pairwise_deg": 12.781775,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": false,
+          "ambiguous_z": false,
+          "y_bounds": [
+            0.408007,
+            0.560548
+          ],
+          "z_bounds": [
+            -0.604542,
+            -0.55511
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "74": {
+      "view_azimuth_deg": 38.739084,
+      "view_elevation_deg": -32.614136,
+      "camera_direction_vehicle_xyz": [
+        0.657012,
+        0.527102,
+        -0.538979
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES key incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 3.825409,
+      "sensitivity": {
+        "view_max_pairwise_deg": 116.412235,
+        "raw_point_jitter_max_delta_deg": 117.377779,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.517829,
+            0.596603
+          ],
+          "z_bounds": [
+            -0.552718,
+            -0.51263
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    },
+    "75": {
+      "view_azimuth_deg": 39.127648,
+      "view_elevation_deg": -30.268647,
+      "camera_direction_vehicle_xyz": [
+        0.669986,
+        0.54502,
+        -0.504055
+      ],
+      "direct_hub_count": 0,
+      "registered_weak_hub_count": 0,
+      "tracked_010_feature_count": 0,
+      "point_basis": "AXLES interpolated incl. hidden estimates",
+      "condition": "1000px centered pinhole, 0.56 track/wheelbase, best positive perspective branch",
+      "confidence": "conditional prior-only",
+      "own_fit_rmse_px": 3.769179,
+      "sensitivity": {
+        "view_max_pairwise_deg": 120.786329,
+        "raw_point_jitter_max_delta_deg": null,
+        "side_or_top_ambiguous": {
+          "ambiguous_y": true,
+          "ambiguous_z": false,
+          "y_bounds": [
+            -0.536208,
+            0.61123
+          ],
+          "z_bounds": [
+            -0.516657,
+            -0.480784
+          ]
+        },
+        "two_hub_gauge": false
+      },
+      "use_for_coverage": false
+    }
+  },
+  "evidence_status": "exploratory_recovery_replay",
+  "verified_replay_pair": false
+}

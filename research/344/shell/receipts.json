@@ -1,0 +1,118 @@
+[
+  {
+    "ticket": {
+      "job": "CV344-shell-dev1",
+      "utc": 1798777891.577478,
+      "deps": {
+        "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+        "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+        "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674",
+        "tools/contact342.py": "0b6c7c79ab4e59e6b7d13cd734e6aee4938f17317799b660b696468d0a9a9926",
+        "tools/print342.py": "873e4e8a93707aad705e4e130f513b13aeef18b13fa25b49d188ce531393532f",
+        "tools/skin342.py": "dfe962c4616e0ec8dc492b80736db09314676fb8e65c12c8b0567b9d7d3de890",
+        "tools/shell344.py": "666a40352bc86106d575477474616131d9560d367231fe58894b6b0e3746f5e7",
+        "tools/test_shell344.py": "35316ebfdbdcdb89e44ac22a5aa35ede67da9127a348c4f5d4ef09385356939f",
+        "research/344/protocol.md": "830fed76f78b4d3a763e6a8bc68d1e0dcdff7258fdc4a62c20a01cad4da832dc",
+        "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3"
+      },
+      "frames": [
+        0,
+        4,
+        9,
+        16,
+        22,
+        28,
+        33,
+        39,
+        45,
+        55,
+        63,
+        78,
+        84,
+        107
+      ],
+      "shutter": 0.79,
+      "observer": "342",
+      "threads": 1
+    },
+    "done": {
+      "seconds": 0.7313731249887496,
+      "peak_MiB": 202.3125,
+      "sha": {
+        "0": "3ce8dfafef3783c3f449dadf33b3dbd379a4af829f292bbdbcbd1d77d395aa36",
+        "4": "ea1e0cb8354c2cdef6b8b554e707ee06ade3c4a69eb32f8bcee3a565da998ebb",
+        "9": "68bf72326e8a5446652f93c5ea43dd670d19df438e70f438d3d80d87d0536600",
+        "16": "1836e5380b9931f894c33610faad670b19d9d330c9e0e2e16f32a9d0ab7a3dcc",
+        "22": "2e53b3b73b3d439ef97cf3830db5e98d9a42460f1cb6f5c32c7fe531cdb22bbe",
+        "28": "270085693030890dd8a34f05dec5ee52be2b2aeb799f74e697e139b08f00d66b",
+        "33": "ed6eb1fb32bf4b8e98f3fafcee61a92fde52d00d56103cd64ba9ddfd65b20052",
+        "39": "dda8c8946836498fee7743f42a7b63d1f39a1a999c1e766fc43196cb587df62b",
+        "45": "82d99710ec1b19e1fb9fee40fe36ca1ce5d3a99eecfeee73066a85c768f079de",
+        "55": "d0fee3f9a3066caf062915abc2e2ae03242bef99ab178af71b5c194fd5012822",
+        "63": "9dc368790afa239143c16bb4d210eccacdf218449d42ea22ad99b8307cbece72",
+        "78": "b55ae60f736c5542a10eaa01c940afad87e9b63b4f197e697d3e08891b0c2d9a",
+        "84": "e21f2ce8f55b275e7ca83ca5a11be151f4aad9b29091b1b7e35ad69c8951baa6",
+        "107": "e21f2ce8f55b275e7ca83ca5a11be151f4aad9b29091b1b7e35ad69c8951baa6"
+      }
+    },
+    "verdict": "退回，后段车顶拉长"
+  },
+  {
+    "ticket": {
+      "job": "CV344-shell-dev2",
+      "utc": 1798777920.2263758,
+      "deps": {
+        "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+        "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+        "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674",
+        "tools/contact342.py": "0b6c7c79ab4e59e6b7d13cd734e6aee4938f17317799b660b696468d0a9a9926",
+        "tools/print342.py": "873e4e8a93707aad705e4e130f513b13aeef18b13fa25b49d188ce531393532f",
+        "tools/skin342.py": "dfe962c4616e0ec8dc492b80736db09314676fb8e65c12c8b0567b9d7d3de890",
+        "tools/shell344.py": "29c7014e521d7536fb58072aa652a91d184fae958c1c8f9d252afa3ebeae9b45",
+        "tools/test_shell344.py": "6904c03d9c6e9539d5537cfe148b0422ffea2a6c59fc8fc73385b53d061e6335",
+        "research/344/protocol.md": "830fed76f78b4d3a763e6a8bc68d1e0dcdff7258fdc4a62c20a01cad4da832dc",
+        "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3"
+      },
+      "frames": [
+        0,
+        4,
+        9,
+        16,
+        22,
+        28,
+        33,
+        39,
+        45,
+        55,
+        63,
+        78,
+        84,
+        107
+      ],
+      "shutter": 0.79,
+      "observer": "342",
+      "threads": 1
+    },
+    "done": {
+      "seconds": 0.7301725420402363,
+      "peak_MiB": 203.015625,
+      "sha": {
+        "0": "c7a9865465885ee7e54fa9bf6a2d87995054eca66c8e44ba0947580473d42c40",
+        "4": "5b5964ffda45ec630dd8cbbf095a8d832c027dedb58319b76a5edeb4c3c77a76",
+        "9": "2ab559eb830763e93eb8da7a6bdef62690f567c5f40f8ef740e01852107ad0a2",
+        "16": "0c9111e3ed2d373bad1e2e3d2191e16a95e93094b9bda50c330d3b3206367846",
+        "22": "def2d6075def671a8ee8ef6ea87e10f6fb4285e77c344c105e25c6a6ca342307",
+        "28": "733fed5dea1e97c6a0206d757d1d816743479ed01b4bcc870dbaabd4d6000795",
+        "33": "e08518e75fb84ae0bdc15a307ad45e3612260d051f4f22fd6138f21b7bcf26c9",
+        "39": "e9fc12dd5efac5a40880ea2c53cb58376c1ed168d28cac3f0f9fa9ff0d7fab85",
+        "45": "e7e362eb7c7431b1024e9ec6374a75c8546f031ae4e5f75363a2abdb4dea0002",
+        "55": "f80105c7e334030c37aa32df14e192ad9c2a238e9652037c2b6d92668d035c00",
+        "63": "1687aa9171e0897a4573a41116d697f676d195e5620bc1d3d1be8698cc665ddc",
+        "78": "9ce7fe817320a25b872617b82ddb0308ad22418bcc10652dbdd582059c646498",
+        "84": "b9a4ad0b6dda0d44c22250db9e5c24d3d18ea8acfb39984f4c59e9600472bbbf",
+        "107": "b9a4ad0b6dda0d44c22250db9e5c24d3d18ea8acfb39984f4c59e9600472bbbf"
+      }
+    },
+    "verdict": "车体交主镜复核"
+  }
+]

@@ -1,0 +1,39 @@
+--- a/tools/damage337.py
++++ b/tools/damage337.py
+@@ -114,8 +114,8 @@
+     top = int(ya - 39. * g) - 2
+     bottom = int(nodes[:, 1, 1].max() + 7)
+     region = np.s_[top:bottom, left:right]
+-    # Sample at four positions per camera pixel. Sampling the delta keeps the
+-    # undisturbed plate crisp outside the bends, including foreground water.
++    # Sample at four positions per camera pixel. The optical pass independently
++    # integrates coverage and the folded replacement, preserving the source outside it.
+     j, i = np.mgrid[0:(bottom-top)*2, 0:(right-left)*2].astype(F)
+     x, y = left + .5 * i - .25, top + .5 * j - .25
+     u = interp(x, [xa, xb, xc], [0., 50., 100.])
+@@ -186,14 +186,18 @@
+     polish = np.clip(facing * (20. + 68. * scuff) * wear, 0., 92.)
+     glass += polish[..., None] * STEEL
+     moved += (glass - moved) * (pane * opening * broken)[..., None]
+-    # Preserve bright, low-chroma mist in the foreground. Apply the lens
+-    # footprint only to the extra radiance before returning to native pixels.
++    # Preserve bright, low-chroma mist in the foreground. Filter premultiplied
++    # colour and coverage together. Filtering the difference instead would
++    # put the old high-frequency, straight trim back across the open window.
+     water = ramp((base[:, :, 1] - 35.) / 26.) * ramp((18. - np.ptp(base, axis=2)) / 12.)
+     water *= ramp((v - .8) / 4.)
+-    alpha = support * (1. - water)
+-    delta = (moved - base) * alpha[..., None]
+-    delta = cv2.GaussianBlur(delta, (0, 0), .94)
++    changed = ramp((abs(shift) + abs(shear)) / .65 + broken * pane * opening
++                   + load * coat * ramp(abs(slope) * .5))
++    alpha = support * (1. - water) * changed
++    covered = np.dstack((moved * alpha[..., None], alpha))
++    covered = cv2.GaussianBlur(covered, (0, 0), .94)
+     patch = b[reg]
+-    delta = cv2.resize(delta, patch.shape[1::-1], interpolation=cv2.INTER_AREA)
+-    out[reg] = np.clip(np.rint(patch + delta), 0., 255.).astype(np.uint8)
++    native = cv2.resize(covered, patch.shape[1::-1], interpolation=cv2.INTER_AREA)
++    result = patch * (1. - native[..., 3:]) + native[..., :3]
++    out[reg] = np.clip(np.rint(result), 0., 255.).astype(np.uint8)
+     return out

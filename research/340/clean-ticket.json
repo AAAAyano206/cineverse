@@ -1,0 +1,11 @@
+{
+ "id": "CV340-clean-01",
+ "utc": 1798774435.480351,
+ "provider": "image_gen",
+ "requests": 1,
+ "input": {
+  "../339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+  "protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+  "clean-prompt.txt": "318e00f225386bcb25adde8605c1d9068269f9cb7aedbded7f569d6894b77fd0"
+ }
+}

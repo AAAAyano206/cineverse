@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雨线 · 镜头对照</title>
+<style>
+:root{color-scheme:dark;font:15px/1.55 system-ui,sans-serif;color:#e8efee;background:#0c1013}
+body{max-width:1140px;margin:0 auto;padding:18px clamp(12px,3vw,34px) 34px}
+header,.strip{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{justify-content:space-between;margin:3px 0 16px}
+h1{font-size:23px;margin:0;font-weight:550}
+h1 span{color:#a6c4c5;font:12px ui-monospace,monospace;letter-spacing:.16em;margin-right:12px}
+video{width:100%;max-height:65vh;aspect-ratio:16/9;display:block;background:black;object-fit:contain}
+button,a{cursor:pointer;background:#182025;border:1px solid #33434c;border-radius:6px;font:inherit;color:#dae5e8;padding:7px 13px;text-decoration:none}
+button:hover,a:hover{border-color:#9abec3}
+button[aria-pressed="true"]{background:#b3e4d8;color:#102922;border-color:#b3e4d8}
+#note{min-height:24px;margin:10px 0;color:#a8bec4}#time{font:15px ui-monospace,monospace;font-variant-numeric:tabular-nums;color:#b3e4d8}
+#shots{margin-top:16px;padding-top:16px;border-top:1px solid #344046}
+#shots button{text-align:left;flex:1 1 190px}
+small{color:#a8bec4}#error{color:#ffc884}
+@media(max-width:520px){body{font-size:14px}#shots button{flex-basis:42%}h1 span{display:none}}
+</style>
+<header><h1><span>CINEVERSE</span>雨线 · 镜头对照</h1><output id="time">F000</output></header>
+<video id="player" controls playsinline preload="metadata" aria-label="雨线研究样片"></video>
+<p id="error" role="alert" hidden>当前副本缺少这条本地素材。可播放下方标有“公开”的片段。</p>
+<p id="note"></p>
+<section class="strip" aria-label="逐帧与变速">
+<button id="prev">← 前帧</button><button id="next">后帧 →</button>
+<button id="slow">半速</button><button id="normal">原速</button>
+<span id="cues" class="strip"></span><a id="direct">打开 MP4 ↗</a>
+</section>
+<nav class="strip" id="shots" aria-label="选择版本"></nav>
+<p><small>同一镜头切换版本时保留源帧位置。← → 逐帧，空格播放或暂停。原速指文件自身时钟。受限素材仅在有相应文件的授权工作区可看。</small></p>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), video=$('player')
+const local='../../.local/'
+const films=[
+ ['340 · 尾向返工 · 公开','Cineverse-Rainline-340.mp4','rear',24,0,'4.5 秒 · 独立后方机位。银车先离开，蓝车倒扣滑停。检查轮圈、顶边和最后一秒。',[8,50,84,107]],
+ ['337 · 双车修订',local+'b337/revision/Cineverse-Rainline-337.mp4','roll',24,0,'9 秒 · 保留原声。看离地、落顶、滑行和近侧门框留下的折痕。',[47,58,76,99,207]],
+ ['010 ／ 337 · 并排',local+'b337/compare/Rainline-010-vs-337.mp4','roll',8,40,'22 秒 · 左旧右新。截取 F40 至 F215，逐帧按三分之一速度播放，静音。',[47,58,76,99,207]],
+ ['338 · 实车短轨',local+'b338/repair.mp4','scan',24,0,'6 秒 · 三个开发视角各自重建短距离运镜，实车静止，静音。',[0,48,87,88]],
+ ['010 · 双车基线',local+'010/screening/Cineverse-Rainline-010.mp4','roll',24,0,'9 秒 · 用这一版对照原有双车动作与质感。',[47,58,76,99,207]],
+ ['136 · 上批试印',local+'b136/delivery/tagged/Rainline-136.mp4','roll',24,0,'9 秒 · 旧顶轨和底面修复试印，旧审片未通过。',[47,58,76,99,207]],
+ ['340 · 尾向初版',local+'b340/render/Cineverse-Rainline-340.mp4','rear',24,0,'4.5 秒 · 原盲审退回的版本。和返工版同帧对看车轮与接地。',[8,50,84,107]],
+ ['036 · 物理预演 · 公开','../036/runout.mp4','previs',24,0,'7 秒 · 早期单车预演，单独检查接触时序。',[]]
+]
+let active, rate=1
+function btn(name,action){const b=document.createElement('button');b.textContent=name;b.onclick=action;return b}
+function frame(){
+ const f=Math.floor(video.currentTime*active[3]+.001)
+ return active[4]+(Number.isFinite(video.duration)?Math.min(f,Math.round(video.duration*active[3])-1):f)
+}
+function seek(f){
+ if(!Number.isFinite(video.duration))return
+ video.pause()
+ const fps=active[3]
+ const index=Math.max(0,Math.min(f-active[4],Math.round(video.duration*fps)-1))
+ video.currentTime=(index+.1)/fps
+}
+function choose(i){
+ const next=films[i], keep=active&&active[2]===next[2]&&video.readyState>0
+ const pos=keep?frame():next[4]
+ video.pause();active=next;$('error').hidden=true
+ Array.from($('shots').children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ $('note').textContent=next[5];$('direct').href=next[1]
+ $('cues').replaceChildren(...next[6].map(f=>btn('F'+f,()=>seek(f))))
+ video.onloadedmetadata=()=>{video.playbackRate=rate;seek(pos)}
+ video.src=next[1];video.load()
+}
+video.onerror=()=>{$('error').hidden=false}
+video.ontimeupdate=()=>{
+ let f=frame()
+ if(video.ended)f=active[4]+Math.round(video.duration*active[3])-1
+ $('time').textContent='F'+String(f).padStart(3,'0')+' · '+video.currentTime.toFixed(2)+' s'
+}
+$('prev').onclick=()=>seek(frame()-1);$('next').onclick=()=>seek(frame()+1)
+$('slow').onclick=()=>video.playbackRate=rate=.5
+$('normal').onclick=()=>video.playbackRate=rate=1
+document.onkeydown=e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target===video)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(frame()+(e.key==='ArrowRight'?1:-1))}
+ if(e.code==='Space'&&e.target===document.body){e.preventDefault();video.paused?video.play():video.pause()}
+}
+films.forEach((f,i)=>$('shots').append(btn(f[0],()=>choose(i))))
+choose(location.hash==='#337'?1:0)
+</script>
+</html>

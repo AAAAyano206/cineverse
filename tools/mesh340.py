@@ -171,15 +171,32 @@ class Vehicle:
                 # stationary hub and outer rim photographed in the source.
                 theta=np.arctan2(h,u*co-v*si)
                 stop=1.-float(smooth((m['v']-.45)/6.4))
-                notch=np.cos(5.*theta+.63-.38*rad)
-                gap=smooth((notch+.07-.36*rad)*2.1)
-                bevel=np.exp(-((notch+.08-.36*rad)/.27)**2)
-                band=smooth((rad-.28)/.17)*smooth((.87-rad)/.14)
-                light=.57+.43*(v*.44+.57)
-                detail=138.+29.*light-94.*gap+16.*bevel-13.*np.cos(theta-.4)
-                detail-=26.*np.exp(-((rad-.855)/.046)**2)
-                detail+=9.*np.cos(theta*2+.74)*np.sin(rad*13.2)
-                sample+=(detail[...,None]-sample)*(.53*band*stop)[...,None]
+                # A recessed disk seen through five split castings. The
+                # disc is set back in screen space. The key light and
+                # caliper stay fixed in the frame as the castings move.
+                rotor=np.hypot(u-.113,v)
+                disk=38.+(32.+5.*np.cos(133.*rotor)+17.*v)*smooth((.715-rotor)/.045)
+                disk+=26.*np.exp(-((rotor-.691)/.015)**2)
+                disk-=22.*smooth((u-.23)/.08)*smooth((.34-np.abs(v+.09))/.06)
+                wave=5.*theta+.63-.38*rad
+                arc=np.arccos(np.clip(np.cos(wave),-1.,1.))/5.*rad
+                fork=.118*smooth((rad-.35)/.57)
+                edge=np.abs(arc-fork)-(.134-.079*rad)
+                spoke=smooth((.024-edge)/.045)
+                ridge=np.exp(-((edge+.022)/.02)**2)
+                side=np.sin(wave)*np.sign(arc-fork)
+                light=152.+22.*v-16.*u+8.*np.cos(2*theta+.74)
+                alloy=light+ridge*(37.-53.*side)-26.*side
+                detail=disk+spoke*(alloy-disk)
+                detail+=(light-45.-detail)*smooth((.35-rad)/.06)
+                bolt=np.hypot(rad-.232,arc)
+                detail-=76.*smooth((.063-bolt)/.035)
+                detail+=62.*smooth((.035-bolt)/.018)
+                detail+=(126.+v*46.-detail)*smooth((rad-.816)/.093)
+                detail+=39.*np.exp(-((rad-.906)/.021)**2)
+                detail-=36.*np.exp(-((rad-.852)/.025)**2)
+                band=smooth((rad-.145)/.052)*smooth((.973-rad)/.067)
+                sample+=(detail[...,None]-sample)*(.79*band*stop)[...,None]
                 total+=sample/3
             cov=smooth((.99-rad)/.16)*smooth((rad-.09)/.09)
             area=tex[int(y.min()):int(y.max())+1,int(x.min()):int(x.max())+1]

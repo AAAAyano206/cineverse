@@ -93,9 +93,43 @@ def shade(b,m,p,scale,silver=False):
     else:
         # Contact darkening about the roof and a softer shadow cast by the trunk.
         x1=(x-29.);a=.94*x1-.34*y;c=.34*x1+.94*y
-        shadow=.74*np.exp(-.5*((a/291.)**2+((c-6.)/24.)**2))
-        shadow+=.52*np.exp(-.5*(((x+94.)/422.)**2+((y+.12*x+38.)/75.)**2))
+        shadow=.54*np.exp(-.5*((a/178.)**2+((c-4.)/19.)**2))
+        shadow+=.51*np.exp(-.5*(((x+94.)/405.)**2+((y+.12*x+38.)/73.)**2))
     return (b*(1.-lift(np.minimum(.91,shadow)))[...,None]).clip(0,255).astype('uint8')
+
+def loaded_edge(b,mask,center,scale,tex,m):
+    # The pinched rear corner and the bent side rail sit at different
+    # image heights. Follow their projected lower contour, leaving the
+    # overhanging trunk clear. Measure the water lip normal to that edge.
+    x0,x1=max(0,int(center[0]-192*scale)),min(W,int(center[0]+395*scale))
+    y0,y1=max(0,int(center[1]-154*scale)),min(H,int(center[1]+56*scale))
+    bottom=H-1-np.argmax(mask[::-1,x0:x1]>.53,axis=0)
+    x=(np.arange(x0,x1,dtype=F)-center[0])/scale
+    y=(np.arange(y0,y1,dtype=F)[:,None]-bottom)/scale
+    foot=np.exp(-.5*((x+9)/69.)**2)+.85*np.exp(-.5*((x-191)/76.)**2)
+    pressure=foot*smooth((x+185.)/80.)*smooth((380.-x)/85.)
+    grit=tex[y0:y1,x0:x1]
+    occl=.82*np.exp(-np.maximum(y,0.)/5.4)*pressure
+    speed=m['v']/14.
+    water=np.exp(-((y-6.-.12*grit-2.*np.sin(x*.07))/1.65)**2)*pressure
+    glint=water*(17.+speed*28.)*np.clip(.61+.074*grit,.04,1.15)
+    roi=b[y0:y1,x0:x1]
+    roi[:]=np.clip(roi*(1.-occl[...,None])+glint[...,None],0,255).astype('uint8')
+
+def wet_air(b,f,center,scale,mask,fx):
+    # Diffuse the achromatic portion of the splashes before compositing.
+    # Outside the silhouette the narrower pass retains a few sharp drops.
+    if f>=84:return
+    base=b.copy()
+    fx.apply(b,f,center,scale,mask)
+    y0=max(0,int(center[1]-396*scale))
+    x1=min(W,int(center[0]+330*scale))
+    out=b[y0:,:x1]
+    visible=1.-mask[y0:,:x1]
+    light=np.minimum.reduce(cv2.subtract(out,base[y0:,:x1]),axis=2).astype(F)
+    cloud=blur(light,8.3,3.9)
+    delta=.65*(cloud*visible-light)
+    out[:]=np.clip(np.rint(out+delta[...,None]),0,255).astype('uint8')
 
 class Scene:
     def __init__(self):
@@ -126,6 +160,7 @@ class Scene:
         b=street_reflection(b,refl,rm,tex,m,.56)
         b=shade(b,m,center,scale)
         car,mask,inv=self.blue.draw(m)
+        loaded_edge(b,mask,center,scale,tex,m)
         # A moving reflection of broad treetop light across the painted
         # door and trunk. Driven by world travel, fixed when the car stops.
         x=self.road.x;y=self.road.y
@@ -134,7 +169,7 @@ class Scene:
         car=np.rint(car*lift(gleam)[...,None]).clip(0,255).astype('uint8')
         b=composite(b,car,mask)
         if fx is not None:
-            fx.apply(b,f,center,scale,mask)
+            wet_air(b,f,center,scale,mask,fx)
         # A light intermittent wet-road stipple survives the last second,
         # when the vehicle, the friction particles and camera are at rest.
         rng=np.random.default_rng(72210+f)

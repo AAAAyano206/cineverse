@@ -6,6 +6,12 @@
 
 [五分钟交付路线与 42 项技术取舍](docs/plan.md) · [阶段验收](docs/gates.md) · [研究台账](research/ledger.md)
 
+## 337–340 · 九秒双车修订与独立尾向滑停
+
+[播放尾向滑停，4.5 秒有声](research/340/Cineverse-Rainline-340.mp4) · [离线审片页](research/340/watch.html) · [双车九秒修订和慢放](research/337/README.md) · [实车六秒短轨](research/338/README.md) · [新建参考](research/339/README.md) · [尾向返工和检查](research/340/README.md)
+
+337 从两轮离地开始处理轮面、接触火花和受压后的门框。独立审片能看出折痕持续，落顶火光仍显突兀。340 用新车和新机位单独渲染倒扣后的滑停，车顶承重观感仍未通过。各条样片独立计时，不能合并计算合格片长。公开副本可直接播放 340。基于受限旧片和实车数据的影片仅在授权工作区可见。公开复核运行 `python3 -B tools/check340.py`。
+
 ## 137–336 · 翻车失真提前定位到 F47
 
 [200 项报告](research/336/README.md) · [逐项结果](research/336/index.json) · [连续帧原判](research/336/joint/A-sealed.md) · [六组匿名对照](research/336/joint/B-sealed.md) · [本地审片台](research/336/review.html)

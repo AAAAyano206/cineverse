@@ -84,9 +84,9 @@ def measure(_):
     add(204,gap<=.40 and turn<=8,m=gap,deg=turn)
     e,r,q,u,ok=np.vstack(tracks).T
     hi=e[q==2];lo=e[q<2]
-    add(205,min(len(hi),len(lo))>=100 and np.median(lo)-np.median(hi)>=.25,high_px=np.median(hi),other_px=np.median(lo),n=[len(hi),len(lo)])
-    q90=percentile(e[ok==1],90);add(206,q90<=1,p90_px=q90,n=int(ok.sum()))
-    add(207,np.median(r)-np.median(e)>=.1,optical_px=np.median(e),radial_px=np.median(r),n=len(e))
+    add(205,min(len(hi),len(lo))>=100 and np.median(lo)-np.median(hi)>=.25,high_px=np.median(hi),other_px=np.median(lo),count=[len(hi),len(lo)])
+    q90=percentile(e[ok==1],90);add(206,q90<=1,p90_px=q90,count=int(ok.sum()))
+    add(207,np.median(r)-np.median(e)>=.1,optical_px=np.median(e),radial_px=np.median(r),count=len(e))
     inner=np.median(e[u<72]);outer=np.median(e[u>=72]);add(208,outer<=1.25*inner,inner_px=inner,outer_px=outer)
     normals=[];floor=[]
     for c in cams:
@@ -99,8 +99,8 @@ def measure(_):
             err=abs(D@v-w[:,1]);mask=err<=np.percentile(err,75)
         normals.append(np.degrees(np.arctan(np.linalg.norm(v[:2]))));floor.append(v[2]+c0[1])
     a=percentile(normals,90);gap=percentile(floor,90)-percentile(floor,10)
-    add(209,a<=8,p90_deg=a,n=len(floor));add(210,gap<=.15,p10_p90_m=gap,median_m=np.median(floor))
-    a=percentile(drift,90);add(211,a<=.05,p90_m=a,median_m=np.median(drift),n=len(drift))
+    add(209,a<=8,p90_deg=a,count=len(floor));add(210,gap<=.15,p10_p90_m=gap,median_m=np.median(floor))
+    a=percentile(drift,90);add(211,a<=.05,p90_m=a,median_m=np.median(drift),count=len(drift))
     return dict(rounds=bk.rows)
 if __name__=='__main__':study('calibration',__file__,measure,187,sys.argv[1],[ROOT/'tools/questions336.py'])
 

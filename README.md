@@ -6,6 +6,12 @@
 
 [五分钟交付路线与 42 项技术取舍](docs/plan.md) · [阶段验收](docs/gates.md) · [研究台账](research/ledger.md)
 
+## 137–336 · 翻车失真提前定位到 F47
+
+[200 项报告](research/336/README.md) · [逐项结果](research/336/index.json) · [连续帧原判](research/336/joint/A-sealed.md) · [六组匿名对照](research/336/joint/B-sealed.md) · [本地审片台](research/336/review.html)
+
+近侧双轮刚离地时，轮圈发白和悬空感已经明显。独立实车样本上，四机位融合在 27 个留出视角中有 25 个降低中心区误差，六组盲排仍由实拍全部胜出。没有同车底面和受力证据。010 保留为失败基准，合格 0 秒。运行 `python3 -B tools/check336.py` 复核公开记录。
+
 ## 037–136 · 回到《雨线》，九秒试印未胜过 010
 
 [100 项研究报告](research/136/README.md) · [逐项索引](research/136/index.json) · [两轮匿名审片](research/136/history/sealed.md) · [整镜原判](research/136/screen/sealed.md) · [母版与播放版](research/136/screen/final/validation.json)

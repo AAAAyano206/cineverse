@@ -1,0 +1,141 @@
+{
+ "groups": {
+  "calibration": [
+   {
+    "run": "repair",
+    "s": 1.844,
+    "ok": true
+   },
+   {
+    "run": "trial",
+    "s": 1.75,
+    "ok": false,
+    "error": "TypeError"
+   },
+   {
+    "run": "replay",
+    "s": 1.76,
+    "ok": true
+   }
+  ],
+  "visibility": [
+   {
+    "run": "trial",
+    "s": 3.858,
+    "ok": true
+   },
+   {
+    "run": "replay",
+    "s": 3.864,
+    "ok": true
+   }
+  ],
+  "rebuild": [
+   {
+    "run": "trial",
+    "s": 4.471,
+    "ok": true
+   },
+   {
+    "run": "replay",
+    "s": 4.462,
+    "ok": true
+   }
+  ],
+  "light": [
+   {
+    "run": "trial",
+    "s": 4.787,
+    "ok": true
+   },
+   {
+    "run": "replay",
+    "s": 4.753,
+    "ok": true
+   }
+  ],
+  "support": [
+   {
+    "run": "trial",
+    "s": 0.009,
+    "ok": true
+   },
+   {
+    "run": "replay",
+    "s": 0.009,
+    "ok": true
+   }
+  ],
+  "joint": [
+   {
+    "run": "trial",
+    "s": 0.554,
+    "ok": true
+   },
+   {
+    "run": "replay",
+    "s": 0.546,
+    "ok": true
+   }
+  ],
+  "stage": [
+   {
+    "run": "repair",
+    "s": 8.2413,
+    "ok": false
+   },
+   {
+    "run": "replay",
+    "s": 10.6954,
+    "ok": true
+   },
+   {
+    "run": "trial",
+    "s": 0.3515,
+    "ok": false
+   }
+  ],
+  "pose": [
+   {
+    "run": "measure",
+    "s": 3.897298,
+    "error": "KeyError: 64",
+    "ok": false,
+    "receipt": "be276e88d04925f1a55137e67ce5b550ed3fdcdfea715482bb917b81cdc32c1a"
+   },
+   {
+    "run": "retry",
+    "s": 4.009213,
+    "error": "IndexError: list index out of range",
+    "ok": false,
+    "receipt": "709eb57e49f6fc5bcedcdac0d21723e975d1629fa0a1c474311dc1556e088ad8"
+   },
+   {
+    "run": "replay",
+    "s": 4.122174,
+    "error": null,
+    "ok": true,
+    "receipt": "f75ef9ec4f2bfe1c4baef5c65500a4f32a2e1aa221c60bf0d7a6f247808e8db4"
+   }
+  ],
+  "media": [
+   {
+    "s": 6.906,
+    "ok": true,
+    "run": "trial"
+   },
+   {
+    "s": 6.939,
+    "ok": true,
+    "run": "replay"
+   }
+  ]
+ },
+ "wall_s_sum": 77.82888,
+ "attempts": 21,
+ "failed": 5,
+ "gpu": 0,
+ "model_generation": 0,
+ "charged_generation": 0,
+ "agent_tokens": null
+}

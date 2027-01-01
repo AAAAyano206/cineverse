@@ -1,0 +1,1214 @@
+{
+ "questions": {
+  "137": {
+   "question": "006 是否提升了整镜暗部，而非只改车体？",
+   "decision": "006 先抬亮了本窗两处背景，车内亮度须用 Full 复核。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "138": {
+   "question": "轮毂泛白能归于后期硬剪切吗？",
+   "decision": "存在后期硬白增量，追查首个超限版。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "139": {
+   "question": "006 给蓝漆单独加重蓝偏了吗？",
+   "decision": "不能用单独增强蓝漆解释 006 的颜色变化。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "140": {
+   "question": "006 的高光柔化是否给灯外溢边？",
+   "decision": "灯外比值不足以把边缘柔化归给 006 的灯晕。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "141": {
+   "question": "007B 是否使灯端/近侧轴距的屏幕比明显变大？",
+   "decision": "007B 扩大 F40 的近侧屏幕灯端比例，作为比例后期正例。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "142": {
+   "question": "007B 的近侧轴距改变是否只是同向镜移？",
+   "decision": "007B 轴距缩放不是共同镜移，宜拆开车宽和纵向缩短。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "143": {
+   "question": "007B 拉宽前脸时是否也显著增大近侧轮辋的垂直径？",
+   "decision": "垂径变化未超人工误差，禁止把形变视为整体放大。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "144": {
+   "question": "007B 的局部形变是否拖弯黄线？",
+   "decision": "本检测未足够复现弯折，保留历史 F64 判词，禁用画面未见误差的结论。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "145": {
+   "question": "008R 的 F52–68 自然外轮廓回归，是否已存在于 008C 的 F52 退出宽度修正中？",
+   "decision": "轮缘邻域回归已在 008C 出现，归于宽度修正退出。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "146": {
+   "question": "008R 在落顶附近是否引入整体下沉？",
+   "decision": "008R 引入局部整车下沉，不能用该位移当作 Full 接地点。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "147": {
+   "question": "008R 去掉表面描边后，是否确实减少门腰附近的双亮脊？",
+   "decision": "F73 的去描边变化没有跨过锚点误差，亮脊不单独作为损伤证据。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "148": {
+   "question": "空中出现的轮毂亮白比起飞前已经在 Full 里增强了吗？",
+   "decision": "亮白局部对比的增强在 Full 已有，优先返回源前。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "149": {
+   "question": "007B 插值是否抹掉了轮毂可见的细辐条纹理？",
+   "decision": "禁止单凭 007B 插值解释轮毂细纹不足。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "150": {
+   "question": "腾空后蓝漆平整感是否和 006 涂平高频的假设相符？",
+   "decision": "不能把腾空时的局部平整感归为 006 选择性软化。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "151": {
+   "question": "底盘细节不清是否仅因为整体过暗？",
+   "decision": "未同时量到提高跨度和持续低细纹，暗部与原有纹理损失仍不可分。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "152": {
+   "question": "010 在旧段的镜头响应能扩大玻璃与蓝漆的有色分离吗？",
+   "decision": "010 增加了开场两样区的颜色分离，保留作摄影对照。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "153": {
+   "question": "疑似轮廓跳变已经出现在 Full 的 F43–F46 吗？",
+   "decision": "未找到跨版本一致且超门槛的轮廓跳变；保留透视、遮挡和颜色掩码混淆。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "154": {
+   "question": "008R 是否改变了落顶时银车显露带的已有像素？",
+   "decision": "008 分支确实改动了银车候选显露带，优先核实遮挡外观。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "155": {
+   "question": "清楚的火花样暖亮突起是否由 007B 增加？",
+   "decision": "暖亮变化可定位 007B 特效，禁用作摩擦证据。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "156": {
+   "question": "较浅的障碍在 Full 中就已经可以在前轮邻域定位吗？",
+   "decision": "Full 存在前轮邻近的亮块弱读数；保留遮挡与实际接触未知。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "157": {
+   "question": "前轮相对后轮的抬升是否到 007B 才出现？",
+   "decision": "前轮相对后轮的画面上抬已见于 Full 与 006，不能归给 007B。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "158": {
+   "question": "落顶处是否存在与混合反光分离的稳定投影边界？",
+   "decision": "010 未得到连续两个清楚的顶缘截面，停止用阴影判接触。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "159": {
+   "question": "F70 后 009C 的新差异是否集中在近侧车窗处理区？",
+   "decision": "009C 近窗区增量未越过阈值，不能单凭局部涂层判断折痕。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "160": {
+   "question": "010 在 F40–75 可见的变化以整镜光学为主吗？",
+   "decision": "背景响应没跨过冻结门槛，整镜 Lens 的处理边界按源代码保留。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "161": {
+   "question": "抬高对比度即可让远侧轮点与上排同样可定位吗？",
+   "decision": "归一对比后仍有远侧观察不足，缺测轮点不得拿来约束物理。",
+   "source": "stage/results.json",
+   "level": "单次完整输出"
+  },
+  "162": {
+   "question": "固定校准、四轮矩形刚体能否重投影旧轴点？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "163": {
+   "question": "强制全窗共享一个焦距会不会造成能分辨的跨帧代价？",
+   "decision": "通过局部假设",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "164": {
+   "question": "消去车辆姿态后，轮位正交约束能否独立标定唯一焦距？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "165": {
+   "question": "主点漂移会不会让相机相对车的方向变化失格？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "166": {
+   "question": "单凭轮距/轴距经验范围能否稳定车体视向？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "167": {
+   "question": "透视平面轮组能否排除镜像型竞争姿态？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "168": {
+   "question": "线性补点会不会夸大时序证据密度？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "169": {
+   "question": "已知相机与尺寸时，三轮能否唯一重建第四轮？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "170": {
+   "question": "原始轮心能否原坐标套到后期 010？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "171": {
+   "question": "早段只看同侧两轮能不能确定车向？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "172": {
+   "question": "单目轮心能否确定实车尺寸和相机距离？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "173": {
+   "question": "早段刚性轮面通过转动后是否能解释车轮的真实投影高度？",
+   "decision": "通过局部假设",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "174": {
+   "question": "原 AXLES 条件解能否预测另行标出的较清楚 010 轮心？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "175": {
+   "question": "障碍窗口 F42–44 能否借单向光流守住前轮身份？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "176": {
+   "question": "轴点位置处于图像中能否当作车辆自可见？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "177": {
+   "question": "允许固定模式的悬架高差，会不会把透视残差改善到能解释真实读数？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "178": {
+   "question": "前后轮距不同能不能解释轴点的透视矛盾？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "179": {
+   "question": "轮位旁另加风挡非共面特征能否破除早段姿态歧义？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "180": {
+   "question": "固定最大单位步转角能不能保留低误差分支和单调翻面？",
+   "decision": "通过局部假设",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "181": {
+   "question": "缺帧时按相邻刚体姿态桥接能否预测真实轮心？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "182": {
+   "question": "正式车身视向下能否排除另一侧、车顶与底盘面标签的翻转？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "183": {
+   "question": "误差门能否拦截被交换的轮标签？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "184": {
+   "question": "相机相对车轨迹能否区分摄影机运动与车辆世界运动？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "185": {
+   "question": "在标点误差内方向仍会不会大范围游移？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "186": {
+   "question": "独立可辨数据是否已经足够给出覆盖角度？",
+   "decision": "未满足条件",
+   "source": "pose/results.json",
+   "level": "单次完整输出"
+  },
+  "187": {
+   "question": "光轴交点能代表轨道中心吗",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "188": {
+   "question": "尺度单位是否至少比十倍误读更自洽",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "189": {
+   "question": "可以把深度当径向距离吗",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "190": {
+   "question": "相机矩阵作为世界到相机能否等效",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "191": {
+   "question": "可以忽略相机坐标上下及前后方向转换吗",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "192": {
+   "question": "只转前后而镜像竖向会否被深度排除",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "193": {
+   "question": "只用旋转能维持邻视图一致性吗",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "194": {
+   "question": "能否忽略相邻机位的旋转",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "195": {
+   "question": "固定第一张焦距是否足够",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "196": {
+   "question": "可用图像几何中心代替光心吗",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "197": {
+   "question": "忽略主点半像素项有可辨误差吗",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "198": {
+   "question": "交换深度图上下方向是否可辨",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "199": {
+   "question": "深度与彩色帧错一开发机位可否检出",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "200": {
+   "question": "姿态早一机位能否检出",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "201": {
+   "question": "最长采样间隔是否仍适合当等间隔时钟",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "202": {
+   "question": "相邻开发机位平移可否近似等速",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "203": {
+   "question": "全部朝向能否直接当平视",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "204": {
+   "question": "前后起终点是否构成足够小的闭环",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "205": {
+   "question": "高置信深度是否提高光流几何一致性",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "206": {
+   "question": "遮挡筛除后能否直接定位亚像素细节",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "207": {
+   "question": "光流是否也支持光轴解释",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "208": {
+   "question": "能否假设画面边缘与中间同精度",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "209": {
+   "question": "地面能否提供统一重力方向旁证",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "210": {
+   "question": "单一地平面跨开发段是否可信",
+   "decision": "达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "211": {
+   "question": "同一视线像素的深度漂移能否压在车体细节尺度内",
+   "decision": "未达到本项条件",
+   "source": "calibration/results.json",
+   "level": "双次输出一致"
+  },
+  "212": {
+   "question": "投影落入画面能直接授予可见性吗？",
+   "decision": "入画后仍须核对深度",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "213": {
+   "question": "仅排掉前方遮挡足够吗？",
+   "decision": "保留自由空间检验",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "214": {
+   "question": "两端最高置信能替代跨机位深度核对吗？",
+   "decision": "高置信仍须跨机位核对",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "215": {
+   "question": "两端都落在车身范围能证明同一层吗？",
+   "decision": "同属车身范围仍可能跨层",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "216": {
+   "question": "朝向供体的局部表面能排除被挡吗？",
+   "decision": "表面朝向供体仍会被挡",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "217": {
+   "question": "像素往返闭合能替代深度检验吗？",
+   "decision": "往返闭合仍须查深度",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "218": {
+   "question": "深度支持足以沿用局部面方向吗？",
+   "decision": "另验局部表面朝向",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "219": {
+   "question": "一个被重复匹配的供体像素可视为同一薄层吗？",
+   "decision": "拒绝把重复像素合成单层",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "220": {
+   "question": "最近像素支持能代表整个双线性足迹吗？",
+   "decision": "需逐角点筛选深度层",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "221": {
+   "question": "双线性深度能否凭空产生支持？",
+   "decision": "检出无角点支持的插值，拒作独立证据",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "222": {
+   "question": "窗口内寻找最接近深度可以安全补回缺口吗？",
+   "decision": "拒绝跨过近遮挡取样",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "223": {
+   "question": "两个端点均有支持就可以在轮廓连面吗？",
+   "decision": "拒绝跨深度跳变直接连面",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "224": {
+   "question": "轮廓近沿和远沿可以共用同一遮挡风险估计吗？",
+   "decision": "分开处理近沿和远沿",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "225": {
+   "question": "删除目标轮廓带能否低代价清除主要冲突？",
+   "decision": "单靠删除轮廓带未达到取舍条件",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "226": {
+   "question": "多机位仍未支持的目标点只是零星空洞吗？",
+   "decision": "存在成片未支持区",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "227": {
+   "question": "反向查到支持就能保证正向投影也采到吗？",
+   "decision": "反查支持不能保证正投覆盖",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "228": {
+   "question": "正向深度冲突时取最近层是否总能保留已有的正确证据？",
+   "decision": "保留同格竞争层",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "229": {
+   "question": "正投前裁掉供体车身外点会错误露出内层吗？",
+   "decision": "保留供体车身外围遮挡",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "230": {
+   "question": "相邻前后机位对覆盖是否有互补价值？",
+   "decision": "保留双侧采样",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "231": {
+   "question": "非邻接机位能补回相邻机位均不支持的点吗？",
+   "decision": "保留非邻接机位回查",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "232": {
+   "question": "两个以上支持能代替方向多样性要求吗？",
+   "decision": "支持次数近似方向多样性达到门限",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "233": {
+   "question": "低置信目标能由独立方向的强读数普遍补证吗？",
+   "decision": "低置信目标不能普遍补证",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "234": {
+   "question": "相邻可见关系可以传递吗？",
+   "decision": "逐机位重新核对可见性",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "235": {
+   "question": "多视角车身范围交集能排除车前虚面吗？",
+   "decision": "拒绝将车身范围交集当作实测表面",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "236": {
+   "question": "联合约束后能覆盖各机位的大部分车身范围吗？",
+   "decision": "联合覆盖不足，保留未知",
+   "source": "visibility/results.json",
+   "level": "双次输出一致"
+  },
+  "237": {
+   "question": "直接复制最近视图能否满足目标",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "238": {
+   "question": "单源深度比原位复制更好用吗",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "239": {
+   "question": "只用纯旋转单应就足够吗",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "240": {
+   "question": "一张通过光轴交点的正视平面能代替深度吗",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "241": {
+   "question": "按时间最近可以替代空间最近吗",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "242": {
+   "question": "以朝向选一张能否降低错配",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "243": {
+   "question": "单源向周边分配覆盖权重值得吗",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "244": {
+   "question": "优先高置信是否值得留下缺口",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "245": {
+   "question": "第二机位只填空能否带来实质增益",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "246": {
+   "question": "四视图逐像素总选最靠前表面就够吗",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "247": {
+   "question": "跨源颜色中位数能否胜过几何分簇",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "248": {
+   "question": "去掉置信权重后是否更可靠",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "249": {
+   "question": "相机等权能否替代基线加权",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "250": {
+   "question": "几何分簇是否胜过朴素填洞",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "251": {
+   "question": "四源是否在常见视图上真正获益",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "252": {
+   "question": "重建到实拍的双倍宽容门槛能否通过",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "253": {
+   "question": "增加供体会不会把表面纹理平均掉",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "254": {
+   "question": "增加供体会不会恶化真实强光",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "255": {
+   "question": "能否恢复暗色车体区的可读层次",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "256": {
+   "question": "预测深度一致能否保证颜色可信",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "257": {
+   "question": "多票比单票更值得信任吗",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "258": {
+   "question": "四源能否抑制严重错贴的尾部",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "259": {
+   "question": "新填入的像素是否值得保留",
+   "decision": "达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "260": {
+   "question": "四源能否修复物体边界遮挡",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "261": {
+   "question": "中心构图是否高估全幅效果",
+   "decision": "未达到本项条件",
+   "source": "rebuild/results.json",
+   "level": "双次输出一致"
+  },
+  "262": {
+   "question": "高置信深度对风挡有选择性缺失吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "263": {
+   "question": "风挡深度冲突主要像前层遮挡吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "264": {
+   "question": "纹理光流通过往返后能直接代替几何对应吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "265": {
+   "question": "车身明暗差可由小范围错位充分解释吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "266": {
+   "question": "路面曝光增益能在未拟合路面块生效吗？",
+   "decision": "支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "267": {
+   "question": "路面通道比能校正车身色偏吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "268": {
+   "question": "路面需要额外的黑位或雾幕项吗？",
+   "decision": "支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "269": {
+   "question": "路面标量曝光可迁移到车身吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "270": {
+   "question": "机盖剩余色差主要是跨通道同向明暗吗？",
+   "decision": "支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "271": {
+   "question": "同部件的常量亮度偏置能跨空间块复用吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "272": {
+   "question": "可以把机盖的局部校正直接套到风挡吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "273": {
+   "question": "车身残差可由一阶空间渐变解释吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "274": {
+   "question": "车身最亮区域在重投影后仍占据相同位置吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "275": {
+   "question": "车身大亮度误差主要来自编码端饱和吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "276": {
+   "question": "局部明暗跨度能在曝光校正后保住吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "277": {
+   "question": "局部明暗排列可以作为跨视角纹理约束吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "278": {
+   "question": "观察到的亮区位移小到可忽略吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "279": {
+   "question": "同角度附近，跨拍摄圈次还会有系统明暗偏移吗？",
+   "decision": "缺测，不能支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "280": {
+   "question": "加大视角会带来额外的车身误差吗？",
+   "decision": "支持",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "281": {
+   "question": "按视角择源比按时间邻近更可靠吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "282": {
+   "question": "空间分布两侧的供体混色优于单一近角吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "283": {
+   "question": "多视角中位融合能压低大偏差吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "284": {
+   "question": "多供体平均会压暗目标最亮部分吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "285": {
+   "question": "仅靠观察角的掠射项能预测新方向吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "286": {
+   "question": "多供体分歧能在看目标颜色前预警不可靠贴色吗？",
+   "decision": "否决",
+   "source": "light/results.json",
+   "level": "双次输出一致"
+  },
+  "287": {
+   "question": "环拍正立车的水平方位有无大空档",
+   "decision": "达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "288": {
+   "question": "全水平覆盖是否也覆盖水平视线",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "289": {
+   "question": "机位本身能看到朝下的水平底面吗",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "290": {
+   "question": "倾斜拍摄能否当成仰视车底",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "291": {
+   "question": "车心漂移足以逆转上下判断吗",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "292": {
+   "question": "多圈能否在同方位制造真实高度视差",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "293": {
+   "question": "俯仰层次能否覆盖接近车顶的观察",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "294": {
+   "question": "实拍留出机位是不是轨道内有效正对照",
+   "decision": "达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "295": {
+   "question": "12° 有邻居能否担保低误差",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "296": {
+   "question": "方位角搜索会不会把侧翻误判为可见",
+   "decision": "达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "297": {
+   "question": "能否用最近机位覆盖全部条件解",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "298": {
+   "question": "允许车头方向误差能否挽救",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "299": {
+   "question": "允许左右对称借材质能否挽救",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "300": {
+   "question": "误把上下翻转真能增加命中吗",
+   "decision": "达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "301": {
+   "question": "从相邻两张做视向插值可否越过缺口",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "302": {
+   "question": "能否把单视角命中升级为多视角佐证",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "303": {
+   "question": "姿态分支足够稳定以设计逐帧机位吗",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "304": {
+   "question": "对不稳定分支取最宽松角容差能否封闭缺口",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "305": {
+   "question": "直接按时间串起反求机位能否给平顺参考",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "306": {
+   "question": "能否以强证据单独锚定事故视角",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "307": {
+   "question": "最先出现疑点的区间有可追踪的三维视向吗",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "308": {
+   "question": "补一圈普通腰线高度机位有帮助吗",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "309": {
+   "question": "只补正下方一张能否解除缺失",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "310": {
+   "question": "只需极少数额外观测就能覆盖稳定分支吗",
+   "decision": "达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "311": {
+   "question": "采集计划能否覆盖非稳定分支并作交付依据",
+   "decision": "未达到本项条件",
+   "source": "support/results.json",
+   "level": "基于单次姿态的条件复算"
+  },
+  "312": {
+   "question": "第一处明确失真是否晚于离地，按审阅者的第一处及可见离地比较，无法确定则不通过。",
+   "decision": "晚于前轮可见悬空，与近侧两轮同时可见离地同帧。四轮时刻不明。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "313": {
+   "question": "车距或挡块关系能否证明翻车诱因，须指出接触点与结果，遮挡算未证。",
+   "decision": "没有可定位的两车撞点，挡块与轮胎的投影重叠不足以证明作用力。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "314": {
+   "question": "轮面是否比车身暗部更早破坏实感，按两者首报先后，无证不取胜。",
+   "decision": "轮面局部疑点比暗部早一帧，明确判假仍在两者之后。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "315": {
+   "question": "外形比例异常能否由单个连续的形变区解释，审阅须指出明确轮廓改变，透视歧义算未证。",
+   "decision": "前窗和尾柱变扁，有透视及遮挡歧义，无法认定车架弯折。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "316": {
+   "question": "离地后能否持续分辨悬架与底板的分层构造，至少连续三张指出结构才接受。",
+   "decision": "可追踪管线与横件，不能连续辨出弹簧、摆臂和连接。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "317": {
+   "question": "触地能否辨别承力先后，须有部件、顺序和相邻帧证据。",
+   "decision": "先疑似前轮或车头，再见车身长边。水花不能确定哪一处先承力。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "318": {
+   "question": "损伤能否在相邻帧延续到末尾，缺少稳定可追踪凹折即否决。",
+   "decision": "无可一直追踪的固定折痕。遮挡期间的损伤未知。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "319": {
+   "question": "雨雾/反光是否在车身失真后仍可信，按地面和车身独立观察，须有共同区间。",
+   "decision": "支持远车尾雾与道路湿光仍可信。近车下方暗影单独否决。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "320": {
+   "question": "暴露底盘期间另一辆车的连续性是否也穿帮，只有明确异变才归因全镜。",
+   "decision": "没有独立证据指向远车变形或跳位，遮挡中间未验证。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "321": {
+   "question": "隔离审阅能否比原 F58 抽样更早发现异常，取首报的帧差，不将时间差当统计推广。",
+   "decision": "连续帧首报更早，限定单次模型观察。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "322": {
+   "question": "匿名三选一里真照片是否过半居首，含并列或放弃不计单独胜出。",
+   "decision": "实拍过半居首",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "323": {
+   "question": "多源能否在过半样本居于单源之前，必须明确顺序。",
+   "decision": "四源多数靠前",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "324": {
+   "question": "多源是否减少了肉眼可见的空洞，须至少四次点名两者的缺口优劣。",
+   "decision": "缺口减少。第五组的中至重评价保守计为不确定。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "325": {
+   "question": "增加参考图能否消除重影，任何多源明确重影即否。",
+   "decision": "未消除。第四组车头与窗框重叠，第六组轮孔及亮条重影。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "326": {
+   "question": "轮圈、玻璃与饰条能否保住细节，三者若有任何多源被点名损伤即拒绝，无明确证据也不通过。",
+   "decision": "拒绝保真。前轮变糊、侧窗碎边、格栅及亮条缺损仍在。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "327": {
+   "question": "自动全域误差排序能否预测相对人工可读性，至少五次多源和单源方向一致且可判，此处人工可读性由模型静帧审阅代理。",
+   "decision": "方向一致达到门限",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "328": {
+   "question": "开发集最可靠的深度级别在留出机位是否也足够，最高置信处四源误差中位 ≤10/255 且支持率 ≥95%。",
+   "decision": "最高档可过本项",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "329": {
+   "question": "供体数量换来的填充是否掩盖结构边缘损失，须比较单源与四源支持率和边缘共同区域 MAE。",
+   "decision": "未见覆盖掩盖共同边缘误差上升，梯度损失另见253",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "330": {
+   "question": "容易重建的机位能否代表最差一成，全域四源 P90 超中位 1.5 倍即拒绝。",
+   "decision": "中位可代表预定范围",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "331": {
+   "question": "中位留出机位是否可替代连续的拍摄轨道，按留出顺序最大相邻误差跳变 ≤5/255。",
+   "decision": "离散测试不足以证明稳定轨道",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "332": {
+   "question": "若按最困难的四分之一基线单独核算，四源比单源全域平均误差须下降 10% 才可称迁移。",
+   "decision": "困难子集下降达到门限",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "333": {
+   "question": "提前到第一处观感问题是否改变后期归因，结合 006 原帧可辨性和历史分支返回原级，不以色差直接断言观感。",
+   "decision": "A0 对照 F47 两版均可见悬空感。Full 的空中轮面反差增大，010 另有近白增量，归因分开。F47 不能证明硬剪切。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "334": {
+   "question": "刚体轮位通过是否足以锁定穿帮帧的观测方向，首报须为可用解且直接轮心 ≥3。",
+   "decision": "不能锚定。第一处确定失真时没有独立视向。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "335": {
+   "question": "在匿名审片确认的底盘暴露点能否用环拍补足，须有可用姿态、实拍下视面对应、同身份三者。",
+   "decision": "不同身份、无实拍下视面对应、无可靠姿态，拒绝移植。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  },
+  "336": {
+   "question": "能否用这批证据替换 010，须同时有同一车身份、可用视角、真实受力接触、损伤连续性和动态证据，任一缺失维持否决。",
+   "decision": "保留 010 作为未通过的对照，禁止提升成片状态。",
+   "source": "joint/results.json",
+   "level": "固定原判的交叉核对"
+  }
+ },
+ "results_sha256": {
+  "stage": "8f7546e38bbf6e74ac43905626a3b01cb13b1d3ffe766aa7257bcffa3b9e09b1",
+  "pose": "72938b9258e45cddeb0eaacb1235dfe31e633d08077ec843727d369ae9d775df",
+  "calibration": "cec7d387e12eeb873d811e95cd4739e97a1417d90d7cf52b63c771a26d6cf382",
+  "visibility": "b9f8168c8a2b1b3433cd90cf2233e9062f9b4a7d9215ae34640282d9d578189e",
+  "rebuild": "884e217f6b9fde45471cfbd4b58dba5459bedd31b8c7a4e852fdd5c45486318e",
+  "light": "07ef6d6cd99050aee66110e3bd2bda566c456a11d7f236b99e7111ae848bf3c5",
+  "support": "bca04916007b5e29540998599b4a2e9e003133459346462f5b6715ae765ad2ef",
+  "joint": "6c0af1a6620b4732299c195c1fd650b261131223f61983f4f03486e1459b0271"
+ }
+}

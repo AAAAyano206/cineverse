@@ -1,0 +1,23 @@
+{
+  "id": "CV340-fx-02",
+  "utc": 1798774616.0525079,
+  "scope": "1 single-thread CPU preview, same test card, no network or encoding",
+  "frames": [
+    0,
+    12,
+    31,
+    44,
+    63,
+    84,
+    107
+  ],
+  "defect": "On F0 the hot trail extended beyond 230 px and formed a dashed line. Weak white spray.",
+  "changes": "Shorter spark lifetime, broader lateral scatter, warmer white-hot centres, denser mist.",
+  "stop": "no further revision, same checks as CV340-fx-01",
+  "inputs": {
+    "research/340/fx/dev-result.json": "47ca85d12adeeb579b70082f188e2bc506f90c2510ea962bd783b2882e8c364e",
+    "tools/fragments340.py": "169242f922f0c9859051c8d323a0097868dae45800cb98f6d03674d5e4bc47ef",
+    "tools/test_fragments340.py": "eeef527d107e22a5232cc75f6d90eaef1182cc8c5d0e1acd90bf7847779d1e7e",
+    ".local/b340/fx/dev/card.png": "73c62c50a74f6e4b8da824e5331aaa62f90b319692295d2ba9052db832b7e245"
+  }
+}

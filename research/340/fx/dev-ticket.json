@@ -1,0 +1,20 @@
+{
+  "id": "CV340-fx-01",
+  "utc": 1798774469.620652,
+  "scope": "1 single-thread CPU preview of blue-car particles, procedural test background, no network or encoding",
+  "frames": [
+    0,
+    12,
+    31,
+    44,
+    63,
+    84,
+    107
+  ],
+  "question": "Does a speed-dependent, grounded and occluded trail decay at rest?",
+  "stop": "stop if detached, visibly overbright, sustained after rest, or over 100ms/frame",
+  "inputs": {
+    "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+    "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3"
+  }
+}

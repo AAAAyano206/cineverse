@@ -1,0 +1,65 @@
+--- a/tools/orbit338.py
++++ b/tools/orbit338.py
+@@ -71,35 +71,11 @@
+
+ def smooth(a, sigma):
+     return cv2.GaussianBlur(a, (0, 0), sigma)
+-
+-
+-def road_extension(half, gap, previous, key):
+-    # Carry painted lines along their measured image direction, into the
+-    # newly visible sliver only. Other hidden areas keep the nearest support.
+-    slope = {"00144": -.12, "00195": -.11, "00091": -.095}[key]
+-    y, x = np.indices(gap.shape, np.float32)
+-    sy = y + (x - 480) * slope
+-    blocked = cv2.remap(gap, x, sy, cv2.INTER_NEAREST, borderMode=cv2.BORDER_REPLICATE)
+-    blocked = cv2.dilate(blocked, np.ones((5, 5), np.uint8)) > 0
+-    left = np.maximum.accumulate(np.where(blocked, -1000, x), axis=1)
+-    right = np.minimum.accumulate(np.where(blocked, 2000, x)[:, ::-1], axis=1)[:, ::-1]
+-    u = np.where(x-left < right-x, left, right)
+-    v = y + (u - 480) * slope
+-    extended = cv2.remap(half, u, v, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+-    weight = np.clip((66 - np.abs(u - x)) / 18, 0, 1) * np.clip((336 - sy) / 36, 0, 1)
+-    dy = y - (x - 480) * slope
+-    weight = cv2.remap(weight, x, dy, cv2.INTER_LINEAR)
+-    extended = cv2.remap(extended, x, dy, cv2.INTER_LINEAR)
+-    return cv2.blendLinear(extended, previous, weight, 1 - weight)
+
+
+ def surfaces(cam, color):
+     edge = np.asarray(EDGES[cam.key], np.int32) * 2
+     mask = cv2.fillPoly(np.zeros(color.shape[:2], np.uint8), [edge], 255, cv2.LINE_AA)
+-    if cam.key == "00195":
+-        # Keep the white road marking out of the sharp rear glass silhouette.
+-        area = mask[494:618, 660:821]
+-        area[:] = cv2.erode(area, np.ones((5, 5), np.uint8))
+     # 256 x 192 depth samples are pixel centred, with exactly 7.5 colour pixels per sample.
+     small = cv2.resize(mask, (256, 192), interpolation=cv2.INTER_AREA)
+     inside = cv2.erode(small, np.ones((7, 7), np.uint8)) > 220
+@@ -118,24 +94,14 @@
+     bg, dist = grow_nearest(inverse, observed)
+     blend = np.clip(1.0 - dist / 12, 0, 1) * np.clip(ground * 7, .2, .88)
+     bg = smooth(ground + blend * (bg - ground), 2.4)
+-    # Tyre contact is a continuous join. At the bottom of each tyre, the
+-    # independently extended depth fields must coincide with the observed road.
+-    x0, y0, x1, y1 = {"00195": (465, 475, 795, 362), "00144": (286, 481, 736, 454),
+-                      "00091": (272, 444, 557, 545)}[cam.key]
+-    tyre_base = y0 + np.clip(((rgbd.X + .5)*3.75 - x0)/(x1-x0), 0, 1) * (y1-y0)
+-    contact = np.clip(((rgbd.Y + .5)*3.75 - tyre_base + 62) / 46, 0, 1).astype(np.float32)
+-    contact = contact * contact * (3 - 2 * contact)
+-    fg = fg + contact * (bg - fg)
+     # Keep real road texture and extend only a narrow, otherwise unseen margin.
+     half = cv2.resize(color, (960, 720), interpolation=cv2.INTER_AREA)
+     gap = cv2.resize(mask, (960, 720), interpolation=cv2.INTER_AREA)
+     extended, _ = grow_nearest(half, cv2.dilate(gap, np.ones((7, 7), np.uint8)) == 0)
+-    extended = road_extension(half, gap, smooth(extended, 1.5), cam.key)
+-    extension = cv2.resize(extended, (1920, 1440))
++    extension = cv2.resize(smooth(extended, 1.5), (1920, 1440))
+     background = color.copy()
+     missing = cv2.dilate(mask, np.ones((9, 9), np.uint8)) > 0
+-    replace = (1 - cv2.resize(contact, (1920, 1440))) * missing
+-    background = cv2.blendLinear(extension, color, replace, 1 - replace)
++    background[missing] = extension[missing]
+     # Reduce the visibility of distant road furniture, preserving the contact patch.
+     blur = np.clip((.27 - bg) * 5.0, .0, .90)
+     blur = cv2.resize(blur, (1920, 1440))[:, :, None]

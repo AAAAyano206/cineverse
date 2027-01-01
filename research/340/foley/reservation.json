@@ -1,0 +1,36 @@
+{
+  "id": "CV340-A1-foley",
+  "utc": "2027-01-01T03:34:47.146027+00:00",
+  "hold": {
+    "development": 1,
+    "revision_only_if_defect": 1,
+    "final_replay": 1
+  },
+  "threads": 1,
+  "external": 0,
+  "baseline": "009 procedural method, fresh synthesis only",
+  "input_sha256": {
+    "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+    "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+    "tools/foley009.py": "7d3b190e3b1234922a776871dc5ccf3a33a3c2441d4ffe9a32ebf528a2d4a594",
+    "tools/foley036.py": "95c761dd16c5651b7b74ffce024ccce00d111e56cc302cc421f02c07baafee74"
+  },
+  "spec": {
+    "rate": 48000,
+    "channels": 2,
+    "frames": 108,
+    "fps": 24,
+    "samples_per_channel": 216000,
+    "stop_sample": 168000,
+    "initial_mps": 14,
+    "peak_max_dbfs": -2.0,
+    "post_stop": "rain and soft metal decay only",
+    "forbidden": [
+      "music",
+      "voice",
+      "external media",
+      "second collision"
+    ]
+  },
+  "rollback": "withdraw 340 audio, keep 339 still"
+}

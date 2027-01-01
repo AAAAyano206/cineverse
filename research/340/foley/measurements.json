@@ -1,0 +1,26 @@
+{
+  "seed": 65340,
+  "rate_hz": 48000,
+  "fps": 24,
+  "channels": 2,
+  "format": "PCM16",
+  "samples_per_channel": 216000,
+  "stop_sample": 168000,
+  "slide_grains": 111,
+  "post_stop_moving_peak": 0.0,
+  "pcm_peak_dbfs": -3.1,
+  "pcm_rms_dbfs": -21.684,
+  "integrated_lufs": -17.826,
+  "rms_dbfs_every_half_second": [
+    -16.333,
+    -18.135,
+    -20.735,
+    -20.605,
+    -25.346,
+    -28.465,
+    -32.223,
+    -37.261,
+    -37.764
+  ],
+  "wav_sha256": "1149bb8e5f22e03dcdba6c06250ea7ec29b0fb9adb6808125e718a12b4d4660b"
+}

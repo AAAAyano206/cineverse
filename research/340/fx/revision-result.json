@@ -1,0 +1,59 @@
+{
+  "input": "synthetic plate only",
+  "module": "3f3e466e3ef570f9a928d8bca712e49c102d0535c9f483af1f06417d347755a1",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "threads": 1,
+  "frames": [
+    {
+      "f": 0,
+      "ms": 8.027,
+      "changed_gt6": 60475,
+      "warm_gt45": 255,
+      "sha256": "369d33b5e6dc13fc4271c3d3c7ef69643cddd35eb982a77620050f55d35dacff"
+    },
+    {
+      "f": 12,
+      "ms": 6.622,
+      "changed_gt6": 51114,
+      "warm_gt45": 207,
+      "sha256": "1c889228d7e88c5889f3d8378cfe4078a5c91bda3f579808e0693896a4d22921"
+    },
+    {
+      "f": 31,
+      "ms": 5.477,
+      "changed_gt6": 30140,
+      "warm_gt45": 93,
+      "sha256": "ac13863af644649bdf7c1aaa70cea812464a6b3d505d44b44afbec599f3de701"
+    },
+    {
+      "f": 44,
+      "ms": 4.714,
+      "changed_gt6": 15104,
+      "warm_gt45": 13,
+      "sha256": "6c8628848794e3fb734847350ea6f9ab01a061f543a38d612629af465b0f552c"
+    },
+    {
+      "f": 63,
+      "ms": 4.35,
+      "changed_gt6": 2302,
+      "warm_gt45": 17,
+      "sha256": "83619d7f7d807ee87adecdc600cd56dcee222f0773a7dc57b708de817d05e78d"
+    },
+    {
+      "f": 84,
+      "ms": 0.002,
+      "changed_gt6": 0,
+      "warm_gt45": 0,
+      "sha256": "b28cf3bc1f3cb9df9f4ed9ec8ccda3d5506a0e59f4a3aa04064d138736019b44"
+    },
+    {
+      "f": 107,
+      "ms": 0.002,
+      "changed_gt6": 0,
+      "warm_gt45": 0,
+      "sha256": "b28cf3bc1f3cb9df9f4ed9ec8ccda3d5506a0e59f4a3aa04064d138736019b44"
+    }
+  ]
+}

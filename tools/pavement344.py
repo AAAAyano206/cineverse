@@ -18,8 +18,8 @@ def chase(f):
     a=float(smooth((f+5)/24))
     b=float(smooth((f-14)/28))
     c=float(smooth((f-37)/39))
-    m['yaw_cam']+=-.071+.098*a-.090*b+.045*c
-    m['offset'][2]+=.19-.39*a+.31*b-.11*c
+    m['yaw_cam']+=-.038+.047*a-.072*b+.045*c
+    m['offset'][2]+=.113-.256*a+.253*b-.11*c
     return m
 
 def pavement(im):

@@ -9,7 +9,7 @@ PIN=base.PIN+['tools/skin342.py','tools/pieces342.cpp','tools/contact342.py',
 DEV=(0,4,9,16,22,28,33,39,45,55,63,78,84,107)
 def main(mode):
     assert mode in ('test1','test2','test3','test4','render','repair','replay')
-    files=PIN+([] if mode=='test1' else ['tools/shell344.py'])
+    files=PIN+([] if mode=='test1' else ['tools/shell344.py','tools/damage344.py','research/344/repair.md'])
     if not mode.startswith('test'):files+=['tools/encode344.py']
     if mode=='repair':assert (ROOT/'research/344/repair.md').exists()
     deps={x:sha(ROOT/x) for x in files}

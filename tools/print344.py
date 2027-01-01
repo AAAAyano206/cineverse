@@ -60,7 +60,7 @@ class Chase(Take):
         if stock:
             car=Shell
         else:
-            from shell344 import Wreck
+            from damage344 import Anchored as Wreck
             car=Wreck
         self.road=WetRoad()
         src=cv2.imread(str(KEY))
@@ -76,4 +76,7 @@ class Chase(Take):
             m=chase(f)
             row.update(play_s=f/36.,source_s=f/24.,yaw_camera_rad=m['yaw_cam'],
                        tree_filter_px=span(m,25)*1.71,wall_filter_px=span(m,12.4)*1.26)
+            if hasattr(self.blue,'joints'):
+                from damage344 import impact
+                row['impact_water']=sum(impact(b,f,m,o,self.blue.mask_now) for o in self.bodies)
             return b,row

@@ -1,0 +1,264 @@
+{
+  "batches": [
+    {
+      "result": {
+        "frames": {
+          "101": [
+            0,
+            "3172071230de3c1b4de355eac0db450e65e229400cf1c540b3256370e374512c"
+          ],
+          "114": [
+            0,
+            "4e6849ec0290d4f23dffb70dba3014577b9ebe1f1199acae5da94f05d8e251a4"
+          ],
+          "128": [
+            0,
+            "bf6679ce1d0f81e7f9f1e4ea01bcbb222ca97b69ca4a6d463dbca3d59e7ac37c"
+          ],
+          "72": [
+            0,
+            "0d1f9ff5d3f4c90a74ab5a3a2884f29fbc99988a95c3a1ef623e439fdf30b093"
+          ],
+          "74": [
+            0,
+            "51bf537f2e99950e7ac45d23432963896c49c3e7100c395205f054befdd6e64d"
+          ],
+          "77": [
+            0,
+            "38f986e254d2955bf65c83ba5ff39d9a4611b11958f5f68ead2508811a3e28e8"
+          ],
+          "80": [
+            0,
+            "6562239d2bad1ffb2327323eb815e5bee8ab3ab224d67f6abfe07fcb17ecdf5b"
+          ],
+          "85": [
+            0,
+            "b8c74e406e837d4765d551519c5ae210d6da9e77a05c920cc6ff74240564c7db"
+          ],
+          "93": [
+            0,
+            "86eb78eac733cc42c43afce1f6e7a75daf169ca5b25a95176827727b418289aa"
+          ]
+        },
+        "seconds": 0.8785,
+        "stop": "2027-01-01T03:57:42+00:00"
+      },
+      "ticket": {
+        "batch": 1,
+        "frames": [
+          72,
+          74,
+          77,
+          80,
+          85,
+          93,
+          101,
+          114,
+          128
+        ],
+        "requests": 0,
+        "script": "f28b07b975666685cf2ae2ac9ead342b8a2c3a179965289924493924e298004d",
+        "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2",
+        "start": "2027-01-01T03:57:41+00:00"
+      }
+    },
+    {
+      "result": {
+        "frames": {
+          "101": [
+            9,
+            "54c2f4036fc4b7f95c95d25a389098792cfddad702769188fc96c4a79a6531b5"
+          ],
+          "114": [
+            3,
+            "5b7af79302a713d62692c83e34175116cd4cf338d20fead9e15d7a4875433d1c"
+          ],
+          "128": [
+            0,
+            "bf6679ce1d0f81e7f9f1e4ea01bcbb222ca97b69ca4a6d463dbca3d59e7ac37c"
+          ],
+          "72": [
+            1,
+            "e19fdbe7a1a05ed58cd916219907b8a2804c894c5f999e313c4be6fee32a115c"
+          ],
+          "74": [
+            9,
+            "9ed8ce95f0bec2e7caab653e5700392010abc091b061b09e497cae5ce326f11d"
+          ],
+          "77": [
+            14,
+            "6d5ffabedad6177b20b4f805f10e7e40de4d0f5aa486aca065f8f5a86ab49d6a"
+          ],
+          "80": [
+            20,
+            "9f9a1e4aa064506f0f9e883b50c75bd1c365480280e7f9412089f24cab57b4f5"
+          ],
+          "85": [
+            24,
+            "974daeb69f1be451533fb7dff98c1bac79923455586e3dfdf18b29f5fe6baebd"
+          ],
+          "93": [
+            16,
+            "d7688bc3b1051cba27007c6d484fe4590a5eb7d91a7864d4db92eccb1c98d967"
+          ]
+        },
+        "seconds": 0.926,
+        "stop": "2027-01-01T03:58:55+00:00"
+      },
+      "ticket": {
+        "batch": 2,
+        "frames": [
+          72,
+          74,
+          77,
+          80,
+          85,
+          93,
+          101,
+          114,
+          128
+        ],
+        "requests": 0,
+        "script": "a2627e36d3d3c8d0ab5378a57e587e792b37b78a29b9bd1a55cc8a552f5141cf",
+        "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2",
+        "start": "2027-01-01T03:58:54+00:00"
+      }
+    },
+    {
+      "result": {
+        "frames": {
+          "101": [
+            9,
+            "0d881cf9249e2d4381d9038875754dd1578ecd80fb3645b4237aae5cd2201db5"
+          ],
+          "114": [
+            3,
+            "803e42630f1eb688c92c89df53c9f9a93e633f42106e3732d83f912ce6289f9c"
+          ],
+          "128": [
+            0,
+            "bf6679ce1d0f81e7f9f1e4ea01bcbb222ca97b69ca4a6d463dbca3d59e7ac37c"
+          ],
+          "72": [
+            1,
+            "dedfb32f69fd3d3b1f665a0fa94ccf0dd6767cf21a737b3f37e776f33750ba2e"
+          ],
+          "74": [
+            9,
+            "cd754ccb61f9f021d7c4da4cd894c2061e8e299cbdd2c3d642e20f03dfd9e09d"
+          ],
+          "77": [
+            14,
+            "db5df0c38c0899f22186c04a2e97b53f5e281aa0e6a57a7c311189ab68ae34af"
+          ],
+          "80": [
+            20,
+            "85d5e69b9f4417efd6fb87e7df1785253807ea94f2942147053ec2a02c7c9859"
+          ],
+          "85": [
+            24,
+            "abc705d2327d354b18829748ecfa4fff93e239e4c57b238dcb3de25535e87dd4"
+          ],
+          "93": [
+            16,
+            "907da0762c4f03b523fd75648c1b7bb502be9d82bcbb9d0572e80e83846978f0"
+          ]
+        },
+        "seconds": 0.9459,
+        "stop": "2027-01-01T04:00:15+00:00"
+      },
+      "ticket": {
+        "batch": 3,
+        "frames": [
+          72,
+          74,
+          77,
+          80,
+          85,
+          93,
+          101,
+          114,
+          128
+        ],
+        "requests": 0,
+        "script": "847182e1461647f6ab75f3b5985394a5b517760ff3deaa2379056d7214f06f83",
+        "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2",
+        "start": "2027-01-01T04:00:15+00:00"
+      }
+    }
+  ],
+  "calls_to_external_services": 0,
+  "cpu_threads": 1,
+  "protocol_sha256": "b40bcebd64493238bd0d37c46c87c760c1abdab058e05ac02a34dac61e1da814",
+  "role": "A4",
+  "source_sha256": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2",
+  "support": [
+    {
+      "first_arc_peak_lift_m": 0.306563,
+      "frames": [
+        72,
+        84,
+        89,
+        90.9
+      ],
+      "kind": "trim",
+      "mean_projected_vertex_xy_px": [
+        [
+          479.36,
+          324.88
+        ],
+        [
+          290.28,
+          439.55
+        ],
+        [
+          174.09,
+          469.49
+        ],
+        [
+          124.16,
+          479.39
+        ]
+      ],
+      "nominal_m": [
+        0.89,
+        0.135,
+        0.059
+      ]
+    },
+    {
+      "first_arc_peak_lift_m": 0.479004,
+      "frames": [
+        77,
+        92,
+        98,
+        100.28
+      ],
+      "kind": "cap",
+      "mean_projected_vertex_xy_px": [
+        [
+          492.93,
+          308.2
+        ],
+        [
+          462.03,
+          466.16
+        ],
+        [
+          397.24,
+          514.71
+        ],
+        [
+          366.19,
+          530.33
+        ]
+      ],
+      "nominal_m": [
+        0.41,
+        0.24,
+        0.125
+      ]
+    }
+  ],
+  "total_seconds": 2.7504
+}

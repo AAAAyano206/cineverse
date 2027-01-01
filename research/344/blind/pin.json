@@ -1,0 +1,15 @@
+{
+  "key": "64ede604078f3e6608ef762b4f61496cf24165fe4ae3f423c31f5d9a2a2aac29",
+  "panels": {
+    "1.png": "650dd23d8e53eb5aaeb2658c73109bfba4735aeabb57e863651766e87f5e5ce1",
+    "2.png": "1ac54e99484761b6eb7627187fb5989eac9054bf45c2399e9b05cd1bca0c40bb",
+    "3.png": "45ebf5e90007bdf619186a9ed09f301d5c80f563c3b9ef8d57235f054006641d",
+    "4.png": "f6291fa42c7fe9b7ecde5745a66700d0cfdd0fc19a7e4feff08e3800abe2e969"
+  },
+  "ticket": {
+    "after": "3e8496efdbcf5425289a29aa7c3c33e411b038e7f13c42610cce02dde3f2a02c",
+    "before": "23900e83ba3bb56b5e5e28c27481cc998fed1db918d219a32fd9e182e9781c6b",
+    "protocol": "830fed76f78b4d3a763e6a8bc68d1e0dcdff7258fdc4a62c20a01cad4da832dc",
+    "time": "2027-01-01T04:34:16+00:00"
+  }
+}

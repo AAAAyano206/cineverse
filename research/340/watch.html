@@ -36,6 +36,10 @@ small{color:#a8bec4}#error{color:#ffc884}
 const $=id=>document.getElementById(id), video=$('player')
 const local='../../.local/'
 const films=[
+ ['341 · 双车落顶',local+'b341/repair/Cineverse-Rainline-341.mp4','roll',24,0,'9 秒 · 翻滚、车顶受力、护条与外壳脱开。F84、F92 分别是两件首次落地。',[54,71,77,84,92,186]],
+ ['337 ／ 341 · 慢放',local+'b341/compare/Rainline-337-vs-341.mp4','roll',8,43,'10.5 秒 · 左 337，右 341。按源 F43 至 F126 连续对照，三分之一速度，无插帧。',[54,71,77,84,92,109]],
+ ['342 · 尾向碰撞 · 公开','../342/Cineverse-Rainline-342.mp4','rear',24,0,'4.5 秒 · 独立滑停近景。跟随头两秒的饰条、壳件和灯罩，最后一秒核对停车。',[5,16,22,32,49,84]],
+ ['340 ／ 342 · 慢放 · 公开','../342/Rainline-340-vs-342.mp4','rear',8,0,'13.5 秒 · 左 340，右 342。近景逐帧并排，观察湿路、侧窗和脱落件。',[5,16,22,32,49,84]],
  ['340 · 尾向返工 · 公开','Cineverse-Rainline-340.mp4','rear',24,0,'4.5 秒 · 独立后方机位。银车先离开，蓝车倒扣滑停。检查轮圈、顶边和最后一秒。',[8,50,84,107]],
  ['337 · 双车修订',local+'b337/revision/Cineverse-Rainline-337.mp4','roll',24,0,'9 秒 · 保留原声。看离地、落顶、滑行和近侧门框留下的折痕。',[47,58,76,99,207]],
  ['010 ／ 337 · 并排',local+'b337/compare/Rainline-010-vs-337.mp4','roll',8,40,'22 秒 · 左旧右新。截取 F40 至 F215，逐帧按三分之一速度播放，静音。',[47,58,76,99,207]],
@@ -83,6 +87,6 @@ document.onkeydown=e=>{
  if(e.code==='Space'&&e.target===document.body){e.preventDefault();video.paused?video.play():video.pause()}
 }
 films.forEach((f,i)=>$('shots').append(btn(f[0],()=>choose(i))))
-choose(location.hash==='#337'?1:0)
+choose(({'#337':5,'#340':4,'#341':0,'#342':2})[location.hash]??2)
 </script>
 </html>

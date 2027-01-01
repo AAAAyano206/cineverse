@@ -1,5 +1,6 @@
 """342. SI units, x right, y down, z away. Moving observer in the 340 world."""
 from mesh340 import *
+from skin342 import skin
 DT=1/480
 D=np.array([.717,0.,.697])
 SIDE=np.array([.697,0.,-.717])
@@ -56,11 +57,11 @@ def attached(point,pivot,f):
 def parts():
     # name, frame, texel anchor, box dimensions, yaw, pitch, lateral separation,
     # forward loss, upward speed, pitch rate, yaw rate, material.
-    yield ('rail',5,989,638,.49,.037,.042,.66,-.04,2.15,1.45,1.67,-10.,6.,0)
-    yield ('valance',12,1114,529,.36,.108,.066,.82,-.19,3.2,1.15,1.72,9.,-6.,1)
-    yield ('lamp',22,506,675,.205,.082,.047,.24,.19,.45,4.9,.64,13.,-4.,2)
-    yield ('sill',32,881,644,.325,.052,.038,.59,-.12,2.6,1.22,1.30,-14.,4.,1)
-    yield ('clip',47,837,676,.172,.038,.035,.47,-.14,1.91,1.18,.81,-12.,7.,0)
+    yield ('rail',5,989,641,.403,.066,.051,.69,-.035,3.18,1.47,1.06,-5.4,-4.3,0)
+    yield ('valance',12,1147,545,.313,.114,.072,.82,-.12,3.42,1.05,1.10,5.7,-4.2,1)
+    yield ('lamp',22,514,670,.18,.075,.046,.24,.16,.33,4.25,.42,9.,-4.,2)
+    yield ('sill',32,879,676,.294,.073,.046,.64,-.07,2.54,1.37,.93,-6.6,5.,1)
+    yield ('clip',47,821,691,.172,.047,.043,.58,-.12,2.16,1.27,.73,-8.,5.4,0)
     rng=np.random.default_rng(342)
     for i in range(19):
         t=int(rng.choice([5,6,12,13,32,33,47]))+int(rng.integers(3))
@@ -72,7 +73,11 @@ class Body:
     def __init__(self,car,spec):
         (self.name,self.birth,x,y,L,h,b,angle,tilt,side,loss,up,w,spin,self.kind)=spec
         self.dim=np.array([L,h,b])
+        self.geom=skin(self.name,self.kind,self.dim)
+        # The oriented enclosing box is the broad phase. Its convex section
+        # supplies the exact ground support, including the broken ends.
         self.corners=np.indices((2,2,2)).reshape(3,8).T*self.dim-self.dim/2
+        self.hull=self.geom[0][cv2.convexHull(np.ascontiguousarray(self.geom[0][:,:2],F),returnPoints=False).ravel()]
         self.source=car.points[round((y-168)/4),round((x-80)/4)].astype(float)
         self.pivot=car.pivot
         self.source+=SIDE*(.045 if self.kind!=2 else .035)
@@ -91,9 +96,12 @@ class Body:
                 v[1]+=G*DT
                 v[::2]*=1-DT*(.64 if self.kind==3 else .21)
                 p+=v*DT;tilt+=w*DT;angle+=spin*DT
-            corners=self.corners@pitch(tilt)
-            low=corners[np.argmax(corners[:,1])]
-            gap=EYE-p[1]-low[1]
+            rot=pitch(tilt)
+            gap=EYE-p[1]-(self.corners@rot)[:,1].max()
+            if gap<0:
+                corners=self.hull@rot
+                low=corners[np.argmax(corners[:,1])]
+                gap=EYE-p[1]-low[1]
             if gap<0 and not sleep:
                 p[1]+=gap
                 # On a flat resting face the two opposing corners share the
@@ -101,7 +109,7 @@ class Body:
                 if abs(math.sin(tilt))<1e-8 and abs(w)<1e-8:low[0]=0.
                 approach=v[1]+low[0]*w
                 if approach>0:
-                    rest=.38 if approach>.63 else 0.
+                    rest=.27 if approach>.63 else 0.
                     j=(1.+rest)*approach/(1+low[0]**2/inertia)
                     v[1]-=j;w-=j*low[0]/inertia
                     v[::2]*=max(0,1-.68*j/max(1e-7,np.linalg.norm(v[::2])))

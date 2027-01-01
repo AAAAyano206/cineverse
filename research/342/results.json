@@ -1,0 +1,241 @@
+{
+  "held": {
+    "checked": 96,
+    "min_ncc": 0.999078,
+    "peak_integer_px": 0,
+    "points": [
+      [
+        484,
+        308
+      ],
+      [
+        660,
+        325
+      ],
+      [
+        402,
+        447
+      ],
+      [
+        844,
+        251
+      ]
+    ],
+    "start": 84
+  },
+  "jobs": {
+    "compare": {
+      "done": {
+        "media": {
+          "archive_sha256_matches": null,
+          "container_duration_seconds": "27/2",
+          "duration_seconds": "27/2",
+          "first_pts_seconds": "0",
+          "frame_index_range": [
+            0,
+            107
+          ],
+          "frames": 108,
+          "last_frame_duration_seconds": "1/8",
+          "last_pts_seconds": "107/8",
+          "media_contract": true,
+          "nominal_frame_step_seconds": "1/8",
+          "ordered_decoded_sha256": "426faf8172177bce2b51d3519d4a6b7b20d4b26831ad1c7a526c4351383bea69",
+          "ordered_video_packets_sha256": "914ddb70dc8909e72fe9fad031feb02ce142378697c967cfc2ac27e306b49d92",
+          "packet_count": 108,
+          "pixel_hash_count": 108,
+          "pts_strictly_increasing": true,
+          "pts_zero_based_uniform": true,
+          "sha256": "8e02e688d34445fdd167b2556a648bbce09993c11633154ec74898b92dea1306",
+          "size": [
+            1536,
+            480
+          ],
+          "status": "decoded",
+          "time_base": "1/16384",
+          "unique_decoded_frames": 108,
+          "video_only": true,
+          "video_rate": "8"
+        },
+        "seconds": 4.3273789579980075
+      },
+      "ticket": {
+        "after": "23900e83ba3bb56b5e5e28c27481cc998fed1db918d219a32fd9e182e9781c6b",
+        "before": "e67f85bd01ca0b304d814d07f2c49df68c80ac1161430dfd382aa44e4c64ff50",
+        "script": "9a4b55443cc32b957719b8eb422e9e0724bdc9cad5be7da00032f36a6601f999",
+        "utc": "2027-01-01T04:07:05+00:00"
+      }
+    },
+    "render": {
+      "done": {
+        "peak_parent_MiB": 328.0625,
+        "seconds": 16.477288290974684,
+        "sha": "a100e0f9d331a0ce4f1818693231fcece6b80ebee3d9f79370b85500aa777bdc"
+      },
+      "sha256": "24745413ee197d8c91e0760597dd7c361dd9bb370d99071d3ec2a88f47b42a37",
+      "ticket": {
+        "deps": {
+          "audio": "1149bb8e5f22e03dcdba6c06250ea7ec29b0fb9adb6808125e718a12b4d4660b",
+          "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+          "research/340/clean.png": "ad6f4094e16f8fa3ac2c40a8d47e5bedc4dbf567b6abfc44e0ecf24e0d34a05f",
+          "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+          "research/342/protocol.md": "ff1c1e996c3b4c0c2c28ca361e6a7e6de584fcb97030c582bf98a29ab600f570",
+          "tools/contact342.py": "fa6d01a5ccc1aa1a9499702bbcf34ebdde6e2ca1491fd138c40a4ab4c350ed75",
+          "tools/foley340.py": "e7899c56c87c0d8ffed7c9f7116e13af8ecbd656f314b1ed11678a47e3e5e071",
+          "tools/fragments340.py": "3f3e466e3ef570f9a928d8bca712e49c102d0535c9f483af1f06417d347755a1",
+          "tools/make340.py": "85c01794a5921c44645d497e88d30dd58db867a4f4db07e86a3594d3fcc3c473",
+          "tools/make342.py": "9e8932e742d78810470b81a317408afa04bab2b58c456dadb33c876f9401a5d9",
+          "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+          "tools/print342.py": "b241b8687a2db5d3e69d1109269c325c70e779be3c2e45d5fbf113605a7d52e8",
+          "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+          "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674"
+        },
+        "job": "CV342-render",
+        "utc": 1798776070.918298
+      }
+    },
+    "repair": {
+      "done": {
+        "peak_parent_MiB": 328.859375,
+        "seconds": 18.03113379108254,
+        "sha": "84ae1a5750c37296be0c6223617248dc351340d72e901cee143481cc47762e94"
+      },
+      "sha256": "23900e83ba3bb56b5e5e28c27481cc998fed1db918d219a32fd9e182e9781c6b",
+      "ticket": {
+        "deps": {
+          "audio": "1149bb8e5f22e03dcdba6c06250ea7ec29b0fb9adb6808125e718a12b4d4660b",
+          "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+          "research/340/clean.png": "ad6f4094e16f8fa3ac2c40a8d47e5bedc4dbf567b6abfc44e0ecf24e0d34a05f",
+          "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+          "research/342/protocol.md": "ff1c1e996c3b4c0c2c28ca361e6a7e6de584fcb97030c582bf98a29ab600f570",
+          "research/342/repair.md": "eb8066b5aa7ecf2a4dc6d0c3805d556179f4ed3537a80e8e94fb3bbc5d819ecd",
+          "tools/contact342.py": "0b6c7c79ab4e59e6b7d13cd734e6aee4938f17317799b660b696468d0a9a9926",
+          "tools/foley340.py": "e7899c56c87c0d8ffed7c9f7116e13af8ecbd656f314b1ed11678a47e3e5e071",
+          "tools/fragments340.py": "3f3e466e3ef570f9a928d8bca712e49c102d0535c9f483af1f06417d347755a1",
+          "tools/make340.py": "85c01794a5921c44645d497e88d30dd58db867a4f4db07e86a3594d3fcc3c473",
+          "tools/make342.py": "09975a8493c7a8dc15fda0c4816c34b438e4f05a5c364b5762ca64dd7d3ca3ba",
+          "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+          "tools/pieces342.cpp": "171e68b03119f6779e557c9c856b20744fc5ca5124115d469d8cd00609ab2458",
+          "tools/print342.py": "873e4e8a93707aad705e4e130f513b13aeef18b13fa25b49d188ce531393532f",
+          "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+          "tools/skin342.py": "dfe962c4616e0ec8dc492b80736db09314676fb8e65c12c8b0567b9d7d3de890",
+          "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674"
+        },
+        "job": "CV342-repair",
+        "utc": 1798776388.487067
+      }
+    },
+    "replay": {
+      "done": {
+        "peak_parent_MiB": 342.90625,
+        "seconds": 17.188615207909606,
+        "sha": "84ae1a5750c37296be0c6223617248dc351340d72e901cee143481cc47762e94"
+      },
+      "sha256": "23900e83ba3bb56b5e5e28c27481cc998fed1db918d219a32fd9e182e9781c6b",
+      "ticket": {
+        "deps": {
+          "audio": "1149bb8e5f22e03dcdba6c06250ea7ec29b0fb9adb6808125e718a12b4d4660b",
+          "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+          "research/340/clean.png": "ad6f4094e16f8fa3ac2c40a8d47e5bedc4dbf567b6abfc44e0ecf24e0d34a05f",
+          "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+          "research/342/protocol.md": "ff1c1e996c3b4c0c2c28ca361e6a7e6de584fcb97030c582bf98a29ab600f570",
+          "research/342/repair.md": "eb8066b5aa7ecf2a4dc6d0c3805d556179f4ed3537a80e8e94fb3bbc5d819ecd",
+          "tools/contact342.py": "0b6c7c79ab4e59e6b7d13cd734e6aee4938f17317799b660b696468d0a9a9926",
+          "tools/foley340.py": "e7899c56c87c0d8ffed7c9f7116e13af8ecbd656f314b1ed11678a47e3e5e071",
+          "tools/fragments340.py": "3f3e466e3ef570f9a928d8bca712e49c102d0535c9f483af1f06417d347755a1",
+          "tools/make340.py": "85c01794a5921c44645d497e88d30dd58db867a4f4db07e86a3594d3fcc3c473",
+          "tools/make342.py": "09975a8493c7a8dc15fda0c4816c34b438e4f05a5c364b5762ca64dd7d3ca3ba",
+          "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+          "tools/pieces342.cpp": "171e68b03119f6779e557c9c856b20744fc5ca5124115d469d8cd00609ab2458",
+          "tools/print342.py": "873e4e8a93707aad705e4e130f513b13aeef18b13fa25b49d188ce531393532f",
+          "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+          "tools/skin342.py": "dfe962c4616e0ec8dc492b80736db09314676fb8e65c12c8b0567b9d7d3de890",
+          "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674"
+        },
+        "job": "CV342-replay",
+        "utc": 1798776406.7845912
+      }
+    },
+    "test1": {
+      "done": {
+        "peak_parent_MiB": 324.03125,
+        "seconds": 2.8725757079664618,
+        "sha": "012b6291c961be68e057299a4b663f573dcac97f7b5335c0c83f2dff54a365e7"
+      },
+      "ticket": {
+        "deps": {
+          "audio": "1149bb8e5f22e03dcdba6c06250ea7ec29b0fb9adb6808125e718a12b4d4660b",
+          "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+          "research/340/clean.png": "ad6f4094e16f8fa3ac2c40a8d47e5bedc4dbf567b6abfc44e0ecf24e0d34a05f",
+          "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+          "research/342/protocol.md": "ff1c1e996c3b4c0c2c28ca361e6a7e6de584fcb97030c582bf98a29ab600f570",
+          "tools/contact342.py": "70706fc6480c0a9ca753984c5888a881c2b8c6eb4341d6f63c7ad2ab97da42fc",
+          "tools/foley340.py": "e7899c56c87c0d8ffed7c9f7116e13af8ecbd656f314b1ed11678a47e3e5e071",
+          "tools/fragments340.py": "3f3e466e3ef570f9a928d8bca712e49c102d0535c9f483af1f06417d347755a1",
+          "tools/make340.py": "85c01794a5921c44645d497e88d30dd58db867a4f4db07e86a3594d3fcc3c473",
+          "tools/make342.py": "9e8932e742d78810470b81a317408afa04bab2b58c456dadb33c876f9401a5d9",
+          "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+          "tools/print342.py": "e7c0225543581ba5e2548967c7c10df6867d6de1e17156687121353ceb837a9c",
+          "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+          "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674"
+        },
+        "job": "CV342-test1",
+        "utc": 1798775990.248139
+      }
+    },
+    "test2": {
+      "done": {
+        "peak_parent_MiB": 323.4375,
+        "seconds": 2.8032494159415364,
+        "sha": "910477f07312f98a7c21668643038f3da874b50f695b5661758f2ce3036c6089"
+      },
+      "ticket": {
+        "deps": {
+          "audio": "1149bb8e5f22e03dcdba6c06250ea7ec29b0fb9adb6808125e718a12b4d4660b",
+          "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+          "research/340/clean.png": "ad6f4094e16f8fa3ac2c40a8d47e5bedc4dbf567b6abfc44e0ecf24e0d34a05f",
+          "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+          "research/342/protocol.md": "ff1c1e996c3b4c0c2c28ca361e6a7e6de584fcb97030c582bf98a29ab600f570",
+          "tools/contact342.py": "e2cd07d3ca1f38eed71a3bda9d2fd20100009aabdd4438135c6286fd4c955db9",
+          "tools/foley340.py": "e7899c56c87c0d8ffed7c9f7116e13af8ecbd656f314b1ed11678a47e3e5e071",
+          "tools/fragments340.py": "3f3e466e3ef570f9a928d8bca712e49c102d0535c9f483af1f06417d347755a1",
+          "tools/make340.py": "85c01794a5921c44645d497e88d30dd58db867a4f4db07e86a3594d3fcc3c473",
+          "tools/make342.py": "9e8932e742d78810470b81a317408afa04bab2b58c456dadb33c876f9401a5d9",
+          "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+          "tools/print342.py": "91ae99d5afe0b5a3f3527dce5dcb23d69aefe535ffd91dba72acf22bf0a4595d",
+          "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+          "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674"
+        },
+        "job": "CV342-test2",
+        "utc": 1798776027.274287
+      }
+    },
+    "test3": {
+      "done": {
+        "peak_parent_MiB": 326.46875,
+        "seconds": 2.8603593750158325,
+        "sha": "76eb452f5451fccb3e7e47de9996013a64ecd9429f8f47e58865a4330cd09fb2"
+      },
+      "ticket": {
+        "deps": {
+          "audio": "1149bb8e5f22e03dcdba6c06250ea7ec29b0fb9adb6808125e718a12b4d4660b",
+          "research/339/rear.png": "a19b82f0e1b45e7e7ac60632b901cf02f72559005df6ca6e18fe0e7f9a8cf3f3",
+          "research/340/clean.png": "ad6f4094e16f8fa3ac2c40a8d47e5bedc4dbf567b6abfc44e0ecf24e0d34a05f",
+          "research/340/protocol.md": "8adf6de0bfa27b120a38e84b5e166db320727b14eb1f8f48183dd04656a6fb7e",
+          "research/342/protocol.md": "ff1c1e996c3b4c0c2c28ca361e6a7e6de584fcb97030c582bf98a29ab600f570",
+          "tools/contact342.py": "fa6d01a5ccc1aa1a9499702bbcf34ebdde6e2ca1491fd138c40a4ab4c350ed75",
+          "tools/foley340.py": "e7899c56c87c0d8ffed7c9f7116e13af8ecbd656f314b1ed11678a47e3e5e071",
+          "tools/fragments340.py": "3f3e466e3ef570f9a928d8bca712e49c102d0535c9f483af1f06417d347755a1",
+          "tools/make340.py": "85c01794a5921c44645d497e88d30dd58db867a4f4db07e86a3594d3fcc3c473",
+          "tools/make342.py": "9e8932e742d78810470b81a317408afa04bab2b58c456dadb33c876f9401a5d9",
+          "tools/mesh340.py": "5b0e2736748db7bd848bcbdf85bc4f89e8956bbd43afd5379af721ce7e47c54d",
+          "tools/print342.py": "b241b8687a2db5d3e69d1109269c325c70e779be3c2e45d5fbf113605a7d52e8",
+          "tools/road340.py": "5ac418139cee2bc7da1fb701bf2a2e19c13e44dc0ac26ba20b92460164ca304a",
+          "tools/tri340.cpp": "9bfb8f4df45f8d56ffb053662e05b6ff801d042deb02755e9ed611d09fc6e674"
+        },
+        "job": "CV342-test3",
+        "utc": 1798776056.3063092
+      }
+    }
+  }
+}

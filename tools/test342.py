@@ -14,7 +14,8 @@ def test():
         p=obj.path
         assert np.isfinite(p).all() and obj.hits
         assert np.allclose(p[0,:3],attached(obj.source,obj.pivot,obj.birth))
-        extent=(np.abs(np.sin(p[:,3]))*obj.dim[0]+np.abs(np.cos(p[:,3]))*obj.dim[1])/2
+        extent=(np.sin(p[:,3,None])*obj.hull[:,0]+np.cos(p[:,3,None])*obj.hull[:,1]).max(axis=1)
+        assert np.all(np.abs(obj.geom[0])<=obj.dim/2+1e-10)
         gap=EYE-p[:,1]-extent
         assert gap.min()>-1e-10,(obj.name,gap.min())
         hit=obj.hits[0][0]-obj.birth*20

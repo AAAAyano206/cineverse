@@ -2,6 +2,7 @@
 from lab136 import ROOT, sha, utc, dump, frames, cv2, np
 from shutter341 import plate, expose
 from contact341 import solve
+from release341 import channel, hot, grounded
 from proof337 import center
 from parts341 import apply as parts, SOURCE, PIN
 import sys, time, subprocess, hashlib, json, resource
@@ -24,7 +25,7 @@ def reserve(mode):
     assert mode in ('dev1','dev2','dev3','render','repair','replay')
     assert sha(SOURCE)==PIN and sha(CLEAN)==CLEAN_PIN
     if mode=='repair':assert (PUB/'repair.md').exists()
-    names='lab136 contact341 parts341 shutter341 print341 proof337 matte008 fold077 body009 slide009 air337 damage337 scrape337'.split()
+    names='lab136 contact341 parts341 release341 shutter341 print341 proof337 matte008 fold077 body009 slide009 air337 damage337 scrape337'.split()
     deps={f'tools/{n}.py':sha(ROOT/'tools'/(n+'.py')) for n in names}
     deps['research/341/protocol.md']=sha(PUB/'protocol.md')
     ticket=dict(source=PIN,auxiliary=CLEAN_PIN,inputs=deps,
@@ -48,9 +49,12 @@ def generate(indices):
     bank={}
     for f,src in frames(SOURCE,need):
         bank[f]=plate(src,f,old.get(f))
+        channel(bank[f],f)
         for k in ([f-1,215] if f==215 else [f-1]):
             if k not in selected:continue
             b,stats=expose(bank[max(0,k-1)],bank[k],bank[min(215,k+1)],k)
+            hot(b,k)
+            grounded(b,k)
             n=parts(b,k) if k>=72 else 0
             yield k,b,dict(f=k,trail_px=[round(a,3) for a in stats],parts=int(n))
         for key in list(bank):

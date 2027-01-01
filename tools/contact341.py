@@ -91,4 +91,3 @@ if __name__=='__main__':
             print(r['f'],np.round(r['pose'],3),round(r['peak_N']/1e3,1),
                   np.round(np.array(r['plastic'])*100).astype(int),
                   round(r['closest_m'],4),round(r['max_unresolved_m'],5))
-

@@ -4,7 +4,7 @@ from print342 import *
 import sys,resource,time
 HOME342=ROOT/'.local/b342'
 base.NAME='Cineverse-Rainline-342.mp4'
-PIN=base.PIN+['tools/contact342.py','tools/print342.py','tools/make342.py','research/342/protocol.md']
+PIN=base.PIN+['tools/skin342.py','tools/pieces342.cpp','research/342/repair.md','tools/contact342.py','tools/print342.py','tools/make342.py','research/342/protocol.md']
 def main(mode):
     assert mode in ('test1','test2','test3','render','repair','replay')
     deps={x:sha(ROOT/x) for x in PIN}

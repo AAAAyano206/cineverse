@@ -6,6 +6,12 @@
 
 [五分钟交付路线与 42 项技术取舍](docs/plan.md) · [阶段验收](docs/gates.md) · [研究台账](research/ledger.md)
 
+## 341–342 · 翻覆后的快门、零件脱落与车顶接触
+
+[后方追拍，4.5 秒有声](research/342/Cineverse-Rainline-342.mp4) · [340 与 342 慢放对比](research/342/Rainline-340-vs-342.mp4) · [逐帧审片](research/340/watch.html) · [双车九秒修订](research/341/README.md) · [近景记录](research/342/README.md)
+
+341 在原翻车镜头上加入车顶六处分区受力、回弹、局部曝光、碎片和落地声。342 以新的追拍曝光重算有厚度的脱落件和湿地接触。首印盲评对落地和零件来源提出异议，两片均完成返工和复算，未获电影签收。核验用 `python3 -B tools/check342.py`。
+
 ## 337–340 · 九秒双车修订与独立尾向滑停
 
 [播放尾向滑停，4.5 秒有声](research/340/Cineverse-Rainline-340.mp4) · [离线审片页](research/340/watch.html) · [双车九秒修订和慢放](research/337/README.md) · [实车六秒短轨](research/338/README.md) · [新建参考](research/339/README.md) · [尾向返工和检查](research/340/README.md)

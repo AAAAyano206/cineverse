@@ -70,7 +70,7 @@ def damp_sparks(b,f,clean):
     active=float(row(f)['peak_N'])
     trailing=float(row(f-1)['peak_N'])
     weight=min(1.,(active+.28*trailing)/20000.)
-    k=.59*weight
+    k=.78*weight
     # Avoid propagating the two encoders' small quantisation differences.
     mask=ramp((hot-4.)/18.)*(1.-k)
     target[:]=np.rint(np.clip(target-delta*mask[...,None],0,255)).astype(np.uint8)
@@ -135,7 +135,7 @@ def kick(f):
         amp=max(0.,force.sum()-720.)/3900.
         h=f-k
         out+=amp*math.exp(-.385*h)*np.array([1.85*math.sin(1.84*h),
-                                               4.2*math.sin(2.38*h)])
+                                               3.25*math.sin(2.38*h)])
     return out
 
 
@@ -210,4 +210,3 @@ def expose(prev,b,after,f):
     if f>=69:
         stats=stats+(float(np.median(length[shell>.93])),float(np.median(length[shell<.02])))
     return np.rint(255*np.sqrt(np.minimum(1.,output/n))).astype(np.uint8),stats
-

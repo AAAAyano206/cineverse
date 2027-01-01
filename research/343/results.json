@@ -1,0 +1,422 @@
+{
+  "external_requests": 0,
+  "film_accepted": false,
+  "held": {
+    "checked": 120,
+    "min_ncc": 0.999612,
+    "peak_integer_px": 0,
+    "points": [
+      [
+        525,
+        281
+      ],
+      [
+        623,
+        360
+      ],
+      [
+        703,
+        367
+      ],
+      [
+        790,
+        396
+      ]
+    ],
+    "start": 186
+  },
+  "job_seconds_including_shell": 136.45070083298125,
+  "jobs": {
+    "compare": {
+      "done": {
+        "media": {
+          "archive_sha256_matches": null,
+          "container_duration_seconds": "20",
+          "duration_seconds": "20",
+          "first_pts_seconds": "0",
+          "frame_index_range": [
+            0,
+            159
+          ],
+          "frames": 160,
+          "last_frame_duration_seconds": "1/8",
+          "last_pts_seconds": "159/8",
+          "media_contract": true,
+          "nominal_frame_step_seconds": "1/8",
+          "pts_strictly_increasing": true,
+          "pts_zero_based_uniform": true,
+          "sha256": "813a7f31c4c7c5ddda4c48365bfe72f27a281b8e8505549abe7f027bf3110560",
+          "size": [
+            1536,
+            480
+          ],
+          "status": "decoded",
+          "time_base": "1/16384",
+          "video_only": true,
+          "video_rate": "8"
+        },
+        "seconds": 7.004300832981244
+      },
+      "ticket": {
+        "after": "842795ee459eab26e7d13e6fefd61c8df1d2f7de5303adff3065d2a62b4eb6b8",
+        "before": "3e3fbd0985e036fbd48076426940461a9eb06d6043606a3dbe816cb6c2d83524",
+        "script": "2b56d6078100facd34d194f65043eef2b1ddf7538eb9e15b120943577ac9d0ff",
+        "utc": "2027-01-01T04:38:12+00:00"
+      }
+    },
+    "dev1": {
+      "done": {
+        "parent_MiB": 557.2,
+        "result": "eb79001d590304b4d07895c13b037d24ab8cbd46e43f2a30dce8b7cbe7a219a2",
+        "s": 5.7036
+      },
+      "ticket": {
+        "id": "CV343-dev1",
+        "recipe": {
+          "auxiliary": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+          "baseline": "3e3fbd0985e036fbd48076426940461a9eb06d6043606a3dbe816cb6c2d83524",
+          "events": "515353c0b463405fe8f2ec0e2914c00b7a005fa69eae1fbfe120b5653cca6303",
+          "inputs": {
+            "research/343/protocol.md": "43fa3062774c5671d8ee5c915e29ab21d8c5f774752d859e7ddd297311c01e83",
+            "tools/air337.py": "7e2dcbdb269ee23f4ec19d0cfa2ebebc0b08d5197f04d9ddff12ab03049acbca",
+            "tools/body009.py": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+            "tools/cabin008.py": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+            "tools/cage008.py": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+            "tools/contact341.py": "bac8285e5706fdf04b0ab5bc45c0447e96fb6cf8c1b8a03d5624be902da8a6af",
+            "tools/contact343.py": "93ef97bc720281f13eae44e26dfcff1b7e5b003be28570d510da83e877946f58",
+            "tools/damage337.py": "49d0be3820072d2602c0b20954142599bb8f5a167d46b00762374904b8e199b4",
+            "tools/fold077.py": "1c5438940204c08be9a9fad9e4bde535823cfbe859861637862bfd0e735643df",
+            "tools/impact007.py": "71a368cf77d307312e511aa098c17ed7b1128616afca9b9bccfc768f3d4ca15e",
+            "tools/lab136.py": "1ada35ac36c4afb03683b1f8c015a29e6586ba9da48bed864e4255da7279ab9b",
+            "tools/matte008.py": "62d829c72a2a44de69ce28acedeb65b2733045701963c942dd68d21c40ac3e01",
+            "tools/parts341.py": "847182e1461647f6ab75f3b5985394a5b517760ff3deaa2379056d7214f06f83",
+            "tools/print341.py": "96636e4acd9ceae8e5a32e51dca542b54caf52b738823a24e13cd31bc48735fa",
+            "tools/print343.py": "95d7bb6a1d9900d890d0aace858b577c6aed746d0a89e7408b9d1cd1713327bc",
+            "tools/proof337.py": "16bd7fb9296f5eecef0fa2569c6b143b9af4336176e1b0d1e67b5446ae9706c0",
+            "tools/release341.py": "d61794814cd50a5edcf7997cdc08334e4e7e5e4d802b22bb8ede56a44d3e4976",
+            "tools/rest341.py": "28fa7f205b09d134160c2c58da26d0602976874a403e2fa9be38704127b92767",
+            "tools/road009.py": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+            "tools/scrape337.py": "2ec8216ca9aeda03934d6f35d84a41966455396153645e1c8d51a2eabdc9028e",
+            "tools/shell007.py": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+            "tools/shutter341.py": "e25c71b7087ab88a088658229151b352d5142df3ed96e5b3b967fdac8ee37c51",
+            "tools/shutter343.py": "fafcd382e8453a1fba5439804a0c5fd200098deb4d30ab1e9fc7bcf3c77b32b8",
+            "tools/slide009.py": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+            "tools/sparks007.py": "7d645144159849364a606cc97dd60d7327b765b9ccc3a8fe10a71f7b495c6ede"
+          },
+          "selected": [
+            0,
+            34,
+            44,
+            51,
+            57,
+            62,
+            67,
+            69,
+            72,
+            74,
+            77,
+            80,
+            85,
+            93,
+            101,
+            114,
+            128,
+            153,
+            180,
+            186,
+            215
+          ],
+          "sound": "6f1116409ab05b35f5f5b3951d0d6256bbff9a676000ea651f266d0ab40d3c79",
+          "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2"
+        },
+        "requests": 0,
+        "utc": "2027-01-01T04:32:04+00:00"
+      }
+    },
+    "dev2": {
+      "done": {
+        "parent_MiB": 579.6,
+        "result": "0d84e9db3b449b452d9628b12d2c59cd675aedf945b31a87c19fdacf710d2e72",
+        "s": 5.7941
+      },
+      "ticket": {
+        "id": "CV343-dev2",
+        "recipe": {
+          "auxiliary": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+          "baseline": "3e3fbd0985e036fbd48076426940461a9eb06d6043606a3dbe816cb6c2d83524",
+          "events": "515353c0b463405fe8f2ec0e2914c00b7a005fa69eae1fbfe120b5653cca6303",
+          "inputs": {
+            "research/343/protocol.md": "43fa3062774c5671d8ee5c915e29ab21d8c5f774752d859e7ddd297311c01e83",
+            "tools/air337.py": "7e2dcbdb269ee23f4ec19d0cfa2ebebc0b08d5197f04d9ddff12ab03049acbca",
+            "tools/body009.py": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+            "tools/cabin008.py": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+            "tools/cage008.py": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+            "tools/contact341.py": "bac8285e5706fdf04b0ab5bc45c0447e96fb6cf8c1b8a03d5624be902da8a6af",
+            "tools/contact343.py": "f500032e8f1e4582bfac6f04e2039517d56746ba5e712d561e3a85c1c4b88ed8",
+            "tools/damage337.py": "49d0be3820072d2602c0b20954142599bb8f5a167d46b00762374904b8e199b4",
+            "tools/fold077.py": "1c5438940204c08be9a9fad9e4bde535823cfbe859861637862bfd0e735643df",
+            "tools/impact007.py": "71a368cf77d307312e511aa098c17ed7b1128616afca9b9bccfc768f3d4ca15e",
+            "tools/lab136.py": "1ada35ac36c4afb03683b1f8c015a29e6586ba9da48bed864e4255da7279ab9b",
+            "tools/matte008.py": "62d829c72a2a44de69ce28acedeb65b2733045701963c942dd68d21c40ac3e01",
+            "tools/parts341.py": "847182e1461647f6ab75f3b5985394a5b517760ff3deaa2379056d7214f06f83",
+            "tools/print341.py": "96636e4acd9ceae8e5a32e51dca542b54caf52b738823a24e13cd31bc48735fa",
+            "tools/print343.py": "4ed68dfbbe027e65e37e9c24bec3b13035f46dd4900354f24a4b65d75639b1f5",
+            "tools/proof337.py": "16bd7fb9296f5eecef0fa2569c6b143b9af4336176e1b0d1e67b5446ae9706c0",
+            "tools/release341.py": "d61794814cd50a5edcf7997cdc08334e4e7e5e4d802b22bb8ede56a44d3e4976",
+            "tools/rest341.py": "28fa7f205b09d134160c2c58da26d0602976874a403e2fa9be38704127b92767",
+            "tools/road009.py": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+            "tools/scrape337.py": "2ec8216ca9aeda03934d6f35d84a41966455396153645e1c8d51a2eabdc9028e",
+            "tools/shell007.py": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+            "tools/shutter341.py": "e25c71b7087ab88a088658229151b352d5142df3ed96e5b3b967fdac8ee37c51",
+            "tools/shutter343.py": "a7bd20201ca851a86b459dddbef7d431948e20b4ec9251a2d9f53eca78dc78ca",
+            "tools/slide009.py": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+            "tools/sparks007.py": "7d645144159849364a606cc97dd60d7327b765b9ccc3a8fe10a71f7b495c6ede"
+          },
+          "selected": [
+            0,
+            34,
+            44,
+            51,
+            57,
+            62,
+            67,
+            69,
+            72,
+            74,
+            77,
+            80,
+            85,
+            93,
+            101,
+            114,
+            128,
+            153,
+            180,
+            186,
+            215
+          ],
+          "sound": "6f1116409ab05b35f5f5b3951d0d6256bbff9a676000ea651f266d0ab40d3c79",
+          "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2"
+        },
+        "requests": 0,
+        "utc": "2027-01-01T04:33:01+00:00"
+      }
+    },
+    "dev3": {
+      "done": {
+        "parent_MiB": 617.3,
+        "result": "92bbb59b2190340278f42356a25525c3521afc69fa982f0920edc8e18ff52887",
+        "s": 6.0605
+      },
+      "ticket": {
+        "id": "CV343-dev3",
+        "recipe": {
+          "auxiliary": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+          "baseline": "3e3fbd0985e036fbd48076426940461a9eb06d6043606a3dbe816cb6c2d83524",
+          "events": "515353c0b463405fe8f2ec0e2914c00b7a005fa69eae1fbfe120b5653cca6303",
+          "inputs": {
+            "research/343/protocol.md": "43fa3062774c5671d8ee5c915e29ab21d8c5f774752d859e7ddd297311c01e83",
+            "research/343/repair.md": "f387dda401ee3412bb7276a134b075b352571482f036733faddbe8c55beeb70f",
+            "tools/air337.py": "7e2dcbdb269ee23f4ec19d0cfa2ebebc0b08d5197f04d9ddff12ab03049acbca",
+            "tools/body009.py": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+            "tools/cabin008.py": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+            "tools/cage008.py": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+            "tools/contact341.py": "bac8285e5706fdf04b0ab5bc45c0447e96fb6cf8c1b8a03d5624be902da8a6af",
+            "tools/contact343.py": "1e1da85949b86fc41d8648403b1a8f6f1506ed058343d68483a5547c2e0131da",
+            "tools/damage337.py": "49d0be3820072d2602c0b20954142599bb8f5a167d46b00762374904b8e199b4",
+            "tools/fold077.py": "1c5438940204c08be9a9fad9e4bde535823cfbe859861637862bfd0e735643df",
+            "tools/impact007.py": "71a368cf77d307312e511aa098c17ed7b1128616afca9b9bccfc768f3d4ca15e",
+            "tools/lab136.py": "1ada35ac36c4afb03683b1f8c015a29e6586ba9da48bed864e4255da7279ab9b",
+            "tools/matte008.py": "62d829c72a2a44de69ce28acedeb65b2733045701963c942dd68d21c40ac3e01",
+            "tools/parts341.py": "847182e1461647f6ab75f3b5985394a5b517760ff3deaa2379056d7214f06f83",
+            "tools/print341.py": "96636e4acd9ceae8e5a32e51dca542b54caf52b738823a24e13cd31bc48735fa",
+            "tools/print343.py": "ac676d28e7858a0533ea00d0666a37010f07ad679b016d4501a97d5e6e182525",
+            "tools/proof337.py": "16bd7fb9296f5eecef0fa2569c6b143b9af4336176e1b0d1e67b5446ae9706c0",
+            "tools/release341.py": "d61794814cd50a5edcf7997cdc08334e4e7e5e4d802b22bb8ede56a44d3e4976",
+            "tools/rest341.py": "28fa7f205b09d134160c2c58da26d0602976874a403e2fa9be38704127b92767",
+            "tools/road009.py": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+            "tools/scrape337.py": "2ec8216ca9aeda03934d6f35d84a41966455396153645e1c8d51a2eabdc9028e",
+            "tools/shell007.py": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+            "tools/shutter341.py": "e25c71b7087ab88a088658229151b352d5142df3ed96e5b3b967fdac8ee37c51",
+            "tools/shutter343.py": "bcc91cdca2252b11834b6c67fdc76e32c530d81b3a9716441e6809f1462eb072",
+            "tools/slide009.py": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+            "tools/sparks007.py": "7d645144159849364a606cc97dd60d7327b765b9ccc3a8fe10a71f7b495c6ede"
+          },
+          "selected": [
+            0,
+            34,
+            44,
+            51,
+            57,
+            62,
+            67,
+            69,
+            72,
+            74,
+            77,
+            80,
+            85,
+            93,
+            101,
+            114,
+            128,
+            153,
+            180,
+            186,
+            215
+          ],
+          "sound": "6f1116409ab05b35f5f5b3951d0d6256bbff9a676000ea651f266d0ab40d3c79",
+          "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2"
+        },
+        "requests": 0,
+        "utc": "2027-01-01T04:36:12+00:00"
+      }
+    },
+    "render": {
+      "done": {
+        "parent_MiB": 602.2,
+        "result": "af051e644d0b00c59cf13ee4a6aadbe4c5244531fd2b07007baec80e3f364498",
+        "s": 34.2481
+      },
+      "sha256": "d6606c71944e6b0fc518de363d6d3f2edcf702a536fd1f938e347c2504b9dbae",
+      "ticket": {
+        "id": "CV343-render",
+        "recipe": {
+          "auxiliary": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+          "baseline": "3e3fbd0985e036fbd48076426940461a9eb06d6043606a3dbe816cb6c2d83524",
+          "events": "515353c0b463405fe8f2ec0e2914c00b7a005fa69eae1fbfe120b5653cca6303",
+          "inputs": {
+            "research/343/protocol.md": "43fa3062774c5671d8ee5c915e29ab21d8c5f774752d859e7ddd297311c01e83",
+            "tools/air337.py": "7e2dcbdb269ee23f4ec19d0cfa2ebebc0b08d5197f04d9ddff12ab03049acbca",
+            "tools/body009.py": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+            "tools/cabin008.py": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+            "tools/cage008.py": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+            "tools/contact341.py": "bac8285e5706fdf04b0ab5bc45c0447e96fb6cf8c1b8a03d5624be902da8a6af",
+            "tools/contact343.py": "f500032e8f1e4582bfac6f04e2039517d56746ba5e712d561e3a85c1c4b88ed8",
+            "tools/damage337.py": "49d0be3820072d2602c0b20954142599bb8f5a167d46b00762374904b8e199b4",
+            "tools/fold077.py": "1c5438940204c08be9a9fad9e4bde535823cfbe859861637862bfd0e735643df",
+            "tools/impact007.py": "71a368cf77d307312e511aa098c17ed7b1128616afca9b9bccfc768f3d4ca15e",
+            "tools/lab136.py": "1ada35ac36c4afb03683b1f8c015a29e6586ba9da48bed864e4255da7279ab9b",
+            "tools/matte008.py": "62d829c72a2a44de69ce28acedeb65b2733045701963c942dd68d21c40ac3e01",
+            "tools/parts341.py": "847182e1461647f6ab75f3b5985394a5b517760ff3deaa2379056d7214f06f83",
+            "tools/print341.py": "96636e4acd9ceae8e5a32e51dca542b54caf52b738823a24e13cd31bc48735fa",
+            "tools/print343.py": "4ed68dfbbe027e65e37e9c24bec3b13035f46dd4900354f24a4b65d75639b1f5",
+            "tools/proof337.py": "16bd7fb9296f5eecef0fa2569c6b143b9af4336176e1b0d1e67b5446ae9706c0",
+            "tools/release341.py": "d61794814cd50a5edcf7997cdc08334e4e7e5e4d802b22bb8ede56a44d3e4976",
+            "tools/rest341.py": "28fa7f205b09d134160c2c58da26d0602976874a403e2fa9be38704127b92767",
+            "tools/road009.py": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+            "tools/scrape337.py": "2ec8216ca9aeda03934d6f35d84a41966455396153645e1c8d51a2eabdc9028e",
+            "tools/shell007.py": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+            "tools/shutter341.py": "e25c71b7087ab88a088658229151b352d5142df3ed96e5b3b967fdac8ee37c51",
+            "tools/shutter343.py": "a7bd20201ca851a86b459dddbef7d431948e20b4ec9251a2d9f53eca78dc78ca",
+            "tools/slide009.py": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+            "tools/sparks007.py": "7d645144159849364a606cc97dd60d7327b765b9ccc3a8fe10a71f7b495c6ede"
+          },
+          "selected": "all",
+          "sound": "6f1116409ab05b35f5f5b3951d0d6256bbff9a676000ea651f266d0ab40d3c79",
+          "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2"
+        },
+        "requests": 0,
+        "utc": "2027-01-01T04:33:14+00:00"
+      }
+    },
+    "repair": {
+      "done": {
+        "parent_MiB": 553.4,
+        "result": "d93f7144693e3daf2448e1662dcc6fbb1db4517aae36a13dab9db451451588e9",
+        "s": 37.8113
+      },
+      "sha256": "842795ee459eab26e7d13e6fefd61c8df1d2f7de5303adff3065d2a62b4eb6b8",
+      "ticket": {
+        "id": "CV343-repair",
+        "recipe": {
+          "auxiliary": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+          "baseline": "3e3fbd0985e036fbd48076426940461a9eb06d6043606a3dbe816cb6c2d83524",
+          "events": "515353c0b463405fe8f2ec0e2914c00b7a005fa69eae1fbfe120b5653cca6303",
+          "inputs": {
+            "research/343/protocol.md": "43fa3062774c5671d8ee5c915e29ab21d8c5f774752d859e7ddd297311c01e83",
+            "research/343/repair.md": "f387dda401ee3412bb7276a134b075b352571482f036733faddbe8c55beeb70f",
+            "tools/air337.py": "7e2dcbdb269ee23f4ec19d0cfa2ebebc0b08d5197f04d9ddff12ab03049acbca",
+            "tools/body009.py": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+            "tools/cabin008.py": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+            "tools/cage008.py": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+            "tools/contact341.py": "bac8285e5706fdf04b0ab5bc45c0447e96fb6cf8c1b8a03d5624be902da8a6af",
+            "tools/contact343.py": "1e1da85949b86fc41d8648403b1a8f6f1506ed058343d68483a5547c2e0131da",
+            "tools/damage337.py": "49d0be3820072d2602c0b20954142599bb8f5a167d46b00762374904b8e199b4",
+            "tools/fold077.py": "1c5438940204c08be9a9fad9e4bde535823cfbe859861637862bfd0e735643df",
+            "tools/impact007.py": "71a368cf77d307312e511aa098c17ed7b1128616afca9b9bccfc768f3d4ca15e",
+            "tools/lab136.py": "1ada35ac36c4afb03683b1f8c015a29e6586ba9da48bed864e4255da7279ab9b",
+            "tools/matte008.py": "62d829c72a2a44de69ce28acedeb65b2733045701963c942dd68d21c40ac3e01",
+            "tools/parts341.py": "847182e1461647f6ab75f3b5985394a5b517760ff3deaa2379056d7214f06f83",
+            "tools/print341.py": "96636e4acd9ceae8e5a32e51dca542b54caf52b738823a24e13cd31bc48735fa",
+            "tools/print343.py": "ac676d28e7858a0533ea00d0666a37010f07ad679b016d4501a97d5e6e182525",
+            "tools/proof337.py": "16bd7fb9296f5eecef0fa2569c6b143b9af4336176e1b0d1e67b5446ae9706c0",
+            "tools/release341.py": "d61794814cd50a5edcf7997cdc08334e4e7e5e4d802b22bb8ede56a44d3e4976",
+            "tools/rest341.py": "28fa7f205b09d134160c2c58da26d0602976874a403e2fa9be38704127b92767",
+            "tools/road009.py": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+            "tools/scrape337.py": "2ec8216ca9aeda03934d6f35d84a41966455396153645e1c8d51a2eabdc9028e",
+            "tools/shell007.py": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+            "tools/shutter341.py": "e25c71b7087ab88a088658229151b352d5142df3ed96e5b3b967fdac8ee37c51",
+            "tools/shutter343.py": "e02a80a1105a1c2c4a48d7c9bb4d46d4a2c39e9bd0c14375970c8f521ef1a560",
+            "tools/slide009.py": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+            "tools/sparks007.py": "7d645144159849364a606cc97dd60d7327b765b9ccc3a8fe10a71f7b495c6ede"
+          },
+          "selected": "all",
+          "sound": "6f1116409ab05b35f5f5b3951d0d6256bbff9a676000ea651f266d0ab40d3c79",
+          "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2"
+        },
+        "requests": 0,
+        "utc": "2027-01-01T04:36:30+00:00"
+      }
+    },
+    "replay": {
+      "done": {
+        "parent_MiB": 655.7,
+        "result": "d93f7144693e3daf2448e1662dcc6fbb1db4517aae36a13dab9db451451588e9",
+        "s": 39.8288
+      },
+      "sha256": "842795ee459eab26e7d13e6fefd61c8df1d2f7de5303adff3065d2a62b4eb6b8",
+      "ticket": {
+        "id": "CV343-replay",
+        "recipe": {
+          "auxiliary": "cfbf091055a3429fd820809b546a4ea49ff2b5e5e82004f632aac3209e566d40",
+          "baseline": "3e3fbd0985e036fbd48076426940461a9eb06d6043606a3dbe816cb6c2d83524",
+          "events": "515353c0b463405fe8f2ec0e2914c00b7a005fa69eae1fbfe120b5653cca6303",
+          "inputs": {
+            "research/343/protocol.md": "43fa3062774c5671d8ee5c915e29ab21d8c5f774752d859e7ddd297311c01e83",
+            "research/343/repair.md": "f387dda401ee3412bb7276a134b075b352571482f036733faddbe8c55beeb70f",
+            "tools/air337.py": "7e2dcbdb269ee23f4ec19d0cfa2ebebc0b08d5197f04d9ddff12ab03049acbca",
+            "tools/body009.py": "ec1a5dd08a91ec99e1ddcb308b5b5bc97c74df472200a7994a8b43859e39d21c",
+            "tools/cabin008.py": "e80257c62f52f64dd09065ac4383422ae14ec05603464fdadba28ce70aafd9b3",
+            "tools/cage008.py": "225feadf8db4fe02225e7595bfb9d7a02cff1a45b8cab6d33b15bac9f2787c3e",
+            "tools/contact341.py": "bac8285e5706fdf04b0ab5bc45c0447e96fb6cf8c1b8a03d5624be902da8a6af",
+            "tools/contact343.py": "1e1da85949b86fc41d8648403b1a8f6f1506ed058343d68483a5547c2e0131da",
+            "tools/damage337.py": "49d0be3820072d2602c0b20954142599bb8f5a167d46b00762374904b8e199b4",
+            "tools/fold077.py": "1c5438940204c08be9a9fad9e4bde535823cfbe859861637862bfd0e735643df",
+            "tools/impact007.py": "71a368cf77d307312e511aa098c17ed7b1128616afca9b9bccfc768f3d4ca15e",
+            "tools/lab136.py": "1ada35ac36c4afb03683b1f8c015a29e6586ba9da48bed864e4255da7279ab9b",
+            "tools/matte008.py": "62d829c72a2a44de69ce28acedeb65b2733045701963c942dd68d21c40ac3e01",
+            "tools/parts341.py": "847182e1461647f6ab75f3b5985394a5b517760ff3deaa2379056d7214f06f83",
+            "tools/print341.py": "96636e4acd9ceae8e5a32e51dca542b54caf52b738823a24e13cd31bc48735fa",
+            "tools/print343.py": "ac676d28e7858a0533ea00d0666a37010f07ad679b016d4501a97d5e6e182525",
+            "tools/proof337.py": "16bd7fb9296f5eecef0fa2569c6b143b9af4336176e1b0d1e67b5446ae9706c0",
+            "tools/release341.py": "d61794814cd50a5edcf7997cdc08334e4e7e5e4d802b22bb8ede56a44d3e4976",
+            "tools/rest341.py": "28fa7f205b09d134160c2c58da26d0602976874a403e2fa9be38704127b92767",
+            "tools/road009.py": "f6afe2c4c69aa84ea1d743bab24c263c9c002001a4cb8bb84921f6bf611fd70c",
+            "tools/scrape337.py": "2ec8216ca9aeda03934d6f35d84a41966455396153645e1c8d51a2eabdc9028e",
+            "tools/shell007.py": "8ea55c383878b4356f97d98f3195b5e94746e6dd3561a743dfe5fb3b3d06b124",
+            "tools/shutter341.py": "e25c71b7087ab88a088658229151b352d5142df3ed96e5b3b967fdac8ee37c51",
+            "tools/shutter343.py": "e02a80a1105a1c2c4a48d7c9bb4d46d4a2c39e9bd0c14375970c8f521ef1a560",
+            "tools/slide009.py": "94cfd7aee5668c13aec1445cfc8afe2587b82c07410010fc60cb2357168bb820",
+            "tools/sparks007.py": "7d645144159849364a606cc97dd60d7327b765b9ccc3a8fe10a71f7b495c6ede"
+          },
+          "selected": "all",
+          "sound": "6f1116409ab05b35f5f5b3951d0d6256bbff9a676000ea651f266d0ab40d3c79",
+          "source": "7394fe75f0c7232fea775031bc0ea1d1eff72a873fab0a731d772c17c75cada2"
+        },
+        "requests": 0,
+        "utc": "2027-01-01T04:37:23+00:00"
+      }
+    }
+  }
+}

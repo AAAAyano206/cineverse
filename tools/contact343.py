@@ -5,7 +5,7 @@ import contact341 as model
 from rest341 import static_patch, rests
 from shutter341 import outline, mask_of, roi, ramp
 from slide009 import sample, STOP
-from parts341 import PARTS, ROAD
+from parts341 import PARTS, ROAD, pose, faces_at
 from scrape337 import contact
 from fold077 import joints
 
@@ -77,7 +77,8 @@ def shell(b,f):
     impulse=sum(r['impulse_Ns'])
     support=0. if gap>.001 else min(1.,impulse/900.)
     pressure=span*(.48*np.exp(-((z+3.)/4.5)**2)+.21*np.exp(-((z+7.)/14.)**2))
-    shadow=(1.-mask)*pressure*(.16+.84*support)
+    edge_contact=np.exp(-((z+1.9)/1.8)**2)*span
+    shadow=(1.-mask)*(pressure*(.16+.84*support)+.24*edge_contact*support)
     crease=buckle*np.minimum(.46,local*4.)*mask
     raw=bent*(1.-shadow-crease)[...,None]
     target[:]=np.clip(np.rint(raw),0,255).astype(np.uint8)
@@ -115,8 +116,17 @@ def sockets(b,f):
         code=np.exp(-((np.abs(u)-.69*half)/1.8)**2-((line-1.)/2.3)**2)
         face=np.exp(-((line-.45)/1.7)**2)*span
         light=(1.-opened)*face*(53.+glint*32.)+opened*lip*(12.+68.*glint)*(.31+.69*ramp((np.sin(.17*u)+.8)/1.5))
+        # Torn tabs at the two former attachment points. Show the near
+        # machined face during peeling, then a broken back wall in shadow.
+        phase=F(ramp((f-p.birth+2.)/2.))
+        latch=np.exp(-((np.abs(u)-half*.76)/3.3)**2)
+        diagonal=line-.43*(np.abs(u)-half*.76)
+        bevel=latch*np.exp(-((diagonal-2.7)/1.3)**2)
+        flank=np.exp(-((line+width-.7)/1.14)**2)*span*glint
+        light+=phase*(bevel*138.+opened*flank*36.)
+        light+=(1.-opened)*phase*span*np.exp(-((line-1.8)/.93)**2)*62.
         light=cv2.GaussianBlur(F(light),(0,0),.58)
-        mat=(1.-opened*(.68*slot+.15*code))
+        mat=(1.-opened*(.75*slot+.18*code))
         z[:]=np.rint(np.clip(z*mat[...,None]+light[...,None]*F([1.04,1.,.88]),0,255)).astype(np.uint8)
     # A small upward correction of the lip during the measured air gap.
     # Isolate the inner side of the body so painted road lines never bend.
@@ -181,3 +191,55 @@ def water(b,f):
                      1,cv2.LINE_AA,2)
     spray=cv2.GaussianBlur(glints,(0,0),.72)*(1.-.94*mask)
     patch[:]=np.rint(np.clip(patch*(1.-shadow[...,None])+spray[...,None]*F([1.04,1.,.9]),0,255)).astype(np.uint8)
+
+
+def reflection(b,f):
+    """Short wet returns from projected volume, with footprint at the same time."""
+    if not 73<=f<128:return
+    for i,p in enumerate(PARTS[:2]):
+        if f<=p.birth:continue
+        q,g,_,_,height=pose(p,f)
+        if g[:,0].max() < -32 or g[:,1].min()>780:continue
+        l,t=np.maximum([0,0],np.floor(g.min(0)-[54,28]).astype(int))
+        h,d=np.minimum([1344,768],np.ceil(g.max(0)+[46,62]).astype(int))
+        if l>=h or t>=d:continue
+        patch=b[t:d,l:h]
+        y,x=np.indices(patch.shape[:2],dtype=F)
+        film=np.zeros((*x.shape,4),F)
+        shade=np.zeros_like(x)
+        # The short reflection and shadow move with the part through exposure.
+        # Use its projected underside, not a second copy of the actual image.
+        for u in np.linspace(-.17,.17,5):
+            q,g,r,faces,z=pose(p,f+u)
+            local=g-[l,t]
+            tile=np.zeros_like(film,dtype=np.uint8)
+            below=local+(g-q)*[.81,.87]+[0,2.]
+            pts=np.int32(np.rint(8.*below))
+            for face,color in faces_at(p,r,faces):
+                cv2.fillConvexPoly(tile,pts[face],color,cv2.LINE_AA,3)
+            film+=tile*.2
+            mat=np.zeros_like(shade)
+            hull=cv2.convexHull(np.int32(np.rint(8.*(local+[2.,3.]))))
+            cv2.fillConvexPoly(mat,hull,1.,shift=3)
+            shade+=mat*.2
+        # A floating piece produces a broader low-contrast footprint. A
+        # settled edge darkens on contact and has a tiny bright water lip.
+        blur=cv2.GaussianBlur(shade,(0,0),3.3+height*12.,sigmaY=2.1+height*13.)
+        ellipse=cv2.GaussianBlur(shade,(0,0),8.6+height*9.,sigmaY=4.8+height*10.)
+        shadow=(.34*blur+.32*ellipse)*np.exp(-height*4.1)
+        rng=np.random.default_rng(830+i)
+        distortion=cv2.resize(rng.standard_normal((d-t,max(2,(h-l)//11)),dtype=F),x.shape[::-1])
+        spread=1.85+height*6.
+        film=cv2.GaussianBlur(film,(0,0),spread,sigmaY=2.3+height*17.)
+        film=cv2.remap(film,x+distortion*1.8,y+distortion*.47,cv2.INTER_LINEAR)
+        vis=.44*np.exp(-height*7.)*np.clip(1.+distortion*.31,.12,1.65)
+        offset=np.maximum(0.,y-(g[:,1].mean()-t))
+        vis*=np.exp(-offset/17.)
+        back=patch*(1.-shadow[...,None])
+        return_light=film[:,:,:3]*F([.74,.70,.61])-back*film[:,:,3:]/255.
+        back+=return_light*vis[...,None]
+        # Short, broken highlights just outside the contact patch.
+        rim=np.maximum(0.,cv2.GaussianBlur(shade,(0,0),1.5)-shade)
+        rim*=np.clip(.6+distortion,.0,2.)*np.exp(-height*21.)
+        back+=rim[...,None]*F([31.,29.,24.])
+        patch[:]=np.rint(np.clip(back,0,255)).astype(np.uint8)

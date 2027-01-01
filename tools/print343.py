@@ -2,7 +2,7 @@
 from lab136 import ROOT, sha, utc, dump, frames, cv2, np
 from shutter341 import damp_sparks
 from shutter343 import expose
-from contact343 import solve, shell, sockets, park, water
+from contact343 import solve, shell, sockets, park, water, reflection
 from release341 import hot, grounded
 from parts341 import apply as parts, SOURCE, PIN
 from print341 import CLEAN, CLEAN_PIN, SOUND, read
@@ -38,6 +38,9 @@ def reserve(mode):
            'impact007').split()
     deps={f'tools/{n}.py':sha(ROOT/'tools'/(n+'.py')) for n in names}
     deps['research/343/protocol.md']=PROTOCOL
+    if mode in ('dev3','repair','replay'):
+        deps['research/343/repair.md']=sha(PUB/'repair.md')
+        assert deps['research/343/repair.md']=='f387dda401ee3412bb7276a134b075b352571482f036733faddbe8c55beeb70f'
     ticket=dict(source=PIN,auxiliary=CLEAN_PIN,inputs=deps,baseline=BASE_PIN,
                 sound=SOUND_PIN,events=sha(SOUND.with_name('done.json')),
                 selected=list(DEV) if mode.startswith('dev') else 'all')
@@ -69,6 +72,7 @@ def generate(indices):
             water(b,k)
             hot(b,k)
             grounded(b,k)
+            reflection(b,k)
             n=parts(b,k) if k>=72 else 0
             if k==186:anchor=b.copy()
             if k>186:park(b,anchor)

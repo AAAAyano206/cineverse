@@ -77,7 +77,9 @@ def surface():
     stone=field(2.9,1.45)
     facets=np.maximum(0.,grain+.72*stone+.38*field(5.,2.3)-1.39)
     film=(2.9*field(88,7)+3.2*field(30,3)+2.2*field(8.,1.3))
-    bed=2.35*basin+film*(.7+.46*wet)+(2.8*grain+3.4*stone)*(1.-.55*wet)
+    ripple=field(9.,4.)+.71*field(3.,2.)+.65*field(2.,1.)
+    bed=2.35*basin+film*(.41+.23*wet)+(2.8*grain+3.4*stone)*(1.-.55*wet)
+    bed+=ripple*(2.5+2.1*wet)+4.2*field(28.,21.)*wet
     bed+=np.minimum(62.,facets**2*(6.4+8.*wet))
     bed+=wet*(-6.+6.9*field(34.,1.8)+2.8*field(6.,1.))
     # Long grazing-light returns broken into discontinuous glitter. Their
@@ -164,13 +166,34 @@ def wet(b,f,guard):
     gain*=.73+.39*ramp((v-70.)/325.)
     delta=relief*gain
     raw=np.clip(b+delta[...,None]*F([1.02,1.,.94])+.5,0.,255.).astype(np.uint8)
-    return raw
+    return raw,delta
+
+
+def water_exposure(b,depth,blue,silver,guard):
+    # Paint and rail keep their long streaks. The wet film also carries light
+    # from the two moving cars. A reflected lamp moves with its emitter and
+    # a short-lived glint need not persist throughout the camera shutter.
+    color=F(cv2.resize(b,(W//2,H//2),interpolation=cv2.INTER_AREA))
+    intensity=color[:,:,1]
+    near=ramp((depth-72.)/166.)
+    # Distance to either side silhouette, including the reflection below it.
+    vicinity=cv2.dilate(np.maximum(blue,silver),np.ones((45,69),np.uint8))
+    vicinity=cv2.GaussianBlur(vicinity,(0,0),12.,sigmaY=11.)
+    spill=np.zeros_like(vicinity)
+    spill[34:]=vicinity[:-34]
+    spill=np.maximum(spill,vicinity)
+    paint=ramp((intensity-117.)/58.)
+    paint=cv2.dilate(paint,np.ones((3,13),np.uint8))
+    paint=cv2.GaussianBlur(paint,(0,0),1.8)
+    wet=near*(1.-.87*paint)
+    short=np.maximum(wet*.63,spill*.82)
+    return short*(1.-guard),wet*(1.-guard)
 
 
 def expose(prev,b,after,f):
     blue,silver=masks(f)
     guard=np.maximum(blue,silver)
-    plate=wet(b,f,guard)
+    plate,detail=wet(b,f,guard)
     if f>=STOP:
         return plate,(0.,)*5
     flow=estimate(prev,b,after)
@@ -188,7 +211,8 @@ def expose(prev,b,after,f):
     # background integration near silhouettes rather than smearing through.
     speed=np.hypot(road[:,:,0],road[:,:,1])
     target=F(63.*np.tanh(speed*.78/63.))
-    target*=F(ramp((STOP-f)/5.))
+    close,water=water_exposure(b,depth,blue,silver,guard)
+    target*=(1.-close)*F(ramp((STOP-f)/5.))
     base=road*(target/np.maximum(.01,speed))[...,None]
     halo=cv2.dilate(guard,np.ones((5,15),np.uint8))
     halo=cv2.GaussianBlur(halo,(0,0),2.1)
@@ -200,7 +224,7 @@ def expose(prev,b,after,f):
     # Blur only the moving background in depth before shutter integration.
     # This also prefilters fine wet aggregate under long motion.
     focus=(1.-guard)*ramp(speed/27.)*(.22+.76*ramp((252.-depth)/337.))
-    focus=cv2.resize(focus,(W,H))
+    focus=cv2.resize(focus*(1.-.93*close),(W,H))
     soft=cv2.GaussianBlur(plate,(0,0),2.05,sigmaY=1.5)
     raw=F(plate)+(F(soft)-plate)*focus[...,None]
     current=(raw/255.)**2
@@ -212,4 +236,13 @@ def expose(prev,b,after,f):
         u=X-vel[:,:,0]*F(dt)-F(dx)
         w=Y-vel[:,:,1]*F(dt)-F(dy)
         out+=cv2.remap(current,u,w,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
-    return np.rint(255.*np.sqrt(np.minimum(1.,out/n))).astype(np.uint8),stats
+    result=255.*np.sqrt(np.minimum(1.,out/n))
+    # Rough-water glints are short highlights. Restore only the local,
+    # short-aperture band, never an unblurred duplicate of the cars or paint.
+    ripple=cv2.GaussianBlur(detail,(0,0),.83,sigmaY=.57)
+    ripple-=cv2.GaussianBlur(detail,(0,0),6.3,sigmaY=2.9)
+    fast=F(ramp(speed/25.)*ramp((STOP-f)/5.))
+    weight=cv2.resize((.38*water+.15*close)*fast,(W,H))
+    weight*=.47+.53*ramp((result[:,:,1]-9.)/36.)
+    result+=((ripple*weight)[...,None])*F([1.02,1.,.94])
+    return np.rint(np.clip(result,0.,255.)).astype(np.uint8),stats

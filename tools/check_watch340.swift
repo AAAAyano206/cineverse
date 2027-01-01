@@ -13,11 +13,11 @@ final class ScreenCheck: NSObject, WKNavigationDelegate {
       v.addEventListener('error',fail,{once:true})
       v.addEventListener(evt,()=>{v.removeEventListener('error',fail);ok()},{once:true})
     })
-    expect(buttons.length===12,'buttons')
+    expect(buttons.length===16,'buttons')
     v.muted=true;v.preload="auto"
     const rows=[]
-    const times=[9,10.5,4.5,13.5,4.5,9,22,6,9,9,4.5,7]
-    for (const i of [0,1,5,6,8,9,7,11,10,4,2,3]) {
+    const times=[6,3,20,13.5,9,10.5,4.5,13.5,4.5,9,22,6,9,9,4.5,7]
+    for (const i of [0,2,4,5,9,10,12,13,11,15,14,8,6,7,1,3]) {
       const loaded=ready('loadedmetadata')
       buttons[i].click()
       await loaded
@@ -28,16 +28,17 @@ final class ScreenCheck: NSObject, WKNavigationDelegate {
         const p=ready('seeked')
         document.getElementById('cues').children[1].click()
         await p
-        expect(Math.floor(v.currentTime*24)===71,'cue')
+        expect(Math.floor(v.currentTime*36)===62,'cue')
         const next=ready('seeked')
         document.getElementById('next').click()
         await next
-        expect(Math.floor(v.currentTime*24)===72,'step')
+        expect(Math.floor(v.currentTime*36)===63,'step')
       }
-      if(i===1)expect(Math.floor(v.currentTime*8)===29,'paired frame')
-      if(i===5)expect(Math.floor(v.currentTime*24)===72,'restored frame')
+      if(i===2)expect(Math.floor(v.currentTime*8)===32,'new paired frame')
+      if(i===5)expect(Math.floor(v.currentTime*8)===29,'paired frame')
+      if(i===9)expect(Math.floor(v.currentTime*24)===72,'restored frame')
       rows.push([i,v.videoWidth,v.videoHeight,v.duration])
-      if(i===0||i===2){
+      if(i===0||i===1){
         const start=ready('seeked')
         v.currentTime=.001
         await start
@@ -48,7 +49,7 @@ final class ScreenCheck: NSObject, WKNavigationDelegate {
         rows.push('ended '+i)
         if(i===0){
           const p=ready('seeked')
-          v.currentTime=72.1/24
+          v.currentTime=72.1/36
           await p
         }
       }

@@ -1,0 +1,10 @@
+{
+ "id": "CV339-still-01",
+ "utc": 1798774253.619951,
+ "provider": "image_gen",
+ "count": 1,
+ "sha256": {
+  "prompt.txt": "e5be0305d166a405f31d972f5b465e92ce00eb2d2657d15725042c022a668507",
+  "protocol.md": "542696f7b66cb8eed367340bf556c219b52147a4d256b1c3760ce66ade6cefee"
+ }
+}

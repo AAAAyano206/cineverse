@@ -1,0 +1,42 @@
+{
+  "1": {
+    "columns": [
+      "first",
+      "baseline"
+    ],
+    "frames": [
+      7,
+      13
+    ]
+  },
+  "2": {
+    "columns": [
+      "baseline",
+      "first"
+    ],
+    "frames": [
+      19,
+      26
+    ]
+  },
+  "3": {
+    "columns": [
+      "baseline",
+      "first"
+    ],
+    "frames": [
+      37,
+      49
+    ]
+  },
+  "4": {
+    "columns": [
+      "first",
+      "baseline"
+    ],
+    "frames": [
+      71,
+      93
+    ]
+  }
+}
